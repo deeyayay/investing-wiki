@@ -82,6 +82,9 @@
 - **2026-11-25 (post-open)** — Anthropic shares slip below the IPO price; Ark buys $62M (Benzinga, 11-25). Alphabet holds a large Anthropic stake.
   **Why it matters:** mark-to-market on the Anthropic stake is an other-income item. It does not touch the Cloud backlog leg, though Anthropic is also a major TPU/Cloud customer. Drift unchanged.
 
+- **2026-11-30 (post-open)** — Google looks to rent more computing capacity from SpaceX (marketscreener, 11-30).
+  **Why it matters:** Google buying outside compute on top of $180–190B of its own capex says demand still exceeds capacity, which supports the Cloud-backlog leg. It also deepens a SpaceX relationship already flagged by the larger-stake report. Single headline; terms not stated. Drift unchanged.
+
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
 
@@ -155,3 +158,4 @@
 - **2026-11-23 (post-open)** — 📰 BRIEF | 4 filings + 1 item triaged, 1 logged (debt-offering prospectuses; unverified Pluang '30% plunge' line); Drift unchanged → /dig GOOGL
 - **2026-11-24 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (8-K 8.01/9.01, likely the offering's closing exhibits); Anthropic-IPO and Pluang '30%' lines are repeats; Drift unchanged
 - **2026-11-25 (post-open)** — 📰 BRIEF | 2 filings + 3 items triaged, 1 logged (Anthropic below IPO price); 8-K, CERT and the class action are repeats
+- **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (renting more SpaceX compute); class-action deadline notice, Q2 transcript and Anthropic-IPO pieces skipped; Drift unchanged

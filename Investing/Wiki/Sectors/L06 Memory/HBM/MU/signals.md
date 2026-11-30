@@ -196,6 +196,9 @@
 - **2026-11-27 (end-of-day)** — Micron +3.7% as the Netlist patent dispute is reported ended while the DRAM antitrust case advances (ad-hoc-news, 11-27); same outlet pairs the $134B backlog with a halved price target.
   **Why it matters:** removes the Netlist overhang that drove the October Munich sales-ban headlines; the antitrust suit is now the live legal thread. Secondary source, terms not stated. HBM leg untouched; Drift unchanged.
 
+- **2026-11-30 (post-open)** — Micron warns DRAM supply tightens further in 2027 and 2028 (digitimes, 11-30); shares +4% as chipmakers rebound ahead of the December print (Benzinga). Separately, the Taoyuan fab labor dispute is deepening while Tongluo ramps (digitimes). Topic feed: HBM makers are paying TSMC capacity-reservation fees, and a TIKR piece says Nvidia's Rubin slipped on "HBM4 issues" that land on SK hynix.
+  **Why it matters:** the company's own supply warning and the opening move point the same way, extending the contracted-supply leg two years past the 11-23 "2027 near sellout" read. Taoyuan is the capacity-timing offset first logged 11-06. The Rubin/HBM4 claim is one low-credibility source; if true it touches the HBM4-ramp leg, so it goes to /dig. Conviction ↑; Drift unchanged.
+
 ## Social Mentions
 
 | Date | Signal | Source |
@@ -313,3 +316,4 @@
 - **2026-11-25 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (SK Hynix −11% on tariff threat; BNP −54% PT; Taiwan halt → Singapore HBM); proxy/ARS repeats; Drift unchanged → /dig MU
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (TrendForce NAND oversupply, −10%); proxy/ARS and buyback repeats; Drift unchanged
 - **2026-11-27 (end-of-day)** — 📰 BRIEF | 3 filings + 2 items triaged, 1 logged (Netlist dispute ended; antitrust advances); proxy/ARS repeats; Drift unchanged
+- **2026-11-30 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (company warns DRAM tighter in 2027–28, +4% pre-open; Taoyuan dispute deepens; Rubin HBM4-slip claim); Fool and Pershing recaps skipped; Conviction ↑, Drift unchanged → /dig MU

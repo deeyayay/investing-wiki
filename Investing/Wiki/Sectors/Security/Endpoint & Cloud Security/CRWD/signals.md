@@ -74,6 +74,9 @@
 - **2026-11-27 (end-of-day)** — CrowdStrike to acquire Fiddler AI and Dreadnode for $495M (scanx.trade, 11-26), alongside a re-reported CoreWeave AI-workload partnership expansion.
   **Why it matters:** two AI-security bolt-ons on top of the pending $43.9B Zscaler deal extend the consolidator leg into model observability and AI red-teaming; small next to ZS, single secondary source, no 8-K yet. Drift unchanged.
 
+- **2026-11-30 (post-open)** — CEO Kurtz dismisses dilution and integration concerns over the $44B Zscaler deal and says it will boost cash flow (Yahoo Finance, 11-30). Barchart: "don't get too comfortable yet."
+  **Why it matters:** this is management's first public defence of the deal economics. It is a claim, not numbers; the accretion math lives in the 425/S-4 and the FQ3 print, both still unread. Drift unchanged.
+
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
 
@@ -140,3 +143,4 @@
 - **2026-11-20 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Reuters: talks to acquire Zscaler); Conviction →; Drift unchanged
 - **2026-11-23 (post-open)** — 📰 BRIEF | 3 filings + 2 items triaged, 1 logged (signed $43.9B Zscaler deal: 8-K 1.01 + 425; FQ3 8-K 2.02 unread); Conviction →; Drift unchanged → /dig CRWD
 - **2026-11-27 (end-of-day)** — 📰 BRIEF | 5 items + 2 filings triaged, 1 logged (Fiddler AI + Dreadnode $495M); 425s and ZS repeats; Drift unchanged
+- **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CEO defends ZS deal on dilution/cash flow); Q3 preview and Q2 recap skipped; Drift unchanged → /dig CRWD

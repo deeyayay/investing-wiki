@@ -159,6 +159,9 @@
 - **2026-11-26 (end-of-day)** — Nvidia expects physical AI revenue to exceed $25 billion in fiscal 2027 (physical-ai topic feed, 11-26). Separately, Nvidia is reported to have halted GPU exports to Malaysia, Singapore, Thailand and Indonesia, which adds the country list to this morning's FT item.
   **Why it matters:** a $25B figure would be the first number put on the physical-AI platform declared in May. It widens the platform leg beyond the data center. The source is a single topic headline, and it is unclear whether this is guidance or a commentary estimate. Drift stays Drifting until /dig reads the 5.02.
 
+- **2026-11-30 (post-open)** — Huang prepares for congressional hearings this week as US futures rise on improving AI sentiment (Yahoo Finance, 11-30). Gigabyte shares slide in Taipei over a row about banned Nvidia AI chips reaching China (Yahoo Finance, 11-30). The topic feed carries an unconfirmed Rubin slip on "HBM4 issues" (TIKR) and a "20–30% GPU supply cut" piece that itself cites zero confirmations.
+  **Why it matters:** the hearings make the reinstatement a live governance event this week, not a closed one. The Gigabyte row is a partner-level export-control enforcement story that can land on Nvidia's China compliance. A Rubin slip would hit the cadence leg, but neither supply story is confirmed. Pre-market tone is risk-on. Drift stays Drifting.
+
 ## Social Mentions
 
 | Date | Signal | Source |
@@ -278,3 +281,4 @@
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (S&P governance credit warning; Trump trading records); 8-K 5.02 and Anthropic-IPO repeats; Drift stays Drifting
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (FT: SE Asia server shipments halted; $290M crypto settlement); 8-K 5.02 and Anthropic-IPO repeats; Drift stays Drifting
 - **2026-11-26 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (physical AI >$25B FY27; SE Asia country list); 8-K 5.02, settlement and IPO-tape repeats; Drift stays Drifting
+- **2026-11-30 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (congressional hearings; Gigabyte banned-chips row; unconfirmed Rubin HBM4 slip); 'fell 33% then jumped 35%' and Khanna items are repeats or recaps; Drift stays Drifting → /dig NVDA --filings-only

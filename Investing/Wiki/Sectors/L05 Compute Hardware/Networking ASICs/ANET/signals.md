@@ -52,6 +52,9 @@
 - **2026-11-24 (post-open)** — BNP Paribas cuts its PT to $260 from $290 (MarketScreener).
   **Why it matters:** another post-selloff target reset with no rating change and no company fact; the Ethernet-for-AI leg is untouched.
 
+- **2026-11-30 (post-open)** — Arista has launched a new AI routing platform (Simply Wall St, 11-30). Yahoo Finance sketches how new tariffs could hit Arista, HPE and Super Micro (11-29).
+  **Why it matters:** routing extends Arista past the AI-cluster switch into scale-across/DCI, which supports the Ethernet-for-AI leg. The launch reaches here only through a valuation piece, so product details are unconfirmed. Tariff exposure on Asia-built hardware is a new margin watch item, speculative for now. Drift unchanged.
+
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
 
@@ -112,3 +115,4 @@
 - **2026-11-17 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (R4 inference platform launch); Drift unchanged
 - **2026-11-23 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (−15% week; SA downgrade vs Rosenblatt 67% upside); Drift unchanged
 - **2026-11-24 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BNP PT $290→$260)
+- **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (AI routing platform launch; tariff-exposure watch); Q1 transcript and 13F items skipped; Drift unchanged
