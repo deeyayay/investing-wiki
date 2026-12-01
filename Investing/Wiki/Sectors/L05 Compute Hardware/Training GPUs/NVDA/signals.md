@@ -164,6 +164,8 @@
 - **2026-11-30 (end-of-day)** — Morgan Stanley replaces NVIDIA with Broadcom as its top semiconductor pick (Moomoo, 11-30). The NYT examines the Trump family's ties to Nvidia and the questions they raise (11-30). On the topic feed, Trump is reported to have bought Nvidia stock while his sons invested in AI firms (12-01).
   **Why it matters:** the top-pick rotation is sell-side preference shifting to custom ASICs. It is not a downgrade, but it leans on the 'GPU monopoly' framing. The NYT and Trump-trading stories keep the governance overhang from the Trump-brokered reinstatement live going into this week's hearings. Drift stays Drifting.
 
+- **2026-12-01 (post-open)** — Coinpedia reports a 'Kyber Galaxy' space data centre launching with SpaceX in 2027 (12-01). US futures advance ahead of Huang's meetings with lawmakers today (Yahoo Finance, 12-01).
+  **Why it matters:** if it is real, it is a new demand channel and extends the SpaceX stake pattern. But the source is a crypto aggregator and no NVIDIA release appears in the digest, so treat it as unconfirmed. The hearings are today, which is the governance event the Drifting flag is waiting on. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -286,3 +288,4 @@
 - **2026-11-26 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (physical AI >$25B FY27; SE Asia country list); 8-K 5.02, settlement and IPO-tape repeats; Drift stays Drifting
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (congressional hearings; Gigabyte banned-chips row; unconfirmed Rubin HBM4 slip); 'fell 33% then jumped 35%' and Khanna items are repeats or recaps; Drift stays Drifting → /dig NVDA --filings-only
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (MS swaps NVDA→AVGO top pick; NYT Trump-ties piece); 'Huang is back' and Khanna items are repeats; Drift stays Drifting → /dig NVDA --filings-only
+- **2026-12-01 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (unconfirmed Kyber Galaxy/SpaceX space DC; hearings today); 'Huang is back' and quote pages are repeats; Drift stays Drifting → /dig NVDA --filings-only

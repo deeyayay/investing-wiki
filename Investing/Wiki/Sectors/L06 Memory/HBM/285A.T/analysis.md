@@ -12,8 +12,8 @@ Kioxia's BiCS FLASH 3D NAND IP and Flash Ventures fab scale make it the pure-pla
 ## Investment Thesis
 
 > **Thesis established:** 2026-06-16
-> **Last validated:** 2026-09-24
-> **Drift status:** On track — AI storage demand accelerating; NAND ASPs spiking; BiCS10 in mass production ramp. /dig 2026-09-08: Kioxia's own memory-business MD confirms 2026 capacity fully sold out with tightness into 2027 (Feb 2026 interview) — the clearest primary-adjacent confirmation of the demand leg to date. The 09-07 "Apple signs long-term NAND deal, Kioxia seen as likely partner" report remains unconfirmed by either company as of this pass. 09-25: CEO "taps the brakes" on NAND pricing — recurrence of the 09-09 pricing-caution watch item, not yet enough to move drift — flagged for /dig.
+> **Last validated:** 2026-12-01
+> **Drift status:** Drifting (12-01) — the pricing leg is under pressure: TrendForce 1Q27 contracts flat to −5% (11-20), oversupply call (11-25), Goldman target cut on a weakening NAND outlook and a Seoul Economic Daily earnings-risk report (12-01). Headline-level, so /dig 285A.T before anything stronger. Prior: On track — AI storage demand accelerating; NAND ASPs spiking; BiCS10 in mass production ramp. /dig 2026-09-08: Kioxia's own memory-business MD confirms 2026 capacity fully sold out with tightness into 2027 (Feb 2026 interview) — the clearest primary-adjacent confirmation of the demand leg to date. The 09-07 "Apple signs long-term NAND deal, Kioxia seen as likely partner" report remains unconfirmed by either company as of this pass. 09-25: CEO "taps the brakes" on NAND pricing — recurrence of the 09-09 pricing-caution watch item, not yet enough to move drift — flagged for /dig.
 
 Kioxia Holdings is the world's #3 NAND flash memory manufacturer and the only pure-play, publicly listed large-scale NAND company. It traces its lineage to Toshiba's 1987 invention of NAND flash and today operates nine fabs in Japan through Flash Ventures — a joint venture with SanDisk that splits capex 51/49, giving Kioxia cost parity with Korean competitors while retaining IP independence. The company IPO'd on the Tokyo Stock Exchange in December 2024 and has re-rated sharply as AI data infrastructure demand clarified. Revenue for FY2025 (year ended March 2025) was approximately ¥1.71 trillion (~$11.4B), with forward guidance of ¥2.18–2.27 trillion for FY2026.
 
@@ -77,6 +77,7 @@ _Last scored: — | [[Scoring Rubric]]_
 | 2026-09-24 | CEO "taps the brakes" on NAND pricing (AD HOC NEWS) | ↓ Nuance | The 09-09 pricing-caution item recurs, this time framed as active CEO restraint rather than a warning about demand — unresolved whether this is disciplined long-term-contract strategy or early spot-pricing softness; flagged for /dig. |
 | 2026-10-28 | Kioxia rallies on SK Hynix Q3 beat and sold-out-to-2029 call | ↑ Strengthened | Sector tightness reinforces the demand leg; headline-level until 10-30 results. |
 | 2026-11-02 | Morningstar: guide miss makes long-term outlook "soften" | ↓ | Second independent source, after the -17% tape, reading the guide as a demand-cooling signal against the sold-out-into-2027 leg; headline-only, so Drift unchanged pending /dig. |
+| 2026-12-01 | Goldman cuts target; NAND prices seen falling, earnings at risk | ↓ | Fourth pricing-negative item in eleven days, aimed squarely at the 'ASPs spiking' leg. The NVIDIA SSD-as-HBM channel (11-26) is the only offset. Drift → Drifting; /dig to test whether volume offsets price. |
 
 ---
 

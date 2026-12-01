@@ -89,6 +89,8 @@
 - **2026-11-30 (end-of-day)** — AWS launches AI Docs, Sheets and Slides; shares +1.3% (TradingView, 11-30). Separate coverage frames Black Friday plus AI expansion as lifting the stock (Schaeffer's).
   **Why it matters:** AWS is moving up the stack into L01 productivity apps on the eve of re:Invent. That widens Trainium/Bedrock consumption rather than the infrastructure leg itself. Bernstein's 11-27 cloud warning is still unread. Drift unchanged.
 
+- **2026-12-01 (post-open)** — Amazon announces a proposed offering of $13 billion in convertible senior notes (Yahoo Finance, 12-01).
+  **Why it matters:** this is debt-funded capex. At ~$44B a quarter, AI spend is now running past what operating cash covers on its own, which is the free-cash-flow watch item. It does not touch the AWS-growth leg, and re:Invent is this week. Terms (coupon, conversion premium, use of proceeds) are in the 8-K/prospectus, which is not yet in the digest. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -158,3 +160,4 @@
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CPSC recall ruling); exec plan sales and short-interest pieces skipped; Drift unchanged
 - **2026-11-27 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Bernstein cloud warning; −3.1% Wed); CPSC recall repeat; advent-calendar and outperformance pieces skipped; Drift unchanged
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (AWS AI Docs/Sheets/Slides launch); Black Friday recap skipped; Drift unchanged
+- **2026-12-01 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged ($13B convertible notes offering); FCF, technical-setup and Meta-agent-shopping pieces skipped; Drift unchanged
