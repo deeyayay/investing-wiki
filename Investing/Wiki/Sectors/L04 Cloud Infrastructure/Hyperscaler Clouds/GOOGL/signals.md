@@ -84,6 +84,9 @@
 
 - **2026-11-30 (post-open)** — Google looks to rent more computing capacity from SpaceX (marketscreener, 11-30).
   **Why it matters:** Google buying outside compute on top of $180–190B of its own capex says demand still exceeds capacity, which supports the Cloud-backlog leg. It also deepens a SpaceX relationship already flagged by the larger-stake report. Single headline; terms not stated. Drift unchanged.
+- **2026-11-30 (end-of-day)** — YouTube is nearing what is reported as the largest-ever settlement with US school districts (TIKR, 11-30). The power topic feed reports that Google has halted construction of a Belgian AI data center amid European grid and permitting constraints (11-30).
+  **Why it matters:** the settlement is a legal overhang being sized and closed, and TIKR calls it affordable. The Belgian halt is the more thesis-relevant item: it is a concrete case of power and permitting capping where the $180–190B capex lands. Drift unchanged.
+
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -159,3 +162,4 @@
 - **2026-11-24 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (8-K 8.01/9.01, likely the offering's closing exhibits); Anthropic-IPO and Pluang '30%' lines are repeats; Drift unchanged
 - **2026-11-25 (post-open)** — 📰 BRIEF | 2 filings + 3 items triaged, 1 logged (Anthropic below IPO price); 8-K, CERT and the class action are repeats
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (renting more SpaceX compute); class-action deadline notice, Q2 transcript and Anthropic-IPO pieces skipped; Drift unchanged
+- **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (YouTube school-district settlement; Belgian DC halt on grid/permitting); class-action notice and Anthropic/SpaceX pieces skipped; Drift unchanged

@@ -86,6 +86,9 @@
   **Why it matters:** this is a retail compliance cost and does not touch the AWS or Trainium thesis. Logged as a regulatory fact. Drift unchanged.
 - **2026-11-27 (post-open)** — TradingKey says AMZN held $235.98 after a Bernstein 'cloud warning', capped at $247.46; the stock fell 3.1% on Wednesday 11-25 (TradingKey, JKN). The headline does not say what the warning is.
   **Why it matters:** an analyst warning aimed at cloud goes at the AWS-growth leg directly, unlike the 11-26 retail recall ruling. With no content in the headline it cannot move drift. Watch for Bernstein's note at re:Invent next week. Drift unchanged.
+- **2026-11-30 (end-of-day)** — AWS launches AI Docs, Sheets and Slides; shares +1.3% (TradingView, 11-30). Separate coverage frames Black Friday plus AI expansion as lifting the stock (Schaeffer's).
+  **Why it matters:** AWS is moving up the stack into L01 productivity apps on the eve of re:Invent. That widens Trainium/Bedrock consumption rather than the infrastructure leg itself. Bernstein's 11-27 cloud warning is still unread. Drift unchanged.
+
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -154,3 +157,4 @@
 - **2026-11-23 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Decart AI $7.5B acquisition; upgrade +3.5%); Drift unchanged
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CPSC recall ruling); exec plan sales and short-interest pieces skipped; Drift unchanged
 - **2026-11-27 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Bernstein cloud warning; −3.1% Wed); CPSC recall repeat; advent-calendar and outperformance pieces skipped; Drift unchanged
+- **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (AWS AI Docs/Sheets/Slides launch); Black Friday recap skipped; Drift unchanged

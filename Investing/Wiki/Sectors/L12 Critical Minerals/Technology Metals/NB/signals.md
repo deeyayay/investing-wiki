@@ -36,6 +36,9 @@
 
 - **2026-11-20 (post-open)** — B. Riley cuts its NioCorp price target to $8 from $12 and keeps Buy (MarketScreener, 11-20).
   **Why it matters:** a one-third cut with the rating kept points to financing timing or dilution rather than the Elk Creek resource. The headline gives no reason. The EXIM gate is still the leg to watch. Drift unchanged.
+- **2026-11-30 (end-of-day)** — NioCorp announces four executive leadership appointments 'in preparation for full-scale construction and operations' (company release, TipRanks, 11-30).
+  **Why it matters:** staffing for construction signals that management expects the build to proceed. It is not the EXIM loan commitment that gates Elk Creek, which remains the leg to watch. Drift unchanged.
+
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -85,3 +88,4 @@ _None yet — seeded on onboarding._
 - **2026-11-13 (post-open)** — 📰 BRIEF | MATERIAL (low) — EXIM publishes 'Factory Floor Fridays: Chairman Jovanovic Tours NioCorp's Elk Creek Mine' (EXIM.gov, 11-13). **Why it matters:** the lender behind the gating ~$780M financing is publicly promoting the project, after the 10-21 letter of support; still no loan commitment. Drift unchanged. 5 items triaged, 1 logged; the other 4 are quote pages for other companies.
 - **2026-11-16 (end-of-day)** — 📰 BRIEF | MATERIAL (low) — SC 13G filed 11-16: Brevan Howard entities report shared voting power over 7.68M shares ([SEC](https://www.sec.gov/Archives/edgar/data/1512228/000090514826004938/0000905148-26-004938-index.htm); Stock Titan). Director Kehler also filed a Form 4 for 11-13. **Why it matters:** a new passive institutional holder above 5% follows the Traxys offtake. It signals interest from capital but does not move the EXIM financing gate. The Form 4 direction is unread. Drift unchanged. 5 items triaged, 1 logged.
 - **2026-11-20 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (B. Riley PT $12→$8, Buy kept); 13G/Form 4 repeats skipped
+- **2026-11-30 (end-of-day)** — 📰 BRIEF | 2 items triaged, 1 logged (four exec appointments ahead of construction); Drift unchanged

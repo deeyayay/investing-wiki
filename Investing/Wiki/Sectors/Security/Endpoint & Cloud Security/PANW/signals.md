@@ -89,6 +89,9 @@
   **Why it matters:** a product-security advisory at a security vendor is a reputational watch item, not a thesis fact. The source is low-tier and the affected products are not named. Drift unchanged.
 - **2026-11-25 (end-of-day)** — An ex-executive sues Palo Alto Networks in a whistleblower suit alleging sales-accounting fraud (Investing.com, marketscreener, Finimize, 11-25).
   **Why it matters:** the claim goes at how sales are booked, and NGS ARR and platformization are the metrics the thesis rests on. It is an allegation in a complaint, not a finding. It needs /dig to read the complaint and any 8-K. Drift unchanged pending that.
+- **2026-11-30 (end-of-day)** — Palo Alto jumps ~11% back above $400 as lawsuit concerns ease; coverage pairs the move with the strong FQ1 results and guide (StreetInsider, Breakingthenews, FXLeaders, GuruFocus, 11-30).
+  **Why it matters:** the market is discounting the 11-25 whistleblower accounting suit, but a rebound in price is not a ruling on the allegation. The suit still goes at how NGS ARR is booked. Keep /dig on reading the complaint. Drift unchanged.
+
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -158,3 +161,4 @@
 - **2026-11-23 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Terra talks; CRWD–ZS competitive framing); 10-Q, Applied Compute and FQ1 guide repeats; Drift unchanged
 - **2026-11-25 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (NGINX code-execution advisory); Applied Compute, Terra, CRWD–ZS and guidance repeats
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (whistleblower accounting-fraud suit → /dig); Terra repeat; Drift unchanged
+- **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (+11% as lawsuit concerns ease); FQ1 transcript repeat skipped; Drift unchanged → /dig PANW (complaint)

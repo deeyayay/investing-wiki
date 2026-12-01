@@ -161,6 +161,9 @@
 
 - **2026-11-30 (post-open)** — Huang prepares for congressional hearings this week as US futures rise on improving AI sentiment (Yahoo Finance, 11-30). Gigabyte shares slide in Taipei over a row about banned Nvidia AI chips reaching China (Yahoo Finance, 11-30). The topic feed carries an unconfirmed Rubin slip on "HBM4 issues" (TIKR) and a "20–30% GPU supply cut" piece that itself cites zero confirmations.
   **Why it matters:** the hearings make the reinstatement a live governance event this week, not a closed one. The Gigabyte row is a partner-level export-control enforcement story that can land on Nvidia's China compliance. A Rubin slip would hit the cadence leg, but neither supply story is confirmed. Pre-market tone is risk-on. Drift stays Drifting.
+- **2026-11-30 (end-of-day)** — Morgan Stanley replaces NVIDIA with Broadcom as its top semiconductor pick (Moomoo, 11-30). The NYT examines the Trump family's ties to Nvidia and the questions they raise (11-30). On the topic feed, Trump is reported to have bought Nvidia stock while his sons invested in AI firms (12-01).
+  **Why it matters:** the top-pick rotation is sell-side preference shifting to custom ASICs. It is not a downgrade, but it leans on the 'GPU monopoly' framing. The NYT and Trump-trading stories keep the governance overhang from the Trump-brokered reinstatement live going into this week's hearings. Drift stays Drifting.
+
 
 ## Social Mentions
 
@@ -282,3 +285,4 @@
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (FT: SE Asia server shipments halted; $290M crypto settlement); 8-K 5.02 and Anthropic-IPO repeats; Drift stays Drifting
 - **2026-11-26 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (physical AI >$25B FY27; SE Asia country list); 8-K 5.02, settlement and IPO-tape repeats; Drift stays Drifting
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (congressional hearings; Gigabyte banned-chips row; unconfirmed Rubin HBM4 slip); 'fell 33% then jumped 35%' and Khanna items are repeats or recaps; Drift stays Drifting → /dig NVDA --filings-only
+- **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (MS swaps NVDA→AVGO top pick; NYT Trump-ties piece); 'Huang is back' and Khanna items are repeats; Drift stays Drifting → /dig NVDA --filings-only
