@@ -168,6 +168,8 @@
   **Why it matters:** if it is real, it is a new demand channel and extends the SpaceX stake pattern. But the source is a crypto aggregator and no NVIDIA release appears in the digest, so treat it as unconfirmed. The hearings are today, which is the governance event the Drifting flag is waiting on. Drift stays Drifting.
 - **2026-12-01 (end-of-day)** — Cerebras +17% on an NVIDIA AI-inference partnership (CNBC, 12-01). At the congressional hearing, Huang says he did not suspect his affair partner was a Chinese spy (PennLive, WBFF, 12-01). NVIDIA newsroom: partners expand US manufacturing. Dan Ives raises his target.
   **Why it matters:** partnering with an inference-ASIC rival is a notable shift for the platform-moat leg. The hearing testimony is the governance overhang behind the Drifting flag. It is now on the record but resolves nothing. Drift stays Drifting.
+- **2026-12-02 (post-open)** — Yahoo Finance reports DOJ subpoenas to NVIDIA in China chip-smuggling probes, with lawmakers preparing a wider export investigation; shares fall and Nasdaq futures drop ~1% pre-market (12-02). Wells Fargo reiterates on the supply ramp.
+  **Why it matters:** a federal probe on top of yesterday's hearings turns the export-control leg into an active legal overhang. **The headline and the pre-market move agree (down)**, and the selling spread to MU and SNDK. Headline only, no filing; Drift stays Drifting → /dig NVDA --filings-only.
 
 ## Social Mentions
 
@@ -292,3 +294,4 @@
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (MS swaps NVDA→AVGO top pick; NYT Trump-ties piece); 'Huang is back' and Khanna items are repeats; Drift stays Drifting → /dig NVDA --filings-only
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (unconfirmed Kyber Galaxy/SpaceX space DC; hearings today); 'Huang is back' and quote pages are repeats; Drift stays Drifting → /dig NVDA --filings-only
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Cerebras inference partnership; Huang hearing testimony; US manufacturing); 'Huang is back' pieces are repeats; Drift stays Drifting → /dig NVDA
+- **2026-12-02 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (DOJ subpoenas / wider export probe, shares and futures down pre-market); Cerebras and Ives pieces are repeats; Drift stays Drifting → /dig NVDA

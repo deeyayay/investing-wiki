@@ -89,6 +89,8 @@
   **Why it matters:** TrendForce has moved from 1Q27 contracts 'flat to −5%' (11-20) to an oversupply warning, and that is the third pricing downgrade since 11-17. It hits the pricing-durability leg directly. Conviction ↓; Drift stays Drifting.
 - **2026-12-01 (end-of-day)** — Rosenblatt cuts its price target to $300 and the stock falls (StreetInsider, ad-hoc-news, 12-01).
   **Why it matters:** this is the fifth NAND-pricing caution since 11-17, the same day Goldman cut Kioxia on the NAND outlook. The pricing-durability leg is still the pressure point. Drift stays Drifting.
+- **2026-12-02 (post-open)** — Fox Advisors downgrades SanDisk to Equal-Weight (scanx, 12-01). The stock falls ~5% pre-market as the DOJ's NVIDIA subpoena hits AI chip stocks (24/7 Wall St., 12-02).
+  **Why it matters:** this is the second sell-side step-down in two days, after Rosenblatt. The downgrade and the opening move point the same way (down), but the selling is sector-wide, not SanDisk-specific. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -183,3 +185,4 @@
 - **2026-11-25 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Evercore cut, −12%; contract-floor framing); IBD/FXLeaders recaps skipped; Drift stays Drifting
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (TrendForce NAND oversupply); contract-floor and earnings recaps skipped; Conviction ↓, Drift stays Drifting
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Rosenblatt PT cut to $300); '−60%' and Fool comparison recaps skipped; Drift stays Drifting
+- **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Fox Advisors downgrade; −5% pre-market on the NVDA probe); Rosenblatt and Fool repeats; Drift stays Drifting

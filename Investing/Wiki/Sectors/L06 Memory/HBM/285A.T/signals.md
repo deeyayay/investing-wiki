@@ -98,6 +98,8 @@
   **Why it matters:** the headlines and the tape point in opposite directions. The company-side news this week is constructive: the NVIDIA SSD-as-HBM collaboration and GP2. Yet the Asian session sold memory anyway, so price is being driven by sector AI-fear and not by Kioxia's fundamentals. That is a valuation-compression read, not a demand-leg break. Drift unchanged; still folded into /dig 285A.T.
 - **2026-12-01 (post-open)** — Goldman Sachs cuts its Kioxia target as the NAND outlook weakens (ad-hoc-news, 12-01). Seoul Economic Daily reports that Kioxia faces earnings risk as NAND prices are set to fall (11-30).
   **Why it matters:** this is the fourth pricing-negative item in eleven days (TrendForce 1Q27 contracts flat to −5% on 11-20, oversupply on 11-25, now a Goldman cut a week after its 11-23 'Buy at the trough'). Together they go at the 'NAND ASPs spiking' leg directly. The NVIDIA SSD-as-HBM channel is the only company-side offset. **Drift → Drifting** (headline-level, not Broken) → /dig 285A.T.
+- **2026-12-02 (post-open)** — ad-hoc-news reports SK Hynix mapping a path to a 14.1% stake in Kioxia while doubling its buyback orders and denying Ohio plant plans (12-02).
+  **Why it matters:** a competitor taking a large, direct stake changes the ownership and strategic picture (overhang, or alignment on capacity discipline). It is one low-credibility source, so it goes to /dig. The Goldman cut repeats. Drift stays Drifting.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -182,3 +184,4 @@
 - **2026-11-26 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (NVIDIA SSD-as-HBM collaboration; GP2 SSD launch); Bain/SK Hynix history and quote pages skipped
 - **2026-11-27 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Asian chip selloff vs cheapest-blue-chip read; Korea Herald HBM-challenger framing); GP2 and NVIDIA-fix repeats; MRVL options piece off-topic
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman target cut; NAND price-fall earnings risk); quote pages skipped; **drift flagged → Drifting** → /dig 285A.T
+- **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (SK Hynix 14.1% stake path, single source); Goldman cut repeats; Drift stays Drifting → /dig 285A.T
