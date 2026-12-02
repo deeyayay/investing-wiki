@@ -166,6 +166,8 @@
 
 - **2026-12-01 (post-open)** — Coinpedia reports a 'Kyber Galaxy' space data centre launching with SpaceX in 2027 (12-01). US futures advance ahead of Huang's meetings with lawmakers today (Yahoo Finance, 12-01).
   **Why it matters:** if it is real, it is a new demand channel and extends the SpaceX stake pattern. But the source is a crypto aggregator and no NVIDIA release appears in the digest, so treat it as unconfirmed. The hearings are today, which is the governance event the Drifting flag is waiting on. Drift stays Drifting.
+- **2026-12-01 (end-of-day)** — Cerebras +17% on an NVIDIA AI-inference partnership (CNBC, 12-01). At the congressional hearing, Huang says he did not suspect his affair partner was a Chinese spy (PennLive, WBFF, 12-01). NVIDIA newsroom: partners expand US manufacturing. Dan Ives raises his target.
+  **Why it matters:** partnering with an inference-ASIC rival is a notable shift for the platform-moat leg. The hearing testimony is the governance overhang behind the Drifting flag. It is now on the record but resolves nothing. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -289,3 +291,4 @@
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (congressional hearings; Gigabyte banned-chips row; unconfirmed Rubin HBM4 slip); 'fell 33% then jumped 35%' and Khanna items are repeats or recaps; Drift stays Drifting → /dig NVDA --filings-only
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (MS swaps NVDA→AVGO top pick; NYT Trump-ties piece); 'Huang is back' and Khanna items are repeats; Drift stays Drifting → /dig NVDA --filings-only
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (unconfirmed Kyber Galaxy/SpaceX space DC; hearings today); 'Huang is back' and quote pages are repeats; Drift stays Drifting → /dig NVDA --filings-only
+- **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Cerebras inference partnership; Huang hearing testimony; US manufacturing); 'Huang is back' pieces are repeats; Drift stays Drifting → /dig NVDA

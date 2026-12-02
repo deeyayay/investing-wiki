@@ -34,6 +34,8 @@
 
 ---
 - **2026-10-15 (post-open)** — TipRanks: 'Sinks As Earnings Jolt AI Darling' — again conflicts with the FQ1 date of 11-02 logged 10-08; no filing seen (TipRanks, 10-15).
+- **2026-12-01 (end-of-day)** — First production order from OpenLight Photonics; shares +13% (Investing.com, TradingView, Crypto Briefing, 12-01). A Form 4 for Chris Siu was filed the same day (StreetInsider).
+  **Why it matters:** a silicon-photonics production order is a new AI-adjacent customer class, beyond processors, for wafer-level burn-in. Order size is undisclosed. The Form 4 direction is unread. Conviction ↑; Drift unchanged.
 
 ## Social Mentions
 
@@ -92,3 +94,4 @@
 - **2026-11-07 (end-of-day)** — 📰 BRIEF | MATERIAL — 10-Q for FQ1 filed 11-06 plus a 13G/A; the filing should carry the book-to-bill and AI-vs-SiC mix, but it is unread. Headlines repeat the beat. Drift unchanged — /dig AEHR --filings-only
 - **2026-11-10 (end-of-day)** — 📰 BRIEF | MATERIAL (low) — FOX-XP evaluation selection and AI-fueled growth in call coverage (TradingView, TipRanks); 10-Q (11-06) still unread. **Why it matters:** supports AI-pivot leg; no new fact beyond the filing. Drift unchanged.
 - **2026-11-11 (end-of-day)** — 📰 BRIEF | MATERIAL (low) — a new SCHEDULE 13G was filed 11-10 (https://www.sec.gov/Archives/edgar/data/1040470/000159588826000161/0001595888-26-000161-index.htm), so a passive holder has crossed 5%; the filer's identity is not visible in the metadata. Other headlines were unrelated companies. Drift unchanged; the 10-Q is still unread, so /dig AEHR --filings-only stays queued.
+- **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (first OpenLight Photonics production order, +13%; Form 4 noted); quote page skipped; Conviction ↑, Drift unchanged

@@ -80,6 +80,8 @@
   **Why it matters:** this is the third pre-print cut, after Susquehanna and Stifel. It lowers the bar and adds no custom-ASIC fact. Drift unchanged.
 - **2026-11-26 (post-open)** — MLex reports that Marvell and Lumentum face supply-concentration concerns in the merger review and have prepared answers to the objections (11-25). Susquehanna's cut to $225 and the FQ3 previews (options imply ±16%) are repeats.
   **Why it matters:** this is the first sign that regulators are probing the optics supply chain behind the $115B all-stock deal. It adds completion risk to the vertical-integration leg, but the headline names no regulator and no remedy. Drift unchanged. The 1 Dec print comes first.
+- **2026-12-01 (end-of-day)** — FQ3 results: EPS beat by 1c with a strong FQ4 guide (StreetInsider, ChartMill), but headlines disagree on revenue: ChartMill says a miss, Seeking Alpha says in line. The stock slid after hours. The release also updates the Lumentum deal, now described as a two-step merger (Seeking Alpha, Quantisnow, 12-01).
+  **Why it matters:** this is the print the options market priced at ±16%. A strong guide supports the custom-ASIC/interconnect leg, but a revenue miss in a record-DC narrative is the first soft quarter since the 10-07 Investor Day raise. The two-step structure is new deal information. No 8-K in tonight's digest, so the numbers are headline-level. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -166,3 +168,4 @@
 - **2026-11-23 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Susquehanna and Stifel cuts before 1 Dec print); merger-scrutiny repeat; Drift unchanged
 - **2026-11-25 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Oppenheimer PT $325, −6%); Susquehanna, RBC and the 18% sympathy rally are repeats; Drift unchanged
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (MLex merger-review supply concerns); Susquehanna and preview repeats; Drift unchanged
+- **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FQ3 print: EPS beat 1c, revenue miss vs in-line conflict, strong FQ4 guide, Lumentum two-step update); 4.5% pre-print gain skipped; Drift unchanged → /dig MRVL

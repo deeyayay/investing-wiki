@@ -66,6 +66,7 @@ _Evaluated: 2026-06-17_
 | 2026-10-07 | ~$6M follow-on Sonoma orders, lead hyperscale AI customer | ↑ | Repeat order for a second AI chip supports recurring AI burn-in volume; small size, FQ1 results still to verify |
 | 2026-10-12 | Earnings reaction reported as 'crash' (headline-only; conflicts with 10-12 AH report) | → Unresolved | Cannot tell from headlines whether book-to-bill / FY27 guide held. Drift unchanged; /dig AEHR --filings-only to settle. |
 | 2026-11-02 | FQ1 FY27 earnings beat, outlook raised; +15% after hours | ↑ | 8-K item 2.02 filed plus Investing.com headlines confirm the AI-pivot demand leg; numbers not read — /dig --filings-only to size bookings and the guide. |
+| 2026-12-01 | First production order from OpenLight Photonics; +13% | ↑ | Extends the AI pivot into silicon photonics burn-in, widening the TAM leg. Order size undisclosed, so headline-level only. |
 
 ---
 

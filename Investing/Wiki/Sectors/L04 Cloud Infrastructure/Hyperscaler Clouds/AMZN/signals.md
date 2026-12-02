@@ -91,6 +91,8 @@
 
 - **2026-12-01 (post-open)** — Amazon announces a proposed offering of $13 billion in convertible senior notes (Yahoo Finance, 12-01).
   **Why it matters:** this is debt-funded capex. At ~$44B a quarter, AI spend is now running past what operating cash covers on its own, which is the free-cash-flow watch item. It does not touch the AWS-growth leg, and re:Invent is this week. Terms (coupon, conversion premium, use of proceeds) are in the 8-K/prospectus, which is not yet in the digest. Drift unchanged.
+- **2026-12-01 (end-of-day)** — At re:Invent, AWS launches the Trainium3SR chip package and unveils Ergo, an open-weight model (MarketScreener, 12-02). Separately, The Register says the Trainium4 roadmap carries bigger promises than before (hbm-supply topic, 12-01). The stock slipped on the $13B convert (Investing.com).
+  **Why it matters:** new Trainium silicon is direct evidence for the proprietary-silicon moat leg. An open-weight model is a new L02 move. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -161,3 +163,4 @@
 - **2026-11-27 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Bernstein cloud warning; −3.1% Wed); CPSC recall repeat; advent-calendar and outperformance pieces skipped; Drift unchanged
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (AWS AI Docs/Sheets/Slides launch); Black Friday recap skipped; Drift unchanged
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged ($13B convertible notes offering); FCF, technical-setup and Meta-agent-shopping pieces skipped; Drift unchanged
+- **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (re:Invent Trainium3SR + Ergo open-weight model; Trainium4 roadmap); convert repeats and FCF piece skipped; Drift unchanged

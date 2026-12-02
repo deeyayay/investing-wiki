@@ -79,6 +79,7 @@ _Last scored: 2026-06-07 | [[Scoring Rubric]]_
 | 2026-06-01 | CEO William Brennan granted performance-based PSU award with stretch milestones | ↑ | PSU structure ties compensation to long-duration revenue/margin targets rather than time-vesting, strengthening CEO-shareholder alignment and reducing near-term equity overhang risk. |
 | 2026-04-13 (backfilled 2026-09-02) | Announces definitive agreement to acquire DustPhotonics (SiPho PIC developer) for $750M cash + ~0.92M shares upfront, up to 3.21M contingent shares — same day as the ATM raise below, which funded it. Deep pass reads the 04-13 ATM row below as resolved by this: the raise was not "net neutral" absent a deployment — this was the deployment. | ↑ | Never logged at the time; discovered via deep-pass balance-sheet reconciliation. Explains what the 04-13 ATM raise was for and is the real driver of Q1 FY2027's GAAP margin dynamics five months later. |
 | 2026-04-13 | Completed $750M ATM equity offering, raised $736.3M net via 4.8M shares | → | Raises strategic optionality (M&A, R&D, working capital) but adds ~2.8% dilution at elevated valuation; net neutral absent a specific high-return deployment announcement. |
+| 2026-12-01 | FQ2 FY27 8-K 2.02: EPS beat 7c, revenue >2x YoY, higher FQ3 guide | ↑ | The filing plus three headlines confirm the AEC-standard demand leg. Gross margin vs the 68% bar and DustPhotonics contribution are unread, so /dig CRDO --filings-only. |
 
 ---
 

@@ -78,6 +78,8 @@
   **Why it matters:** this is management's first public defence of the deal economics. It is a claim, not numbers; the accretion math lives in the 425/S-4 and the FQ3 print, both still unread. Drift unchanged.
 - **2026-12-01 (post-open)** — CrowdStrike expands its NVIDIA partnership to bring high-performance AI inference to Falcon Guardian (Yahoo Finance, 12-01). Zscaler jumps ~9% pre-market to $260 on its quarterly results and the pending CrowdStrike deal (Kotak Neo, 12-01). Evercore ISI reiterates after the strong print.
   **Why it matters:** the Guardian tie-in extends the 10-21 NVIDIA partnership into a shipped product, which supports the platform-consolidator leg. A strong ZS quarter shrinks the risk that CRWD is buying a deteriorating asset. Accretion math is still unread in the S-4. Drift unchanged.
+- **2026-12-01 (end-of-day)** — Stock Titan says the Zscaler stock merger is expected to stay pending well into 2027 (12-01). Barchart sizes it at ~16% dilution for CRWD holders.
+  **Why it matters:** the long close stretches integration risk and the dilution overhang across all of FY2028 planning. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -147,3 +149,4 @@
 - **2026-11-27 (end-of-day)** — 📰 BRIEF | 5 items + 2 filings triaged, 1 logged (Fiddler AI + Dreadnode $495M); 425s and ZS repeats; Drift unchanged
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CEO defends ZS deal on dilution/cash flow); Q3 preview and Q2 recap skipped; Drift unchanged → /dig CRWD
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (NVIDIA inference in Falcon Guardian; ZS +9% on results); $44B-deal and FQ3-reiteration repeats skipped; Drift unchanged → /dig CRWD
+- **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (ZS merger pending into 2027; ~16% dilution sizing); NVIDIA-partnership and ZS +9% repeats skipped; Drift unchanged → /dig CRWD

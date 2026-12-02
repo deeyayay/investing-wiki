@@ -55,7 +55,8 @@
   **Why it matters:** this removes a litigation overhang on the core AEC/SerDes IP. The terms (royalty or cross-license) are unknown until a filing.
 - **2026-11-20 (end-of-day)** — Stifel keeps Buy and cuts its price target to $250 from $310 (TradingView, GuruFocus, 11-20).
   **Why it matters:** a valuation reset in the sector-wide AI selloff rather than a fundamental downgrade, because the rating is held. No thesis leg moves.
-
+- **2026-12-01 (end-of-day)** — 8-K items 2.02/9.01 filed 12-01 (https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/0001628280-26-076473-index.htm): FQ2 FY27 results. Headlines: EPS beat by 7c, revenue more than doubled YoY, FQ3 guide points to further growth (StreetInsider, TradingView, 12-01).
+  **Why it matters:** the primary source confirms the AEC demand leg for a second straight quarter after the Stifel PT cut. Guide figures and gross margin are not yet read from the exhibit. Conviction ↑; Drift unchanged.
 
 ## Social Mentions
 
@@ -111,3 +112,4 @@
 - **2026-11-05 (end-of-day)** — 📰 BRIEF | MATERIAL (low) — Credo and Oracle win OCP approval for two optical-transceiver telemetry standards (company release). **Why it matters:** standards-setting supports the optical-expansion leg; no revenue effect. Drift unchanged
 - **2026-11-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Marvell patent settlement); Drift unchanged
 - **2026-11-20 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Stifel PT $310→$250, Buy kept); patent settlement repeat
+- **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + 8-K triaged, 1 logged (FQ2 8-K 2.02: beat, revenue >2x YoY, FQ3 guide up); preview skipped; Conviction ↑, Drift unchanged

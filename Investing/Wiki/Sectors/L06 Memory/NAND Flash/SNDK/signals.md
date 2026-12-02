@@ -87,6 +87,8 @@
   **Why it matters:** this is the third sell-side or pricing caution since 11-17. The demand leg is untouched, so price action stays the Drifting driver. Drift stays Drifting.
 - **2026-11-25 (end-of-day)** — TrendForce warns of NAND oversupply; Micron −10% on it (Crypto Briefing, 11-25). ad-hoc-news: 'SanDisk's buyback math meets a cooling NAND tape' (11-25).
   **Why it matters:** TrendForce has moved from 1Q27 contracts 'flat to −5%' (11-20) to an oversupply warning, and that is the third pricing downgrade since 11-17. It hits the pricing-durability leg directly. Conviction ↓; Drift stays Drifting.
+- **2026-12-01 (end-of-day)** — Rosenblatt cuts its price target to $300 and the stock falls (StreetInsider, ad-hoc-news, 12-01).
+  **Why it matters:** this is the fifth NAND-pricing caution since 11-17, the same day Goldman cut Kioxia on the NAND outlook. The pricing-durability leg is still the pressure point. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -180,3 +182,4 @@
 - **2026-11-20 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (TrendForce 1Q27 NAND contract flat to −5%; post-split sub-$80); Conviction ↓; Drift stays Drifting
 - **2026-11-25 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Evercore cut, −12%; contract-floor framing); IBD/FXLeaders recaps skipped; Drift stays Drifting
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (TrendForce NAND oversupply); contract-floor and earnings recaps skipped; Conviction ↓, Drift stays Drifting
+- **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Rosenblatt PT cut to $300); '−60%' and Fool comparison recaps skipped; Drift stays Drifting
