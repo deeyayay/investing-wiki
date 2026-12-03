@@ -170,6 +170,8 @@
   **Why it matters:** partnering with an inference-ASIC rival is a notable shift for the platform-moat leg. The hearing testimony is the governance overhang behind the Drifting flag. It is now on the record but resolves nothing. Drift stays Drifting.
 - **2026-12-02 (post-open)** — Yahoo Finance reports DOJ subpoenas to NVIDIA in China chip-smuggling probes, with lawmakers preparing a wider export investigation; shares fall and Nasdaq futures drop ~1% pre-market (12-02). Wells Fargo reiterates on the supply ramp.
   **Why it matters:** a federal probe on top of yesterday's hearings turns the export-control leg into an active legal overhang. **The headline and the pre-market move agree (down)**, and the selling spread to MU and SNDK. Headline only, no filing; Drift stays Drifting → /dig NVDA --filings-only.
+- **2026-12-02 (end-of-day)** — IBD: Huang faces a Senate hearing (12-03). Barron's frames Broadcom's print as more important with NVIDIA "in Washington's crosshairs" (12-02).
+  **Why it matters:** the DOJ subpoenas have escalated to a Senate appearance, so the regulatory/governance overhang is still widening, not resolving. There is still no 8-K in the digest. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -295,3 +297,4 @@
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (unconfirmed Kyber Galaxy/SpaceX space DC; hearings today); 'Huang is back' and quote pages are repeats; Drift stays Drifting → /dig NVDA --filings-only
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Cerebras inference partnership; Huang hearing testimony; US manufacturing); 'Huang is back' pieces are repeats; Drift stays Drifting → /dig NVDA
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (DOJ subpoenas / wider export probe, shares and futures down pre-market); Cerebras and Ives pieces are repeats; Drift stays Drifting → /dig NVDA
+- **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Senate hearing after DOJ subpoenas); Cerebras and Trump-stake pieces are repeats; Drift stays Drifting → /dig NVDA --filings-only

@@ -95,6 +95,8 @@
   **Why it matters:** new Trainium silicon is direct evidence for the proprietary-silicon moat leg. An open-weight model is a new L02 move. Drift unchanged.
 - **2026-12-02 (post-open)** — OpenAI and AWS expand their partnership to add cyber models (Benzinga, 12-02). Separately, Amazon pays $20.6M to settle a California waste and customer-records case (MarketScreener, 12-01).
   **Why it matters:** a wider OpenAI workload on AWS supports the AWS backlog leg. The settlement is immaterial at Amazon's scale. The $13B convert items repeat. Drift unchanged.
+- **2026-12-02 (end-of-day)** — Amazon prices its $13B convertible senior notes at a 0.75% coupon (Business Wire, 12-02). Benzinga notes the dilution protection has limits.
+  **Why it matters:** this closes the 12-01 offering at a cheap coupon. It funds the capex leg, but it confirms that AI spending is outrunning operating cash flow, so FCF is now the watch item. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -167,3 +169,4 @@
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged ($13B convertible notes offering); FCF, technical-setup and Meta-agent-shopping pieces skipped; Drift unchanged
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (re:Invent Trainium3SR + Ergo open-weight model; Trainium4 roadmap); convert repeats and FCF piece skipped; Drift unchanged
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (OpenAI–AWS cyber-model expansion); $20.6M CA settlement immaterial; convert repeats; Drift unchanged
+- **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($13B convert priced at 0.75%); re:Invent and dip pieces are repeats; Drift unchanged
