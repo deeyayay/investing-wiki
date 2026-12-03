@@ -82,6 +82,8 @@
   **Why it matters:** the long close stretches integration risk and the dilution overhang across all of FY2028 planning. Drift unchanged.
 - **2026-12-02 (end-of-day)** — 425 filed 12-02 (https://www.sec.gov/Archives/edgar/data/1535527/000110465926133756/0001104659-26-133756-index.htm): a new business-combination communication on the Zscaler deal. Three Form 4s (11-30, 12-02) look like routine insider filings.
   **Why it matters:** the company is still putting deal communications on file. The content is unread and may carry the accretion or dilution framing the /dig is waiting for. Google News returned 429 for CRWD this run, so headlines were not checked. Drift unchanged.
+- **2026-12-03 (post-open)** — Mizuho cuts its CrowdStrike target to $200; shares slip 1.98% (TradingView, 12-03). The Q3 call detailed the $43.9B Zscaler deal, and Zscaler outlined a shorter stock purchase period among the merger changes (Yahoo Finance, Stock Titan, 12-02). The 425 repeats.
+  **Why it matters:** the target cut and the dip point the same way. The size of the ZS deal ($43.9B) is now on the record, which makes integration and dilution the near-term thesis question rather than ARR. Drift unchanged; /dig CRWD stays queued.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -153,3 +155,4 @@
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (NVIDIA inference in Falcon Guardian; ZS +9% on results); $44B-deal and FQ3-reiteration repeats skipped; Drift unchanged → /dig CRWD
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (ZS merger pending into 2027; ~16% dilution sizing); NVIDIA-partnership and ZS +9% repeats skipped; Drift unchanged → /dig CRWD
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 425 + 3 Form 4 triaged, 1 logged (new ZS-deal 425); news fetch failed (429); Drift unchanged → /dig CRWD
+- **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + 425 triaged, 1 logged (Mizuho PT cut to $200, −2%; $43.9B ZS deal terms on call); 425 repeats; Drift unchanged → /dig CRWD

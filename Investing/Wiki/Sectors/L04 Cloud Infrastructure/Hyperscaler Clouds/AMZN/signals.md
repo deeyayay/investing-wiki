@@ -97,6 +97,8 @@
   **Why it matters:** a wider OpenAI workload on AWS supports the AWS backlog leg. The settlement is immaterial at Amazon's scale. The $13B convert items repeat. Drift unchanged.
 - **2026-12-02 (end-of-day)** — Amazon prices its $13B convertible senior notes at a 0.75% coupon (Business Wire, 12-02). Benzinga notes the dilution protection has limits.
   **Why it matters:** this closes the 12-01 offering at a cheap coupon. It funds the capex leg, but it confirms that AI spending is outrunning operating cash flow, so FCF is now the watch item. Drift unchanged.
+- **2026-12-03 (post-open)** — KED Global: Amazon teams up with Samsung and SK Hynix on HBM4/HBM4E for its next AI chip (topic feed, 12-03). KeyBanc reiterates Overweight at re:Invent (12-03). AWS physical-AI push at re:Invent: hybrid edge and 45-day deployments (Dealroom, 12-03).
+  **Why it matters:** locking HBM4/4E supply for the next Trainium is the hard input behind the proprietary-silicon leg, at a time when HBM is contracted out years ahead. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -170,3 +172,4 @@
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (re:Invent Trainium3SR + Ergo open-weight model; Trainium4 roadmap); convert repeats and FCF piece skipped; Drift unchanged
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (OpenAI–AWS cyber-model expansion); $20.6M CA settlement immaterial; convert repeats; Drift unchanged
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($13B convert priced at 0.75%); re:Invent and dip pieces are repeats; Drift unchanged
+- **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (HBM4/4E supply with Samsung/SK Hynix for next AI chip; KeyBanc OW); convert and re:Invent pieces repeat; Drift unchanged

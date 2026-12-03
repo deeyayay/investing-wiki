@@ -73,6 +73,8 @@
   **Why it matters:** if the shelf registers resale by existing holders, it is a supply overhang and not new issuance by AMD. That would revise the 11-23 reading of a capital-raising shelf. Read the prospectus for the selling holder in /dig AMD. Drift unchanged.
 - **2026-11-27 (post-open)** — Erste Group downgrades AMD to Hold (Quantisnow, MarketBeat, 11-27). The headlines carry no reasoning or price target.
   **Why it matters:** a second negative tape item this week, after the resale-filing dilution story. It is a mid-tier European house and no thesis leg is named, so it is sentiment and not evidence. Drift unchanged.
+- **2026-12-03 (post-open)** — AMD and HPE expand their collaboration on rack-scale AI infrastructure for enterprise workloads (MarketScreener, 12-02). Waymo hands a chip contract to AMD (AD HOC NEWS via GOOGL feed, 12-02).
+  **Why it matters:** two customer wins in one session, rack-scale with an OEM and an autonomy chip at Alphabet's Waymo. Both support the "credible alternative" leg beyond the hyperscaler GPU fight. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -147,3 +149,4 @@
 - **2026-11-23 (end-of-day)** — 📰 BRIEF | 2 filings + 3 items triaged, 1 logged (S-3ASR shelf; Bernstein Buy); 8-K 5.03 repeat; Drift unchanged
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (resale-filing dilution, −6% pre-market 11-25); S-3ASR repeat; quantum-AI PR skipped; Drift unchanged
 - **2026-11-27 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Erste downgrade to Hold); S-3ASR repeat; quote-page and Form 4 noise; Drift unchanged
+- **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (HPE rack-scale expansion; Waymo chip contract); comparison pages and Form 4 skipped; Drift unchanged

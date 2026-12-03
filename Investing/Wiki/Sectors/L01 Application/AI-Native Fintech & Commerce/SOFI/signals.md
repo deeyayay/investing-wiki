@@ -72,6 +72,8 @@
   **Why it matters:** names the infrastructure vendor behind SoFiUSD — detail on the B2B/stablecoin thread, no revenue figure. The 52-week-low story repeats last night.
 - **2026-12-02 (post-open)** — SoFi rises on insider buying and an AI platform launch (scanx, 12-02). Rothschild & Co Redburn initiates at Hold with a $16 target (Moomoo, 12-01).
   **Why it matters:** the insider buying is a sentiment marker. The AI platform has no disclosed revenue, and the Hold initiation is the valuation counterweight after a 73% run. Drift unchanged.
+- **2026-12-03 (post-open)** — SoFi integrates stablecoin settlement with the Mastercard network (scanx, 12-02).
+  **Why it matters:** a new product rail through a card network, which extends the Galileo/B2B leg into crypto settlement. The regulatory exposure is new. Drift unchanged.
 
 ## Social Mentions
 
@@ -134,3 +136,4 @@
 - **2026-11-23 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (stablecoin payments expansion; unnamed upgrade)
 - **2026-11-24 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BitGo picked for SoFiUSD); 52-week low repeat
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (insider buying + AI platform; Redburn Hold $16); FICO-program and fair-value recaps skipped; Drift unchanged
+- **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (stablecoin settlement on Mastercard); insider-buying item repeats; valuation pieces skipped; Drift unchanged

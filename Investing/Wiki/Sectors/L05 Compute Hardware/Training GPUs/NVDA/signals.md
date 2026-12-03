@@ -172,6 +172,8 @@
   **Why it matters:** a federal probe on top of yesterday's hearings turns the export-control leg into an active legal overhang. **The headline and the pre-market move agree (down)**, and the selling spread to MU and SNDK. Headline only, no filing; Drift stays Drifting → /dig NVDA --filings-only.
 - **2026-12-02 (end-of-day)** — IBD: Huang faces a Senate hearing (12-03). Barron's frames Broadcom's print as more important with NVIDIA "in Washington's crosshairs" (12-02).
   **Why it matters:** the DOJ subpoenas have escalated to a Senate appearance, so the regulatory/governance overhang is still widening, not resolving. There is still no 8-K in the digest. Drift stays Drifting.
+- **2026-12-03 (post-open)** — Form 3 (initial statement of beneficial ownership) filed 12-02 (https://www.sec.gov/Archives/edgar/data/1045810/000119764926000015/0001197649-26-000015-index.htm): a new insider. AFP: the tech rebound stalls after US lawmakers grill the NVIDIA chief (12-02); Forbes and IBD report a surprise Huang appearance and a fall after the hearing. Global Finance runs "Nvidia CEO Jensen Huang Returns" (topic feed, 12-02).
+  **Why it matters:** the Form 3 plus a "Huang returns" headline could mean a leadership change that reverses the 11-12 item 5.02 resignation, which would bear directly on the drift reason. Headlines alone cannot settle it; the Form 3 names the filer. Drift stays Drifting → /dig NVDA --filings-only.
 
 ## Social Mentions
 
@@ -298,3 +300,4 @@
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Cerebras inference partnership; Huang hearing testimony; US manufacturing); 'Huang is back' pieces are repeats; Drift stays Drifting → /dig NVDA
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (DOJ subpoenas / wider export probe, shares and futures down pre-market); Cerebras and Ives pieces are repeats; Drift stays Drifting → /dig NVDA
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Senate hearing after DOJ subpoenas); Cerebras and Trump-stake pieces are repeats; Drift stays Drifting → /dig NVDA --filings-only
+- **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + Form 3 + topic triaged, 1 logged (new-insider Form 3; lawmakers grill CEO; "Huang returns" headline); Polcari valuation take skipped; Drift stays Drifting → /dig NVDA --filings-only

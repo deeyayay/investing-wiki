@@ -84,6 +84,8 @@
   **Why it matters:** this is the print the options market priced at ±16%. A strong guide supports the custom-ASIC/interconnect leg, but a revenue miss in a record-DC narrative is the first soft quarter since the 10-07 Investor Day raise. The two-step structure is new deal information. No 8-K in tonight's digest, so the numbers are headline-level. Drift unchanged.
 - **2026-12-02 (end-of-day)** — Summit Insights downgrades Marvell, citing risk from the shift to co-packaged optics (Investing.com, 12-02). Shares fell 6.6% pre-market with heavy put activity (Moomoo). The FQ3 call is reported as lifting the outlook on AI networking demand (TradingView).
   **Why it matters:** this is the first sell-side downgrade aimed at a thesis leg rather than at price. CPO would move optics off the pluggable DSP that underpins the interconnect half of the thesis. The Lumentum deal partly hedges that risk. It is an analyst argument with no new fact behind it, so Drift is unchanged and /dig MRVL now has a specific question to answer.
+- **2026-12-03 (post-open)** — Goldman Sachs: Marvell "further raises guidance", with strong momentum in core interconnect and custom compute (TechFlow, 12-03). DigiTimes: guidance lifted again on AI demand, and forecasts now hinge on capacity allocation (12-03).
+  **Why it matters:** a second-source read that the FQ3 outlook was *raised*, which supports both legs (custom ASIC + interconnect) against yesterday's Summit CPO downgrade. DigiTimes names the new constraint: supply, not demand. Drift unchanged; the CPO question still goes to /dig.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -172,3 +174,4 @@
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (MLex merger-review supply concerns); Susquehanna and preview repeats; Drift unchanged
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FQ3 print: EPS beat 1c, revenue miss vs in-line conflict, strong FQ4 guide, Lumentum two-step update); 4.5% pre-print gain skipped; Drift unchanged → /dig MRVL
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Summit downgrade on CPO risk; −6.6% pre-market; call lifts outlook); print recaps are repeats; Drift unchanged → /dig MRVL
+- **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman/DigiTimes: guide raised again, now capacity-gated); options-flow and Lumentum op-ed skipped; Drift unchanged → /dig MRVL

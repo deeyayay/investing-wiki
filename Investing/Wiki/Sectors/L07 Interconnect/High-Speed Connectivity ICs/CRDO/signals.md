@@ -61,6 +61,8 @@
   **Why it matters:** the revenue leg is confirmed by the 8-K, but the market priced the margin guide, not the beat. Last night's ↑ stands on revenue; whether the GM step-down is mix (DustPhotonics/optical) or pricing is the /dig question. Drift unchanged.
 - **2026-12-02 (end-of-day)** — 10-Q for FQ2 FY27 filed 12-02 (https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/0001628280-26-076748-index.htm). The guidance headlines (StreetInsider, MarketScreener) repeat last night's 8-K.
   **Why it matters:** the primary source for the gross-margin question (mix or pricing) is now on file. Only the filing metadata is in the digest, so the answer waits for /dig CRDO --filings-only. Drift unchanged.
+- **2026-12-03 (post-open)** — Needham cuts its Credo target to $200 on soft guidance (Investing.com, 12-02). Yahoo Finance: shares slip after Q2 results "highlight customer risk" (12-02). The 8-K and 10-Q repeat.
+  **Why it matters:** the sell-side is now marking down on the guide, and the "customer risk" framing points at concentration (the hyperscaler AEC leg), not just margin. Both questions are answerable from the FQ2 10-Q already on file. Drift unchanged → /dig CRDO --filings-only.
 
 ## Social Mentions
 
@@ -119,3 +121,4 @@
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + 8-K triaged, 1 logged (FQ2 8-K 2.02: beat, revenue >2x YoY, FQ3 guide up); preview skipped; Conviction ↑, Drift unchanged
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items + 8-K triaged, 1 logged (GM guide drags shares −11% AH); 8-K and EPS-beat items are repeats; Drift unchanged → /dig CRDO --filings-only
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 10-Q + 3 items triaged, 1 logged (FQ2 10-Q on file); guidance headlines are repeats; Drift unchanged → /dig CRDO --filings-only
+- **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + 8-K/10-Q triaged, 1 logged (Needham PT cut to $200; customer-risk framing); filings repeat; Drift unchanged → /dig CRDO --filings-only
