@@ -75,6 +75,9 @@
 - **2026-12-03 (post-open)** — SoFi integrates stablecoin settlement with the Mastercard network (scanx, 12-02).
   **Why it matters:** a new product rail through a card network, which extends the Galileo/B2B leg into crypto settlement. The regulatory exposure is new. Drift unchanged.
 
+- **2026-12-03 (end-of-day)** — Goldman Sachs maintains Hold and cuts its SoFi target to $16 (Moomoo, 12-03).
+  **Why it matters:** this is the second Hold at $16 in three days (Redburn initiated there on 12-01). Price-target consensus is settling well below the thesis. No reasoning is visible. Drift unchanged.
+
 ## Social Mentions
 
 | Date | Signal | Source |
@@ -137,3 +140,4 @@
 - **2026-11-24 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BitGo picked for SoFiUSD); 52-week low repeat
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (insider buying + AI platform; Redburn Hold $16); FICO-program and fair-value recaps skipped; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (stablecoin settlement on Mastercard); insider-buying item repeats; valuation pieces skipped; Drift unchanged
+- **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman Hold, PT cut to $16); stablecoin and valuation pieces repeat; Drift unchanged

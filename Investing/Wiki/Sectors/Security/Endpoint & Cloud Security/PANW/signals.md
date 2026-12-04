@@ -92,6 +92,8 @@
 - **2026-11-30 (end-of-day)** — Palo Alto jumps ~11% back above $400 as lawsuit concerns ease; coverage pairs the move with the strong FQ1 results and guide (StreetInsider, Breakingthenews, FXLeaders, GuruFocus, 11-30).
   **Why it matters:** the market is discounting the 11-25 whistleblower accounting suit, but a rebound in price is not a ruling on the allegation. The suit still goes at how NGS ARR is booked. Keep /dig on reading the complaint. Drift unchanged.
 
+- **2026-12-03 (end-of-day)** — Palo Alto surges 9–14% to a new high after OpenAI, Google and Microsoft call for an encryption upgrade; the NSA issues a post-quantum advisory, and TD Cowen calls it a multi-year security upgrade cycle (GuruFocus, Coinpaper, TradingView, 12-03).
+  **Why it matters:** a forced post-quantum migration is a platform-refresh tailwind that fits the consolidation thesis. The move is sector-wide (Zscaler +16%, SailPoint up), so it is demand for the category, not share for PANW. The whistleblower complaint is still unread. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -162,3 +164,4 @@
 - **2026-11-25 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (NGINX code-execution advisory); Applied Compute, Terra, CRWD–ZS and guidance repeats
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (whistleblower accounting-fraud suit → /dig); Terra repeat; Drift unchanged
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (+11% as lawsuit concerns ease); FQ1 transcript repeat skipped; Drift unchanged → /dig PANW (complaint)
+- **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (+14% to new high on PQC encryption-upgrade cycle); IPO-return listicle skipped; Drift unchanged → /dig PANW (complaint)

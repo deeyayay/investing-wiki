@@ -100,6 +100,9 @@
 - **2026-12-03 (post-open)** — KED Global: Amazon teams up with Samsung and SK Hynix on HBM4/HBM4E for its next AI chip (topic feed, 12-03). KeyBanc reiterates Overweight at re:Invent (12-03). AWS physical-AI push at re:Invent: hybrid edge and 45-day deployments (Dealroom, 12-03).
   **Why it matters:** locking HBM4/4E supply for the next Trainium is the hard input behind the proprietary-silicon leg, at a time when HBM is contracted out years ahead. Drift unchanged.
 
+- **2026-12-03 (end-of-day)** — President Capital cuts its Amazon target to $311 from $406 (marketscreener, 12-03). Wccftech details an HBM-less Trainium3SR configuration claiming a 41 PB/s bandwidth boost, with caveats on fitting frontier models (topic feed, 12-03).
+  **Why it matters:** an HBM-less Trainium variant, if it ships, extends the custom-silicon cost leg of the thesis. The 23% target cut comes without visible reasoning. Drift unchanged.
+
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
 
@@ -173,3 +176,4 @@
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (OpenAI–AWS cyber-model expansion); $20.6M CA settlement immaterial; convert repeats; Drift unchanged
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($13B convert priced at 0.75%); re:Invent and dip pieces are repeats; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (HBM4/4E supply with Samsung/SK Hynix for next AI chip; KeyBanc OW); convert and re:Invent pieces repeat; Drift unchanged
+- **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (President Capital PT $406→$311; HBM-less Trainium3SR); convert and KeyBanc pieces repeat; Drift unchanged

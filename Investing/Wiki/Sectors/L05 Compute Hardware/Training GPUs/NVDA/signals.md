@@ -175,6 +175,9 @@
 - **2026-12-03 (post-open)** — Form 3 (initial statement of beneficial ownership) filed 12-02 (https://www.sec.gov/Archives/edgar/data/1045810/000119764926000015/0001197649-26-000015-index.htm): a new insider. AFP: the tech rebound stalls after US lawmakers grill the NVIDIA chief (12-02); Forbes and IBD report a surprise Huang appearance and a fall after the hearing. Global Finance runs "Nvidia CEO Jensen Huang Returns" (topic feed, 12-02).
   **Why it matters:** the Form 3 plus a "Huang returns" headline could mean a leadership change that reverses the 11-12 item 5.02 resignation, which would bear directly on the drift reason. Headlines alone cannot settle it; the Form 3 names the filer. Drift stays Drifting → /dig NVDA --filings-only.
 
+- **2026-12-03 (end-of-day)** — At the hearing Huang blamed supply-chain "leakages" for chip smuggling and defended NVIDIA's exports (TechCrunch, Northeastern, 12-03). Benzinga runs "Nvidia AI Supply Chain Hits Wall, Server Shipments Grind To a Halt" (topic feed, 12-03); TechTarget says the federal scrutiny raises supply-chain risk for AI buyers.
+  **Why it matters:** a halt in server shipments would hit the revenue line directly, not just the multiple. It is one headline with no scope (which servers, which region, export-gated or not), so it goes to /dig rather than moving drift. Drift stays Drifting.
+
 ## Social Mentions
 
 | Date | Signal | Source |
@@ -301,3 +304,4 @@
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (DOJ subpoenas / wider export probe, shares and futures down pre-market); Cerebras and Ives pieces are repeats; Drift stays Drifting → /dig NVDA
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Senate hearing after DOJ subpoenas); Cerebras and Trump-stake pieces are repeats; Drift stays Drifting → /dig NVDA --filings-only
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + Form 3 + topic triaged, 1 logged (new-insider Form 3; lawmakers grill CEO; "Huang returns" headline); Polcari valuation take skipped; Drift stays Drifting → /dig NVDA --filings-only
+- **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + Form 3 + topic triaged, 1 logged (Huang blames "leakages" at hearing; "server shipments grind to a halt" headline, unscoped); Polcari take and Form 3 repeat; Drift stays Drifting → /dig NVDA

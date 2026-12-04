@@ -203,6 +203,9 @@
 - **2026-12-03 (post-open)** — Goldman Sachs upgrades Micron to Buy with a $1,100 target; MU +2% pre-market, SNDK +2% in sympathy (24/7 Wall St., 12-03). Separately, Startup Fortune says shares fell to $719 on 12-02 on the chip selloff and "a DRAM lawsuit" (12-03). Topic feed: Micron is reported recruiting HBM engineers from Samsung and SK Hynix in Korea, and Amazon is reported teaming with Samsung and SK Hynix on HBM4/HBM4E for its next AI chip (KED Global, 12-03).
   **Why it matters:** the upgrade and the pre-market bounce point the same way, reversing yesterday's DOJ-sympathy dip. The DRAM lawsuit is new and unsized: it may be a pricing/antitrust claim, which would touch the pricing leg, so it goes to /dig. If Micron is absent from Amazon's HBM4 supplier list, that is a share read-across against the HBM leg on one customer. Drift unchanged.
 
+- **2026-12-03 (end-of-day)** — AD HOC NEWS: Micron's long-term agreements now stretch past 2031, alongside a buyback restart and mixed memory pricing (12-03). Topic feed: Wccftech details Amazon's HBM-less Trainium3SR configuration, and MiniMax says its 2.74T-parameter M4 needs less HBM (12-03).
+  **Why it matters:** LTAs past 2031 would extend the contracted-demand leg well beyond CY2026. Two HBM-intensity counter-signals arrive the same day (an HBM-less Amazon part, a model built to need less HBM). Neither is sized and both are headline-level. Drift unchanged; add both to the /dig MU list.
+
 ## Social Mentions
 
 | Date | Signal | Source |
@@ -323,3 +326,4 @@
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (company warns DRAM tighter in 2027–28, +4% pre-open; Taoyuan dispute deepens; Rubin HBM4-slip claim); Fool and Pershing recaps skipped; Conviction ↑, Drift unchanged → /dig MU
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (2027 HBM mostly contracted; $250B US build claim); buyback and Cramer items are repeats; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Goldman upgrade to Buy $1,100, +2% pre-market; new DRAM lawsuit; Amazon HBM4 picks Samsung/SK Hynix); buyback and P/E pieces are repeats; Drift unchanged → /dig MU
+- **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (LTAs past 2031 + buyback restart; HBM-less Trainium3SR and MiniMax M4 as HBM-intensity watch items); Goldman upgrade and $719 lawsuit pieces repeat; Drift unchanged → /dig MU

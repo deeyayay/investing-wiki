@@ -85,6 +85,9 @@
 - **2026-12-03 (post-open)** — Mizuho cuts its CrowdStrike target to $200; shares slip 1.98% (TradingView, 12-03). The Q3 call detailed the $43.9B Zscaler deal, and Zscaler outlined a shorter stock purchase period among the merger changes (Yahoo Finance, Stock Titan, 12-02). The 425 repeats.
   **Why it matters:** the target cut and the dip point the same way. The size of the ZS deal ($43.9B) is now on the record, which makes integration and dilution the near-term thesis question rather than ARR. Drift unchanged; /dig CRWD stays queued.
 
+- **2026-12-03 (end-of-day)** — Zscaler climbs 16% on the NSA post-quantum advisory while the CrowdStrike takeover awaits approval (Kalkine, 12-03).
+  **Why it matters:** if the consideration is stock at a fixed ratio, a ZS rally does not change CRWD's dilution; if it is part cash or the ratio floats, the $43.9B price moves. The 425s should say which. Drift unchanged.
+
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
 
@@ -156,3 +159,4 @@
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (ZS merger pending into 2027; ~16% dilution sizing); NVIDIA-partnership and ZS +9% repeats skipped; Drift unchanged → /dig CRWD
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 425 + 3 Form 4 triaged, 1 logged (new ZS-deal 425); news fetch failed (429); Drift unchanged → /dig CRWD
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + 425 triaged, 1 logged (Mizuho PT cut to $200, −2%; $43.9B ZS deal terms on call); 425 repeats; Drift unchanged → /dig CRWD
+- **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + 425 triaged, 1 logged (ZS +16% on PQC advisory with deal pending); NVIDIA/AWS and $43.9B pieces repeat; Drift unchanged → /dig CRWD

@@ -101,6 +101,9 @@
 - **2026-12-02 (post-open)** — ad-hoc-news reports SK Hynix mapping a path to a 14.1% stake in Kioxia while doubling its buyback orders and denying Ohio plant plans (12-02).
   **Why it matters:** a competitor taking a large, direct stake changes the ownership and strategic picture (overhang, or alignment on capacity discipline). It is one low-credibility source, so it goes to /dig. The Goldman cut repeats. Drift stays Drifting.
 
+- **2026-12-03 (end-of-day)** — AD HOC NEWS: Kioxia is trading market share for margin, with multi-year NAND deals locking in price floors (12-02). TechRadar: Kioxia pitches enterprise SSDs as a viable alternative to HBM and has signed NVIDIA for a demo (topic feed, 12-04).
+  **Why it matters:** price floors in multi-year deals are the first item in two weeks that pushes back on the pricing leg rather than against it. The source is low-tier and no terms are given. The NVIDIA SSD channel firms up from talk to a named demo. Drift stays Drifting until /dig reads the terms.
+
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
 
@@ -185,3 +188,4 @@
 - **2026-11-27 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Asian chip selloff vs cheapest-blue-chip read; Korea Herald HBM-challenger framing); GP2 and NVIDIA-fix repeats; MRVL options piece off-topic
 - **2026-12-01 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman target cut; NAND price-fall earnings risk); quote pages skipped; **drift flagged → Drifting** → /dig 285A.T
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (SK Hynix 14.1% stake path, single source); Goldman cut repeats; Drift stays Drifting → /dig 285A.T
+- **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (multi-year price-floor deals; NVIDIA SSD-as-HBM demo); SK Hynix stake path repeats; quote pages skipped; Drift stays Drifting → /dig 285A.T
