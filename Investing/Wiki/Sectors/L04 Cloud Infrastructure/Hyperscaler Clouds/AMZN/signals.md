@@ -102,6 +102,8 @@
 
 - **2026-12-03 (end-of-day)** — President Capital cuts its Amazon target to $311 from $406 (marketscreener, 12-03). Wccftech details an HBM-less Trainium3SR configuration claiming a 41 PB/s bandwidth boost, with caveats on fitting frontier models (topic feed, 12-03).
   **Why it matters:** an HBM-less Trainium variant, if it ships, extends the custom-silicon cost leg of the thesis. The 23% target cut comes without visible reasoning. Drift unchanged.
+- **2026-12-04 (post-open)** — Amazon reserves 120 more Blue Origin launches for its 5,000+ satellite LEO network (Investing.com, Blockonomi, 12-03/04).
+  **Why it matters:** this is capex outside the AWS/Trainium thesis. It competes for the same cash pool as the $44B/quarter data-center spend but does not touch a thesis leg. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -177,3 +179,4 @@
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($13B convert priced at 0.75%); re:Invent and dip pieces are repeats; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (HBM4/4E supply with Samsung/SK Hynix for next AI chip; KeyBanc OW); convert and re:Invent pieces repeat; Drift unchanged
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (President Capital PT $406→$311; HBM-less Trainium3SR); convert and KeyBanc pieces repeat; Drift unchanged
+- **2026-12-04 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (120 Blue Origin launches for Kuiper); Ackman/NYC delivery-bill story and President Capital cut repeat; Drift unchanged

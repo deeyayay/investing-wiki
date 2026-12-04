@@ -94,6 +94,8 @@
 
 - **2026-12-03 (end-of-day)** — Palo Alto surges 9–14% to a new high after OpenAI, Google and Microsoft call for an encryption upgrade; the NSA issues a post-quantum advisory, and TD Cowen calls it a multi-year security upgrade cycle (GuruFocus, Coinpaper, TradingView, 12-03).
   **Why it matters:** a forced post-quantum migration is a platform-refresh tailwind that fits the consolidation thesis. The move is sector-wide (Zscaler +16%, SailPoint up), so it is demand for the category, not share for PANW. The whistleblower complaint is still unread. Drift unchanged.
+- **2026-12-04 (post-open)** — BTIG keeps its Buy rating and raises its target to $517 from $442, after yesterday's post-quantum encryption rally (TradingView, 12-04).
+  **Why it matters:** the sell-side is following the move up. The rating and the tape agree, but the catalyst (the PQC migration) lifts the whole category. Drift unchanged; the whistleblower complaint is still unread → /dig PANW.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -165,3 +167,4 @@
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (whistleblower accounting-fraud suit → /dig); Terra repeat; Drift unchanged
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (+11% as lawsuit concerns ease); FQ1 transcript repeat skipped; Drift unchanged → /dig PANW (complaint)
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (+14% to new high on PQC encryption-upgrade cycle); IPO-return listicle skipped; Drift unchanged → /dig PANW (complaint)
+- **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BTIG PT $442→$517); PQC-rally items repeat; IPO-return listicle skipped; Drift unchanged → /dig PANW (complaint)

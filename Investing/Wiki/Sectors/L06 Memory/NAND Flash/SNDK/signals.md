@@ -91,6 +91,8 @@
   **Why it matters:** this is the fifth NAND-pricing caution since 11-17, the same day Goldman cut Kioxia on the NAND outlook. The pricing-durability leg is still the pressure point. Drift stays Drifting.
 - **2026-12-02 (post-open)** — Fox Advisors downgrades SanDisk to Equal-Weight (scanx, 12-01). The stock falls ~5% pre-market as the DOJ's NVIDIA subpoena hits AI chip stocks (24/7 Wall St., 12-02).
   **Why it matters:** this is the second sell-side step-down in two days, after Rosenblatt. The downgrade and the opening move point the same way (down), but the selling is sector-wide, not SanDisk-specific. Drift stays Drifting.
+- **2026-12-04 (post-open)** — Goldman Sachs cuts its SanDisk target to $180 (AD HOC NEWS, 12-04). This comes on the same note that upgraded MU, so Goldman is separating DRAM/HBM from NAND. The CEO says investors are reading too much into falling flash spot prices (Yahoo, 12-03).
+  **Why it matters:** Goldman now favors HBM over NAND, which lines up with the drifting pricing leg. It is the third sell-side cut in four sessions, after Rosenblatt and Fox. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -186,3 +188,4 @@
 - **2026-11-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (TrendForce NAND oversupply); contract-floor and earnings recaps skipped; Conviction ↓, Drift stays Drifting
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Rosenblatt PT cut to $300); '−60%' and Fool comparison recaps skipped; Drift stays Drifting
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Fox Advisors downgrade; −5% pre-market on the NVDA probe); Rosenblatt and Fool repeats; Drift stays Drifting
+- **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman PT cut to $180; CEO pushes back on spot prices); $15.5B-buyback op-ed and MU-sympathy repeat skipped; Drift stays Drifting
