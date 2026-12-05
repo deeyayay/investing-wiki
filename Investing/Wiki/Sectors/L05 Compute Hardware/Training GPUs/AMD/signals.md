@@ -75,6 +75,8 @@
   **Why it matters:** a second negative tape item this week, after the resale-filing dilution story. It is a mid-tier European house and no thesis leg is named, so it is sentiment and not evidence. Drift unchanged.
 - **2026-12-03 (post-open)** — AMD and HPE expand their collaboration on rack-scale AI infrastructure for enterprise workloads (MarketScreener, 12-02). Waymo hands a chip contract to AMD (AD HOC NEWS via GOOGL feed, 12-02).
   **Why it matters:** two customer wins in one session, rack-scale with an OEM and an autonomy chip at Alphabet's Waymo. Both support the "credible alternative" leg beyond the hyperscaler GPU fight. Drift unchanged.
+- **2026-12-05 (end-of-day)** — Benzinga: AMD stock sinks as OpenAI misses its Q4 targets (12-04). NVDA is down more than 3% on the same OpenAI revenue worry (topic feed).
+  **Why it matters:** OpenAI is AMD's anchor MI-series GPU customer, so a revenue shortfall there tests whether that commitment can be paid for. This revisits the 10-12 'customer reset' watch item. The miss is in a headline and is not quantified, and nothing from AMD or OpenAI confirms it, so drift is unchanged. Watch for any change to the deployment schedule.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -150,3 +152,4 @@
 - **2026-11-26 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (resale-filing dilution, −6% pre-market 11-25); S-3ASR repeat; quantum-AI PR skipped; Drift unchanged
 - **2026-11-27 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Erste downgrade to Hold); S-3ASR repeat; quote-page and Form 4 noise; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (HPE rack-scale expansion; Waymo chip contract); comparison pages and Form 4 skipped; Drift unchanged
+- **2026-12-05 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (OpenAI misses Q4 targets → AMD sinks); rack-launch and since-earnings recaps skipped; Drift unchanged

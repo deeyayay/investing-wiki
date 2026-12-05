@@ -70,6 +70,8 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-11-18 | Outlook raised; Rubin ~$20B first quarter; $390B supply pledge | ↑ | The guidance raise confirms the demand leg beyond last night's beat. The stock fails to hold gains while suppliers rally, so the market is discounting leadership and rates, not demand; drift stays Drifting until /dig reads the 8-K 5.02. |
 | 2026-11-20 | Reuters: SEC probing accounting; −12%; California China-sales subpoena | ↓ | First challenge to the reported numbers themselves, on top of the succession and China threads. Unconfirmed by filing, so drift stays Drifting pending /dig. |
 | 2026-11-23 | Huang reinstated as CEO (8-K 5.02); Trump-brokered; board bypassed management | ↑ | The leadership leg behind the 11-13 drift reverses. The SEC accounting probe is still open and the reinstatement process raises a governance question, so drift stays Drifting until /dig reads the filing. |
+| 2026-12-05 | NT 10-Q filed 12-04: FQ3 10-Q late, while the SEC accounting probe is open | ↓ | The first primary-source sign of trouble with the reported numbers. It follows the 11-20 accounting-probe report and the threatened DOJ probe of Huang. The NT's stated reason has not been read, so drift stays Drifting (headline/metadata cannot set Broken); /dig NVDA --filings-only is now the priority. |
+
 ## Cross-Ticker Signals
 
 | Date | Direction | Other Ticker | Signal | Implication |
