@@ -127,6 +127,8 @@
   **Why it matters:** demand is ahead of supply. That supports Xeon pricing, but it also means Intel's own capacity caps revenue, which bears on the foundry-execution leg. The Pomerantz notice and 13F items are repeats. Drift unchanged.
 - **2026-12-03 (post-open)** — Barron's: Intel falls on a report of a delay at Musk's Terafab manufacturing plant in Texas (12-02). Barchart: 18A yield worries drag shares lower (12-02). 24/7 Wall St.: Intel slips 3% despite topping a $5B custom-chip run rate (12-02).
   **Why it matters:** 18A yield is the foundry leg of the thesis (IFS needs a competitive node to win Apple-class customers), and a Terafab delay would push out an external foundry customer. Two foundry-side negatives in one session against a $5B custom-chip positive. Headline-level, so /dig INTC. Drift unchanged.
+- **2026-12-07 (post-open)** — Intel reports a CPU flaw while server demand exceeds capacity (cwibc.co.id, 12-06).
+  **Why it matters:** the capacity point repeats the 12-02 DC-shortage item, and the flaw is new. Low-credibility source, with no severity, product line or fix cost given. Watch for an advisory before weighing it. Drift unchanged → /dig INTC.
 
 ## Social Mentions
 
@@ -215,3 +217,4 @@
 - **2026-11-23 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (unspecified Oregon lawsuit); 18A-P and Xeon 6 repeats; Drift unchanged
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (DC chip shortage into 2027); law-firm notice and 13F skipped; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Terafab delay report; 18A yield worries; $5B custom run rate); Trefis recap skipped; Drift unchanged → /dig INTC
+- **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CPU flaw report, low-credibility); Q2 recap and comparison pieces skipped; Drift unchanged

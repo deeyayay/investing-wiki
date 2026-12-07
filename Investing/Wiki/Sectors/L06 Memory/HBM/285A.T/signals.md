@@ -105,6 +105,8 @@
   **Why it matters:** price floors in multi-year deals are the first item in two weeks that pushes back on the pricing leg rather than against it. The source is low-tier and no terms are given. The NVIDIA SSD channel firms up from talk to a named demo. Drift stays Drifting until /dig reads the terms.
 - **2026-12-04 (post-open)** — Kioxia announces a ¥2.2tn (~$13.7B) buyback authorization covering about 25% of outstanding shares, and has made a confidential filing for a US listing (Investing.com, MarketScreener, Tokyo Brief, 12-04).
   **Why it matters:** retiring a quarter of the float signals management confidence in the cash flows, two weeks into a drifting pricing leg. It is capital policy, though, and says nothing about NAND contract prices. A US listing would widen the holder base. Funding and timing need the actual release. Drift stays Drifting → /dig 285A.T.
+- **2026-12-07 (post-open)** — Kioxia shares surge on the $14B buyback and US-listing plan (Bloomberg, Business Times, MarketScreener, 12-07). BigGo: the buyback props up the Nikkei as it briefly retakes 60,000 and then slides on semiconductor weakness (12-07).
+  **Why it matters:** this is the market's verdict on the buyback logged 12-04, and the headline and the move agree. Kioxia rallied on a day when Tokyo chip names sold off. The rally is about capital policy, not NAND pricing, so the drifting pricing leg is unchanged. Drift stays Drifting → /dig 285A.T (buyback funding and timing; listing terms).
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -192,3 +194,4 @@
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (SK Hynix 14.1% stake path, single source); Goldman cut repeats; Drift stays Drifting → /dig 285A.T
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (multi-year price-floor deals; NVIDIA SSD-as-HBM demo); SK Hynix stake path repeats; quote pages skipped; Drift stays Drifting → /dig 285A.T
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (¥2.2tn / ~25% buyback + confidential US listing filing); four duplicate wires collapsed; Drift stays Drifting → /dig 285A.T
+- **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (buyback surge vs. weak Tokyo chip tape); four wires of the same story collapsed; Drift stays Drifting → /dig 285A.T

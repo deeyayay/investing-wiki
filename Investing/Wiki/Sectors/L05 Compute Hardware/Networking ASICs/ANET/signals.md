@@ -54,6 +54,8 @@
 
 - **2026-11-30 (post-open)** — Arista has launched a new AI routing platform (Simply Wall St, 11-30). Yahoo Finance sketches how new tariffs could hit Arista, HPE and Super Micro (11-29).
   **Why it matters:** routing extends Arista past the AI-cluster switch into scale-across/DCI, which supports the Ethernet-for-AI leg. The launch reaches here only through a valuation piece, so product details are unconfirmed. Tariff exposure on Asia-built hardware is a new margin watch item, speculative for now. Drift unchanged.
+- **2026-12-07 (post-open)** — CEO Jayshree Ullal files to sell $59.9M of Arista stock (Billionaires.Africa, 12-06).
+  **Why it matters:** insider selling at the top of the company. The headline does not say whether it is a 10b5-1 plan sale, which is the usual case for the CEO. No new fact about AI networking demand. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -116,3 +118,4 @@
 - **2026-11-23 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (−15% week; SA downgrade vs Rosenblatt 67% upside); Drift unchanged
 - **2026-11-24 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BNP PT $290→$260)
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (AI routing platform launch; tariff-exposure watch); Q1 transcript and 13F items skipped; Drift unchanged
+- **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CEO $59.9M sale filing); transcript and comparison pieces skipped; Drift unchanged

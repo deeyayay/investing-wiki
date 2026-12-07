@@ -93,6 +93,8 @@
   **Why it matters:** this is the second sell-side step-down in two days, after Rosenblatt. The downgrade and the opening move point the same way (down), but the selling is sector-wide, not SanDisk-specific. Drift stays Drifting.
 - **2026-12-04 (post-open)** — Goldman Sachs cuts its SanDisk target to $180 (AD HOC NEWS, 12-04). This comes on the same note that upgraded MU, so Goldman is separating DRAM/HBM from NAND. The CEO says investors are reading too much into falling flash spot prices (Yahoo, 12-03).
   **Why it matters:** Goldman now favors HBM over NAND, which lines up with the drifting pricing leg. It is the third sell-side cut in four sessions, after Rosenblatt and Fox. Drift stays Drifting.
+- **2026-12-07 (post-open)** — TradingKey says SanDisk is down more than 50% from its high on a China chip threat ahead of earnings (12-06). Yahoo: Micron's CEO says Micron is "pretty much out of mobile NAND" (12-06), and SanDisk says hyperscaler deals support 80% gross margins (12-06).
+  **Why it matters:** two thesis signals pull against each other. A large competitor leaving mobile NAND and hyperscaler-backed margins support the pricing leg. The China threat (presumably YMTC/CXMT capacity) is unnamed and unsized, and the drawdown keeps widening. Drift stays Drifting → /dig SNDK.
 
 ## Social Mentions
 
@@ -189,3 +191,4 @@
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Rosenblatt PT cut to $300); '−60%' and Fool comparison recaps skipped; Drift stays Drifting
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Fox Advisors downgrade; −5% pre-market on the NVDA probe); Rosenblatt and Fool repeats; Drift stays Drifting
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman PT cut to $180; CEO pushes back on spot prices); $15.5B-buyback op-ed and MU-sympathy repeat skipped; Drift stays Drifting
+- **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (China-threat −50% framing vs. MU exiting mobile NAND, 80% GM claim); valuation and Fool pieces skipped; Drift stays Drifting
