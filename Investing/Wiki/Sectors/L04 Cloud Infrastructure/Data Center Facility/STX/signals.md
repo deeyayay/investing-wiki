@@ -43,6 +43,8 @@
 - **2026-12-03 (post-open)** — Goldman Sachs downgrades Seagate to Neutral with a $700 target (MarketScreener, StreetInsider, 12-03). The 12-02 Edgewater upgrade to Outperform is a repeat. — The first *rating* downgrade since the AI-storage selloff, landing one session after an upgrade, so the sell-side is now split. The headline gives no reasoning; Goldman's simultaneous MU upgrade suggests a rotation within memory/storage, not a call against the HAMR leg. Drift unchanged.
 - **2026-12-07 (post-open)** — Simply Wall St: Seagate faces AI demand questions after a capacity-expansion warning (12-06). Bernstein's Micron downgrade, in the same feed, adds to the storage/memory sell-side reshuffle (12-07).
   **Why it matters:** a warning tied to capacity expansion bears directly on the exabyte-tier demand leg. The headline does not say whether the worry is Seagate overbuilding or demand falling short, and the source is a valuation site. Ambiguous, so MATERIAL rather than THESIS. Drift unchanged → /dig STX.
+- **2026-12-07 (end-of-day)** — Morgan Stanley keeps Overweight but trims its Seagate target to $1,073 from $1,148 (TradingView, MarketScreener, 12-07).
+  **Why it matters:** a trim, not a downgrade, inside the memory/storage sell-side reshuffle; no reasoning in the headline. Drift unchanged.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -107,3 +109,4 @@ _None yet — seeded on onboarding._
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Edgewater upgrade to Outperform)
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman downgrade to Neutral, $700); Edgewater upgrade repeats
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (capacity-expansion warning / AI-demand questions); old transcript and comparison pieces skipped; Drift unchanged → /dig STX
+- **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (MS PT $1,148→$1,073, OW kept); old transcript skipped; Drift unchanged → /dig STX

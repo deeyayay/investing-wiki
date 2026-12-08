@@ -106,6 +106,8 @@
   **Why it matters:** this is capex outside the AWS/Trainium thesis. It competes for the same cash pool as the $44B/quarter data-center spend but does not touch a thesis leg. Drift unchanged.
 - **2026-12-05 (end-of-day)** — 8-K (items 8.01 + 9.01) filed 12-04 (https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm). The same day, Quantisnow and TradingView run "Amazon priced $13.0B of 0.75% convertible notes due 2030" (12-04). This is probably the filing that documents the convert priced 12-02.
   **Why it matters:** this confirms from a primary source that the $13B of cheap convertible capital that funds the capex leg is closing. The dilution ceiling is in the exhibits and has not been read. Drift unchanged.
+- **2026-12-07 (end-of-day)** — Stifel initiates Amazon at Buy, citing AWS growth and AI exposure (Investing.com, TipRanks, 12-07). The 12-04 8-K is a repeat.
+  **Why it matters:** a new Buy explicitly on the AWS leg of the thesis. Analyst sentiment only. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -183,3 +185,4 @@
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (President Capital PT $406→$311; HBM-less Trainium3SR); convert and KeyBanc pieces repeat; Drift unchanged
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (120 Blue Origin launches for Kuiper); Ackman/NYC delivery-bill story and President Capital cut repeat; Drift unchanged
 - **2026-12-05 (end-of-day)** — 📰 BRIEF | 8-K + 4 items triaged, 1 logged (8-K 8.01/9.01 on the $13B 0.75% 2030 convert); Ackman/NYC and Blue Origin repeat; Drift unchanged
+- **2026-12-07 (end-of-day)** — 📰 BRIEF | 8-K + 5 items triaged, 1 logged (Stifel Buy initiation on AWS); 8-K and TD Cowen PT repeat; Drift unchanged

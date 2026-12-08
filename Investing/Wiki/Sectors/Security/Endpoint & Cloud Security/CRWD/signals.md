@@ -89,6 +89,8 @@
   **Why it matters:** if the consideration is stock at a fixed ratio, a ZS rally does not change CRWD's dilution; if it is part cash or the ratio floats, the $43.9B price moves. The 425s should say which. Drift unchanged.
 - **2026-12-07 (post-open)** — Wedbush raises its CrowdStrike target to $300 from $250, keeps Outperform, and adds the stock to its Best Ideas list (MarketScreener, Barchart, 12-06/07).
   **Why it matters:** the first sell-side raise since the ZS deal, and it reverses the run of cuts (Mizuho to $200 on 12-03). The headline gives no deal-dilution reasoning. Drift unchanged → /dig CRWD (ZS consideration).
+- **2026-12-07 (end-of-day)** — More target raises: Mizuho to $300 from $260 and Piper Sandler to $300 from $240 (TipRanks, 12-07); Yahoo frames the hikes around the post-quantum shift and the Zscaler integration. Zscaler falls 8% in the tech sell-off (Seeking Alpha, 12-07).
+  **Why it matters:** three raises in two sessions, now with a stated reason (PQC + ZS integration) rather than bare price. ZS falling 8% matters only if the deal consideration floats — still the open /dig question. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -163,3 +165,4 @@
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + 425 triaged, 1 logged (Mizuho PT cut to $200, −2%; $43.9B ZS deal terms on call); 425 repeats; Drift unchanged → /dig CRWD
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + 425 triaged, 1 logged (ZS +16% on PQC advisory with deal pending); NVIDIA/AWS and $43.9B pieces repeat; Drift unchanged → /dig CRWD
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Wedbush PT $250→$300, Best Ideas); Fool and MSN takes skipped; Drift unchanged → /dig CRWD
+- **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho/Piper PT → $300; ZS −8%); valuation piece skipped; Drift unchanged → /dig CRWD

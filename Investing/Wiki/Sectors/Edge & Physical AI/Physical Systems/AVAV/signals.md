@@ -42,6 +42,8 @@
   **Why it matters:** a new bullish initiation adds to Raymond James's Outperform. It is analyst sentiment with no figure attached. Drift unchanged.
 - **2026-12-02 (end-of-day)** — The Air Force awards AeroVironment an IDIQ contract with a $99.8M ceiling for space technology R&D, covering spacecraft parts, missile warning and navigation (Seeking Alpha, Stock Titan, Quantisnow, 12-02). Shares edge higher.
   **Why it matters:** a space-domain award stretches the multi-domain leg past drones and lasers. An IDIQ ceiling is not a funded order, so this is optionality, not revenue. The FQ2 print still has not appeared in the digest. Drift unchanged.
+- **2026-12-07 (end-of-day)** — AeroVironment wins a $12.93M Air Force laser-weapon contract (BlueHalo line) (Investing.com, 12-07). RBC cuts its target to $150 from $180 ahead of FQ2 earnings; shares −5% (Investing.com, TipRanks, 12-07).
+  **Why it matters:** a small but funded directed-energy award, the second laser-line contract after the $465M Army win. RBC's pre-print cut lowers the bar into a print the digest still has not seen. Drift unchanged.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -105,3 +107,4 @@ _None yet — seeded on onboarding._
 - **2026-11-12 (end-of-day)** — 📰 BRIEF | THESIS ↑ — a $405M order expands AVAV laser defenses against drones in the Middle East (Stock Titan, 24/7 Wall St), and Raymond James reiterates Outperform. **Why it matters:** this is the second funded directed-energy program after the $465M Army contract, and the first export customer at scale, so the laser leg is now repeating rather than one-off. Drift unchanged (On track, strengthening).
 - **2026-11-23 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho Outperform initiation); EDGAR 503 so filings not checked; Drift unchanged
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($99.8M-ceiling Air Force space IDIQ); duplicate coverage skipped; Drift unchanged
+- **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($12.93M AF laser contract; RBC PT $180→$150, −5% into FQ2); previews/recaps skipped; Drift unchanged

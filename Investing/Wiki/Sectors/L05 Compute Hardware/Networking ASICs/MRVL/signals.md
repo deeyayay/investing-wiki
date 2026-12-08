@@ -86,6 +86,8 @@
   **Why it matters:** this is the first sell-side downgrade aimed at a thesis leg rather than at price. CPO would move optics off the pluggable DSP that underpins the interconnect half of the thesis. The Lumentum deal partly hedges that risk. It is an analyst argument with no new fact behind it, so Drift is unchanged and /dig MRVL now has a specific question to answer.
 - **2026-12-03 (post-open)** — Goldman Sachs: Marvell "further raises guidance", with strong momentum in core interconnect and custom compute (TechFlow, 12-03). DigiTimes: guidance lifted again on AI demand, and forecasts now hinge on capacity allocation (12-03).
   **Why it matters:** a second-source read that the FQ3 outlook was *raised*, which supports both legs (custom ASIC + interconnect) against yesterday's Summit CPO downgrade. DigiTimes names the new constraint: supply, not demand. Drift unchanged; the CPO question still goes to /dig.
+- **2026-12-07 (end-of-day)** — Marvell drops 5.9% days after a record quarter with revenue reported up 52% (Kalkine, 12-07), down 5% pre-market with heavy put activity (Moomoo); Simply Wall St: brokers make major increases to earnings forecasts (12-07).
+  **Why it matters:** estimates are going up while the stock goes down — the market is discounting the CPO/supply question, not the print. "Revenue +52%" leans against the 12-01 "revenue miss" reading. Drift unchanged → /dig MRVL (CPO risk).
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -175,3 +177,4 @@
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FQ3 print: EPS beat 1c, revenue miss vs in-line conflict, strong FQ4 guide, Lumentum two-step update); 4.5% pre-print gain skipped; Drift unchanged → /dig MRVL
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Summit downgrade on CPO risk; −6.6% pre-market; call lifts outlook); print recaps are repeats; Drift unchanged → /dig MRVL
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman/DigiTimes: guide raised again, now capacity-gated); options-flow and Lumentum op-ed skipped; Drift unchanged → /dig MRVL
+- **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (−5.9% post-record quarter; broker estimate raises); stale Aug preview and structured-note item skipped; Drift unchanged → /dig MRVL
