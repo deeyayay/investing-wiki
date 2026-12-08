@@ -59,7 +59,8 @@
   **Why it matters:** this is the first booked advanced-packaging order since the 10-29 outlook cut pushed the glass ramp to 2027. It is a small counterweight to Drifting, but a 'further' order may be LIDE R&D or pilot tools rather than HVM. Drift unchanged (Drifting).
 - **2026-12-01 (post-open)** — FMR (Fidelity) crosses below the 3% voting-rights threshold in LPKF, per a WpHG Article 40 notice (TradingView, 11-30).
   **Why it matters:** a large long-only holder dropping below the reporting line after two outlook cuts is a mild negative read on institutional patience. It is a holder exit, not an issuance, so it does not settle the dilution question. Drift unchanged (Drifting).
-
+- **2026-12-08 (post-open)** — Goldman Sachs files a WpHG Article 40 voting-rights notification in LPKF (TradingView ×2, 12-08). The headline gives no direction or size.
+  **Why it matters:** a second holder-threshold notice in a week, after FMR's exit (12-01). A bank crossing is often a derivative or lending position, not a conviction holder, so it is low weight until the notice's direction is read. Drift unchanged (Drifting).
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -144,3 +145,4 @@
 - **2026-11-07 (end-of-day)** — 📰 BRIEF | MATERIAL — TipRanks on the earnings call: 'painful reset, strategic progress'. This is consistent with the 10-29 outlook cut and the glass-packaging ramp slipping to 2027. Drift unchanged (Drifting) — /dig LPK
 - **2026-11-17 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (further advanced-packaging equipment order); Drift unchanged (Drifting)
 - **2026-12-01 (post-open)** — 📰 BRIEF | 3 items triaged, 1 logged (FMR below 3% voting rights); EnSilica quote page off-topic; Drift unchanged (Drifting)
+- **2026-12-08 (post-open)** — 📰 BRIEF | 2 items triaged, 1 logged (Goldman voting-rights notification); Drift unchanged (Drifting)

@@ -77,6 +77,8 @@
   **Why it matters:** two customer wins in one session, rack-scale with an OEM and an autonomy chip at Alphabet's Waymo. Both support the "credible alternative" leg beyond the hyperscaler GPU fight. Drift unchanged.
 - **2026-12-05 (end-of-day)** — Benzinga: AMD stock sinks as OpenAI misses its Q4 targets (12-04). NVDA is down more than 3% on the same OpenAI revenue worry (topic feed).
   **Why it matters:** OpenAI is AMD's anchor MI-series GPU customer, so a revenue shortfall there tests whether that commitment can be paid for. This revisits the 10-12 'customer reset' watch item. The miss is in a headline and is not quantified, and nothing from AMD or OpenAI confirms it, so drift is unchanged. Watch for any change to the deployment schedule.
+- **2026-12-08 (post-open)** — **AMD acquires Robotec.ai** to build out physical-AI development, aimed at NVIDIA's robotics turf (eeNews Europe, HotHardware, 12-08; topic feed). ARK adds AMD (Benzinga, 12-08).
+  **Why it matters:** a tuck-in that takes the "credible alternative" leg past data-center GPUs into simulation and robotics software, where NVIDIA's moat is software. The deal is small and its terms are undisclosed. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -153,3 +155,4 @@
 - **2026-11-27 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Erste downgrade to Hold); S-3ASR repeat; quote-page and Form 4 noise; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (HPE rack-scale expansion; Waymo chip contract); comparison pages and Form 4 skipped; Drift unchanged
 - **2026-12-05 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (OpenAI misses Q4 targets → AMD sinks); rack-launch and since-earnings recaps skipped; Drift unchanged
+- **2026-12-08 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Robotec.ai acquisition); Helios, "why falling" and comparison pieces skipped; Drift unchanged

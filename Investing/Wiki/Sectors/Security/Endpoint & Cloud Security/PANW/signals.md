@@ -100,6 +100,8 @@
   **Why it matters:** an insider selling into a sharp rally. It is routine, but it sits alongside the unread whistleblower complaint. Drift unchanged → /dig PANW (complaint).
 - **2026-12-07 (end-of-day)** — Mizuho raises its target to $510 from $440 (Outperform) and Wedbush to $525 from $400 (TradingView, MarketScreener, Moomoo, 12-07).
   **Why it matters:** the PQC re-rating is now in sell-side targets from three houses (BTIG, Mizuho, Wedbush). Analyst action only; the whistleblower complaint is still unread. Drift unchanged.
+- **2026-12-08 (post-open)** — **Palo Alto Networks to acquire Embrace** for digital-experience monitoring (scanx.trade, 12-08). The Mizuho and Wedbush raises repeat.
+  **Why it matters:** another platform tuck-in, this time into observability. It fits the platformization leg but adds integration load while the whistleblower claim is still open. Terms not in the headline. Drift unchanged → /dig PANW.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -174,3 +176,4 @@
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BTIG PT $442→$517); PQC-rally items repeat; IPO-return listicle skipped; Drift unchanged → /dig PANW (complaint)
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (director $38M sale); PQC-rally and whistleblower pieces repeat; Drift unchanged → /dig PANW
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho PT $440→$510, Wedbush $400→$525); Applied Compute recap repeats; Drift unchanged → /dig PANW
+- **2026-12-08 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Embrace acquisition); PT-raise repeats; Drift unchanged → /dig PANW

@@ -88,6 +88,8 @@
   **Why it matters:** the settlement is a legal overhang being sized and closed, and TIKR calls it affordable. The Belgian halt is the more thesis-relevant item: it is a concrete case of power and permitting capping where the $180–190B capex lands. Drift unchanged.
 - **2026-12-02 (post-open)** — Baird raises its Alphabet target to $383 on the TPU sales outlook (Investing.com, 12-02).
   **Why it matters:** an analyst is putting a number on external TPU sales, which supports the silicon-moat and Cloud-growth legs. The class-action deadline and Anthropic-IPO pieces are repeats. Drift unchanged.
+- **2026-12-07** — Wing expands its drone-delivery partnership with DoorDash, and DoorDash stock jumps (Benzinga, ad-hoc-news, 12-07). Barron's: Alphabet is beating the tech slump.
+  **Why it matters:** this is Other Bets, not the Cloud/TPU thesis, so it is low weight. The relative strength during a chip sell-off fits the view that the hyperscalers are the buyers, not the casualties, of NVIDIA's trouble. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -165,3 +167,4 @@
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (renting more SpaceX compute); class-action deadline notice, Q2 transcript and Anthropic-IPO pieces skipped; Drift unchanged
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (YouTube school-district settlement; Belgian DC halt on grid/permitting); class-action notice and Anthropic/SpaceX pieces skipped; Drift unchanged
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Baird PT $383 on TPU sales); class-action and Anthropic-IPO repeats; Drift unchanged
+- **2026-12-08 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Wing–DoorDash expansion); quote pages and price stories skipped; Drift unchanged
