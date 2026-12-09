@@ -44,6 +44,8 @@
   **Why it matters:** a space-domain award stretches the multi-domain leg past drones and lasers. An IDIQ ceiling is not a funded order, so this is optionality, not revenue. The FQ2 print still has not appeared in the digest. Drift unchanged.
 - **2026-12-07 (end-of-day)** — AeroVironment wins a $12.93M Air Force laser-weapon contract (BlueHalo line) (Investing.com, 12-07). RBC cuts its target to $150 from $180 ahead of FQ2 earnings; shares −5% (Investing.com, TipRanks, 12-07).
   **Why it matters:** a small but funded directed-energy award, the second laser-line contract after the $465M Army win. RBC's pre-print cut lowers the bar into a print the digest still has not seen. Drift unchanged.
+- **2026-12-08 (end-of-day)** — **FQ2 FY27 beat on earnings and revenue** (Nasdaq/Zacks, 12-08); the company issued FY2027 guidance (MarketBeat) and the stock jumped after the print (Barron's). Shares had slid 5% into the report on RBC's $180→$150 cut.
+  **Why it matters:** the print the last two runs were waiting on came in ahead, reversing the 09-09 top-line miss. The guidance figures are not in the headline, so whether FY27 was raised or held is unread.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -108,3 +110,4 @@ _None yet — seeded on onboarding._
 - **2026-11-23 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho Outperform initiation); EDGAR 503 so filings not checked; Drift unchanged
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($99.8M-ceiling Air Force space IDIQ); duplicate coverage skipped; Drift unchanged
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($12.93M AF laser contract; RBC PT $180→$150, −5% into FQ2); previews/recaps skipped; Drift unchanged
+- **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FQ2 beat, FY27 guide, stock up); previews skipped; THESIS ↑ in analysis, Drift unchanged

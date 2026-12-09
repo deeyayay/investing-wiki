@@ -88,6 +88,8 @@
   **Why it matters:** a second-source read that the FQ3 outlook was *raised*, which supports both legs (custom ASIC + interconnect) against yesterday's Summit CPO downgrade. DigiTimes names the new constraint: supply, not demand. Drift unchanged; the CPO question still goes to /dig.
 - **2026-12-07 (end-of-day)** — Marvell drops 5.9% days after a record quarter with revenue reported up 52% (Kalkine, 12-07), down 5% pre-market with heavy put activity (Moomoo); Simply Wall St: brokers make major increases to earnings forecasts (12-07).
   **Why it matters:** estimates are going up while the stock goes down — the market is discounting the CPO/supply question, not the print. "Revenue +52%" leans against the 12-01 "revenue miss" reading. Drift unchanged → /dig MRVL (CPO risk).
+- **2026-12-08 (end-of-day)** — **Marvell launches active electrical cables** claiming the "industry's longest AEC reach"; Credo sinks ~6% (Yahoo Finance, Wisevoter, 12-08). CEO Murphy defends the **Lumentum deal** on CNBC despite the stock sell-off (12-09).
+  **Why it matters:** Marvell is moving into Credo's AEC product line with its own SerDes, which widens the interconnect leg. The CEO publicly defending Lumentum confirms the deal is the thing the market is selling.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -178,3 +180,4 @@
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Summit downgrade on CPO risk; −6.6% pre-market; call lifts outlook); print recaps are repeats; Drift unchanged → /dig MRVL
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman/DigiTimes: guide raised again, now capacity-gated); options-flow and Lumentum op-ed skipped; Drift unchanged → /dig MRVL
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (−5.9% post-record quarter; broker estimate raises); stale Aug preview and structured-note item skipped; Drift unchanged → /dig MRVL
+- **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (AEC launch vs CRDO; CEO defends Lumentum deal); valuation and notes pieces skipped; Drift unchanged

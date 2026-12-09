@@ -56,6 +56,8 @@
   **Why it matters:** routing extends Arista past the AI-cluster switch into scale-across/DCI, which supports the Ethernet-for-AI leg. The launch reaches here only through a valuation piece, so product details are unconfirmed. Tariff exposure on Asia-built hardware is a new margin watch item, speculative for now. Drift unchanged.
 - **2026-12-07 (post-open)** — CEO Jayshree Ullal files to sell $59.9M of Arista stock (Billionaires.Africa, 12-06).
   **Why it matters:** insider selling at the top of the company. The headline does not say whether it is a 10b5-1 plan sale, which is the usual case for the CEO. No new fact about AI networking demand. Drift unchanged.
+- **2026-12-08 (end-of-day)** — TD Cowen keeps Buy and raises its Arista target to **$225 from $205** on AI switching strength (Investing.com, TradingView, 12-08).
+  **Why it matters:** a raise with a stated reason (AI switching) during a chip sell-off, consistent with the Ethernet-share leg. Sell-side only, no new company fact.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -119,3 +121,4 @@
 - **2026-11-24 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BNP PT $290→$260)
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (AI routing platform launch; tariff-exposure watch); Q1 transcript and 13F items skipped; Drift unchanged
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CEO $59.9M sale filing); transcript and comparison pieces skipped; Drift unchanged
+- **2026-12-08 (end-of-day)** — 📰 BRIEF | 4 items triaged, 1 logged (TD Cowen PT $205→$225); Drift unchanged
