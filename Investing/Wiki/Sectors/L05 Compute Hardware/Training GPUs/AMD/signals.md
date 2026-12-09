@@ -81,6 +81,8 @@
   **Why it matters:** a tuck-in that takes the "credible alternative" leg past data-center GPUs into simulation and robotics software, where NVIDIA's moat is software. The deal is small and its terms are undisclosed. Drift unchanged.
 - **2026-12-08 (end-of-day)** — **8-K, item 5.02** filed 12-08 (SEC EDGAR: https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm). An officer or director change; the item number alone does not say who.
   **Why it matters:** 5.02 is the departure/appointment item. Whether it touches the data-center GPU org (Su, Norrod, the CDNA leadership) decides whether it bears on the share-capture leg — read the exhibit before judging.
+- **2026-12-09 (post-open)** — The 12-08 item 5.02 is a succession change: **Mark Papermaster is appointed president and Forrest Norrod will retire** (TradingView, 12-08).
+  **Why it matters:** Norrod runs the data-center business behind the share-capture leg, so the handoff in that org is now the thing to watch. Papermaster has been the CTO and Zen/CDNA architect, so this reads as continuity more than disruption. Successor for the DC unit not in the headline. Drift unchanged → /dig AMD --filings-only for the exhibit.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -159,3 +161,4 @@
 - **2026-12-05 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (OpenAI misses Q4 targets → AMD sinks); rack-launch and since-earnings recaps skipped; Drift unchanged
 - **2026-12-08 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Robotec.ai acquisition); Helios, "why falling" and comparison pieces skipped; Drift unchanged
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (8-K item 5.02); Cathie Wood/ARK repeat skipped; Drift unchanged → /dig AMD --filings-only
+- **2026-12-09 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (5.02 identified: Papermaster president, Norrod retiring); valuation/options pieces skipped; Drift unchanged

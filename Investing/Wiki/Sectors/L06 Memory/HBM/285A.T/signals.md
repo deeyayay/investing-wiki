@@ -107,6 +107,8 @@
   **Why it matters:** retiring a quarter of the float signals management confidence in the cash flows, two weeks into a drifting pricing leg. It is capital policy, though, and says nothing about NAND contract prices. A US listing would widen the holder base. Funding and timing need the actual release. Drift stays Drifting → /dig 285A.T.
 - **2026-12-07 (post-open)** — Kioxia shares surge on the $14B buyback and US-listing plan (Bloomberg, Business Times, MarketScreener, 12-07). BigGo: the buyback props up the Nikkei as it briefly retakes 60,000 and then slides on semiconductor weakness (12-07).
   **Why it matters:** this is the market's verdict on the buyback logged 12-04, and the headline and the move agree. Kioxia rallied on a day when Tokyo chip names sold off. The rally is about capital policy, not NAND pricing, so the drifting pricing leg is unchanged. Drift stays Drifting → /dig 285A.T (buyback funding and timing; listing terms).
+- **2026-12-09 (post-open)** — **JPMorgan keeps Overweight** and estimates the buyback will not push SK Hynix's stake over its holding threshold (TechFlow, 12-09). The ADS US listing repeats (12-08).
+  **Why it matters:** this removes one governance snag in the ¥2.2tn buyback, since a threshold breach by SK Hynix (a JV-era holder and a competitor) would have complicated it. It is capital-structure only and says nothing on NAND pricing. Drift stays Drifting → /dig 285A.T.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -195,3 +197,4 @@
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (multi-year price-floor deals; NVIDIA SSD-as-HBM demo); SK Hynix stake path repeats; quote pages skipped; Drift stays Drifting → /dig 285A.T
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (¥2.2tn / ~25% buyback + confidential US listing filing); four duplicate wires collapsed; Drift stays Drifting → /dig 285A.T
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (buyback surge vs. weak Tokyo chip tape); four wires of the same story collapsed; Drift stays Drifting → /dig 285A.T
+- **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (JPM OW; buyback clears the SK Hynix threshold); listing repeat, quote pages and an off-ticker match skipped; Drift stays Drifting

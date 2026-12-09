@@ -97,6 +97,8 @@
   **Why it matters:** two thesis signals pull against each other. A large competitor leaving mobile NAND and hyperscaler-backed margins support the pricing leg. The China threat (presumably YMTC/CXMT capacity) is unnamed and unsized, and the drawdown keeps widening. Drift stays Drifting → /dig SNDK.
 - **2026-12-07 (end-of-day)** — **SanDisk falls 11.9% Monday** after Bernstein warns of a memory peak / "normalization" (the call that cut MU to Hold), with Goldman's NAND-pricing target cut cited alongside (JournalArta, TradingView, 12-07). Counter-takes: Seeking Alpha rating upgrade, "the market is getting the NAND cycle wrong"; topic feed — MiniMax open-sources MFlashKV, pushing AI KV cache onto $1.25/GB SSDs (12-07).
   **Why it matters:** a second major house (Bernstein, after Goldman 12-04) now calls the cycle on the pricing leg, and the tape agreed hard. MFlashKV is the opposite kind of evidence — a software path that turns inference memory into NAND demand, the HBF-adjacent leg. Headline-level both ways; drift stays Drifting → /dig SNDK.
+- **2026-12-09 (post-open)** — **JPMorgan cuts its SanDisk target to $281** (ad-hoc-news, 12-09). Kalkine ties the 11.5% fall on 12-07 to a memory peer's buyback approaching (MU's window opens 12-09). 24/7: down 69% from the high, at 6× earnings.
+  **Why it matters:** this is a third major house trimming after Goldman and Bernstein, all on the pricing leg. The 6× multiple says the market is pricing a cycle peak, not the HBF leg. Headline-level. Drift stays Drifting → /dig SNDK.
 
 ## Social Mentions
 
@@ -195,3 +197,4 @@
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman PT cut to $180; CEO pushes back on spot prices); $15.5B-buyback op-ed and MU-sympathy repeat skipped; Drift stays Drifting
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (China-threat −50% framing vs. MU exiting mobile NAND, 80% GM claim); valuation and Fool pieces skipped; Drift stays Drifting
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (−11.9% on Bernstein memory-peak call; MFlashKV SSD KV-cache counterpoint); stale outlook recap skipped; Conviction ↓, Drift stays Drifting → /dig SNDK
+- **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (JPM PT cut to $281; 6× P/E framing); technical and Barron's volatility pieces skipped; Drift stays Drifting

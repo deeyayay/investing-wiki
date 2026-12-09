@@ -46,6 +46,8 @@
   **Why it matters:** a small but funded directed-energy award, the second laser-line contract after the $465M Army win. RBC's pre-print cut lowers the bar into a print the digest still has not seen. Drift unchanged.
 - **2026-12-08 (end-of-day)** — **FQ2 FY27 beat on earnings and revenue** (Nasdaq/Zacks, 12-08); the company issued FY2027 guidance (MarketBeat) and the stock jumped after the print (Barron's). Shares had slid 5% into the report on RBC's $180→$150 cut.
   **Why it matters:** the print the last two runs were waiting on came in ahead, reversing the 09-09 top-line miss. The guidance figures are not in the headline, so whether FY27 was raised or held is unread.
+- **2026-12-09 (post-open)** — The FY2027 guidance was **raised**, not just reiterated, and the stock is **up 15.9% pre-market** (GuruFocus, MarketBeat, 12-08/09).
+  **Why it matters:** this answers last night's open question, and the headline and the tape point the same way. The raise reverses the RBC cut into the print and the 12% slide over the month. Figures are still not in the headline → /dig AVAV for the guide numbers. Drift unchanged (On track, strengthening).
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -111,3 +113,4 @@ _None yet — seeded on onboarding._
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($99.8M-ceiling Air Force space IDIQ); duplicate coverage skipped; Drift unchanged
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($12.93M AF laser contract; RBC PT $180→$150, −5% into FQ2); previews/recaps skipped; Drift unchanged
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FQ2 beat, FY27 guide, stock up); previews skipped; THESIS ↑ in analysis, Drift unchanged
+- **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (FY27 guide raised; +15.9% pre-market); $12.93M laser repeat and preview skipped; Drift unchanged
