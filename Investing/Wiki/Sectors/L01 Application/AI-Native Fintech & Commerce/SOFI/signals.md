@@ -79,6 +79,8 @@
   **Why it matters:** this is the second Hold at $16 in three days (Redburn initiated there on 12-01). Price-target consensus is settling well below the thesis. No reasoning is visible. Drift unchanged.
 - **2026-12-07 (end-of-day)** — SoFi joins FICO's preferred program for mortgage lending (Nasdaq, 12-07); shares fall Monday after last week's 52-week lows (Benzinga, Stocktwits).
   **Why it matters:** a small product-side fact for the mortgage line; the tape is still pricing the Goldman/Redburn $16 Holds. Drift unchanged.
+- **2026-12-10 (post-open)** — **Two upgrades in one morning: BofA to Hold (target cut to $15.50) and Morgan Stanley** (Moomoo, Quantisnow, 12-10).
+  **Why it matters:** the first upgrades after a run of $16 Holds (Redburn, Goldman) and 52-week lows. BofA's is an upgrade from Underperform with a lower target, so it reads as "the selling is done" rather than a re-rating. No reasoning in the headlines. Drift unchanged.
 
 ## Social Mentions
 
@@ -144,3 +146,4 @@
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (stablecoin settlement on Mastercard); insider-buying item repeats; valuation pieces skipped; Drift unchanged
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman Hold, PT cut to $16); stablecoin and valuation pieces repeat; Drift unchanged
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FICO preferred program; price weakness); Euronet/Upgrade and valuation pieces skipped; Drift unchanged
+- **2026-12-10 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BofA → Hold, MS upgrade); comparison pieces skipped; Drift unchanged
