@@ -90,6 +90,8 @@
   **Why it matters:** estimates are going up while the stock goes down — the market is discounting the CPO/supply question, not the print. "Revenue +52%" leans against the 12-01 "revenue miss" reading. Drift unchanged → /dig MRVL (CPO risk).
 - **2026-12-08 (end-of-day)** — **Marvell launches active electrical cables** claiming the "industry's longest AEC reach"; Credo sinks ~6% (Yahoo Finance, Wisevoter, 12-08). CEO Murphy defends the **Lumentum deal** on CNBC despite the stock sell-off (12-09).
   **Why it matters:** Marvell is moving into Credo's AEC product line with its own SerDes, which widens the interconnect leg. The CEO publicly defending Lumentum confirms the deal is the thing the market is selling.
+- **2026-12-09 (end-of-day)** — At Barclays, Murphy puts the **combined Marvell–Lumentum revenue outlook at ~$33B** and sees **EPS above $35 by FY2031** on the $115B deal (Futu, BigGo, Investing.com, 12-09). Merger-arbitrage coverage begins (Seeking Alpha).
+  **Why it matters:** these are the first explicit pro-forma targets. They turn "merger bets on AI optics" into numbers the thesis can be held to. They are management targets, not guidance, and the deal is still pending. Drift unchanged → /dig MRVL.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -181,3 +183,4 @@
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman/DigiTimes: guide raised again, now capacity-gated); options-flow and Lumentum op-ed skipped; Drift unchanged → /dig MRVL
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (−5.9% post-record quarter; broker estimate raises); stale Aug preview and structured-note item skipped; Drift unchanged → /dig MRVL
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (AEC launch vs CRDO; CEO defends Lumentum deal); valuation and notes pieces skipped; Drift unchanged
+- **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Barclays: ~$33B pro-forma revenue, EPS >$35 by FY31); arb and long-term-case pieces collapsed; Drift unchanged

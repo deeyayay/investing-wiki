@@ -48,6 +48,8 @@
   **Why it matters:** the print the last two runs were waiting on came in ahead, reversing the 09-09 top-line miss. The guidance figures are not in the headline, so whether FY27 was raised or held is unread.
 - **2026-12-09 (post-open)** — The FY2027 guidance was **raised**, not just reiterated, and the stock is **up 15.9% pre-market** (GuruFocus, MarketBeat, 12-08/09).
   **Why it matters:** this answers last night's open question, and the headline and the tape point the same way. The raise reverses the RBC cut into the print and the 12% slide over the month. Figures are still not in the headline → /dig AVAV for the guide numbers. Drift unchanged (On track, strengthening).
+- **2026-12-09 (end-of-day)** — The gap held into the session: **+13% on a record ~$2B backlog** (Blockonomi, 12-09). A $12.93M laser-weapon contract is also reported (Yahoo Finance, 12-09).
+  **Why it matters:** the backlog figure is the first hard number behind the raised guide, and it gives revenue visibility for the guide's out-quarters. The laser award is small but in a directed-energy line the thesis does not count on yet. Drift unchanged (On track, strengthening) → /dig AVAV for the guide figures.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -114,3 +116,4 @@ _None yet — seeded on onboarding._
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($12.93M AF laser contract; RBC PT $180→$150, −5% into FQ2); previews/recaps skipped; Drift unchanged
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FQ2 beat, FY27 guide, stock up); previews skipped; THESIS ↑ in analysis, Drift unchanged
 - **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (FY27 guide raised; +15.9% pre-market); $12.93M laser repeat and preview skipped; Drift unchanged
+- **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (record ~$2B backlog; +13% held; $12.93M laser award); pre-market and earnings repeats collapsed; Drift unchanged

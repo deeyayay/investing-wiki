@@ -109,6 +109,8 @@
   **Why it matters:** this is the market's verdict on the buyback logged 12-04, and the headline and the move agree. Kioxia rallied on a day when Tokyo chip names sold off. The rally is about capital policy, not NAND pricing, so the drifting pricing leg is unchanged. Drift stays Drifting → /dig 285A.T (buyback funding and timing; listing terms).
 - **2026-12-09 (post-open)** — **JPMorgan keeps Overweight** and estimates the buyback will not push SK Hynix's stake over its holding threshold (TechFlow, 12-09). The ADS US listing repeats (12-08).
   **Why it matters:** this removes one governance snag in the ¥2.2tn buyback, since a threshold breach by SK Hynix (a JV-era holder and a competitor) would have complicated it. It is capital-structure only and says nothing on NAND pricing. Drift stays Drifting → /dig 285A.T.
+- **2026-12-09 (end-of-day)** — **Kioxia and Sandisk unveil 9th-generation QLC flash** (Investing.com, 12-08). Shares fall 5.68% as memory slides ahead of the **¥2.2T buyback** (TradingView, 12-09).
+  **Why it matters:** the 9th-gen QLC launch is a product fact for the high-capacity, AI-storage leg, which is the BiCS roadmap the thesis rests on. The price action is noise against a buyback this large. The pricing leg remains the drift question. Drift stays Drifting → /dig 285A.T.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -198,3 +200,4 @@
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (¥2.2tn / ~25% buyback + confidential US listing filing); four duplicate wires collapsed; Drift stays Drifting → /dig 285A.T
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (buyback surge vs. weak Tokyo chip tape); four wires of the same story collapsed; Drift stays Drifting → /dig 285A.T
 - **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (JPM OW; buyback clears the SK Hynix threshold); listing repeat, quote pages and an off-ticker match skipped; Drift stays Drifting
+- **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (9th-gen QLC with Sandisk; −5.68% ahead of ¥2.2T buyback); JPM repeat and quote pages skipped; Drift stays Drifting

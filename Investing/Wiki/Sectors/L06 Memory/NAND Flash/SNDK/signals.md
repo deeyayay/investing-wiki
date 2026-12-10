@@ -99,6 +99,8 @@
   **Why it matters:** a second major house (Bernstein, after Goldman 12-04) now calls the cycle on the pricing leg, and the tape agreed hard. MFlashKV is the opposite kind of evidence — a software path that turns inference memory into NAND demand, the HBF-adjacent leg. Headline-level both ways; drift stays Drifting → /dig SNDK.
 - **2026-12-09 (post-open)** — **JPMorgan cuts its SanDisk target to $281** (ad-hoc-news, 12-09). Kalkine ties the 11.5% fall on 12-07 to a memory peer's buyback approaching (MU's window opens 12-09). 24/7: down 69% from the high, at 6× earnings.
   **Why it matters:** this is a third major house trimming after Goldman and Bernstein, all on the pricing leg. The 6× multiple says the market is pricing a cycle peak, not the HBF leg. Headline-level. Drift stays Drifting → /dig SNDK.
+- **2026-12-09 (end-of-day)** — SanDisk's CFO says contract floors deliver **"at least 80% gross margin for every single year"**; TIKR adds that the market isn't buying it (12-09). The stock rebounds alongside MU's buyback move (Crypto Briefing, StreetInsider). Mark Newman says it is "already baking in pretty close to the worst case" at 2.9× earnings.
+  **Why it matters:** this is management's direct answer to the pricing-leg bear case that Goldman, Bernstein and JPM have each pressed. If the floors are contractual, the downside on gross margin is bounded. The floor terms and contract coverage are not in the headline. Drift stays Drifting → /dig SNDK (read the floor terms).
 
 ## Social Mentions
 
@@ -198,3 +200,4 @@
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (China-threat −50% framing vs. MU exiting mobile NAND, 80% GM claim); valuation and Fool pieces skipped; Drift stays Drifting
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (−11.9% on Bernstein memory-peak call; MFlashKV SSD KV-cache counterpoint); stale outlook recap skipped; Conviction ↓, Drift stays Drifting → /dig SNDK
 - **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (JPM PT cut to $281; 6× P/E framing); technical and Barron's volatility pieces skipped; Drift stays Drifting
+- **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (CFO: contract floors ≥80% GM every year; rebound with MU); 12-07 fall explainer skipped; Drift stays Drifting

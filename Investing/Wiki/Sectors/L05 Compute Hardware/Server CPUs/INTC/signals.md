@@ -129,6 +129,8 @@
   **Why it matters:** 18A yield is the foundry leg of the thesis (IFS needs a competitive node to win Apple-class customers), and a Terafab delay would push out an external foundry customer. Two foundry-side negatives in one session against a $5B custom-chip positive. Headline-level, so /dig INTC. Drift unchanged.
 - **2026-12-07 (post-open)** — Intel reports a CPU flaw while server demand exceeds capacity (cwibc.co.id, 12-06).
   **Why it matters:** the capacity point repeats the 12-02 DC-shortage item, and the flaw is new. Low-credibility source, with no severity, product line or fix cost given. Watch for an advisory before weighing it. Drift unchanged → /dig INTC.
+- **2026-12-09 (end-of-day)** — Intel sees **PC weakness into 2027 while server demand outruns supply** (Yahoo Finance, 12-08). 24/7 Wall St. frames it as Intel chasing a $7.3B rebound (12-09). Shares slipped with the sector on the NVIDIA probe (BigGo).
+  **Why it matters:** this is the first time the PC-softness call extends into 2027. It cuts against the client leg while the DC-shortage point repeats (12-02, 12-07). The mix shifts toward server, but supply-constrained revenue caps the upside. Headline-level. Drift unchanged → /dig INTC.
 
 ## Social Mentions
 
@@ -218,3 +220,4 @@
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (DC chip shortage into 2027); law-firm notice and 13F skipped; Drift unchanged
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Terafab delay report; 18A yield worries; $5B custom run rate); Trefis recap skipped; Drift unchanged → /dig INTC
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CPU flaw report, low-credibility); Q2 recap and comparison pieces skipped; Drift unchanged
+- **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (PC weakness into 2027 vs server supply-constrained); Trefis/Benzinga recaps skipped; Drift unchanged

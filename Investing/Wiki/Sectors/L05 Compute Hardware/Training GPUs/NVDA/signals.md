@@ -189,6 +189,8 @@
   **Why it matters:** this sizes Monday's reaction to the NT 10-Q, DOJ and China-agreement headlines. Headlines and price have pointed down together for two sessions, and the digitimes piece is the first suggesting customers are routing around NVIDIA. That is a demand-leg question, not a governance one. No new primary source; the NT 10-Q is still unread. Drift stays Drifting → /dig NVDA --filings-only (priority).
 - **2026-12-08 (end-of-day)** — Barron's: the **delayed 10-Q threatens the $200B buyback** and raises legal risk (12-08). DOJ alleges a Megaspeed ally worked to divert chips to China, a **$2.5B** server-smuggling case (Barron's, topic feed). MLex: NVIDIA warns a **patent-injunction risk** weighs on European investment.
   **Why it matters:** two new facts beyond the NT 10-Q repeat: the buyback is now tied to filing compliance, and a European patent injunction is a second legal front. Both still resolve only through the filing itself.
+- **2026-12-09 (end-of-day)** — **The 10-Q is filed** (EDGAR, 12-09), along with a same-day **8-K item 5.02** (officer/director change; the name is not in the metadata). CNBC: the delayed 10-Q says the **SEC, DOJ and Commerce are investigating matters related to Megaspeed and others** (12-09). Topic feed: NVIDIA blames the ransomware leak on a third-party supplier.
+  **Why it matters:** the filing-compliance overhang (and the buyback link Barron's drew on 12-08) clears. In its place is a disclosed three-agency probe on the China-diversion question. That is the export-control leg, now in a primary source rather than a headline. Scope, reserves and the 5.02 name are all inside documents not read here. Drift stays Drifting → /dig NVDA --filings-only (priority; the filings now exist).
 
 ## Social Mentions
 
@@ -323,3 +325,4 @@
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items + NT 10-Q + topic triaged, 1 logged (secret China agreement; board suit over Huang's return); NT 10-Q and DOJ repeats; Conviction ↓, Drift stays Drifting → /dig NVDA (priority)
 - **2026-12-08 (post-open)** — 📰 BRIEF | 5 items + NT 10-Q + topic triaged, 1 logged (Monday −7% close on the reporting delay; supply-chain-shift commentary); DOJ/China/suit/NT 10-Q repeats; Drift stays Drifting → /dig NVDA (priority)
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (buyback tied to the late 10-Q; $2.5B DOJ case; EU patent risk); Drift stays Drifting → /dig NVDA priority
+- **2026-12-09 (end-of-day)** — 📰 BRIEF | 2 filings + 5 items + topic triaged, 1 logged (10-Q filed: SEC/DOJ/Commerce Megaspeed probes; 8-K 5.02); Megaspeed/judicial-ownership repeats skipped; Drift stays Drifting → /dig NVDA priority

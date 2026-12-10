@@ -207,6 +207,8 @@
   **Why it matters:** LTAs past 2031 would extend the contracted-demand leg well beyond CY2026. Two HBM-intensity counter-signals arrive the same day (an HBM-less Amazon part, a model built to need less HBM). Neither is sized and both are headline-level. Drift unchanged; add both to the /dig MU list.
 - **2026-12-07 (post-open)** — Bernstein downgrades Micron (Quantisnow, 12-07). Barron's: the stock falls today and gets no lift from the buyback (12-07), with the $35B buyback window open after the AI sell-off (Stocks Down Under, 12-06). TIKR: 75% of 2027 is already sold (12-07). Topic feed: Morningstar trims memory valuations as AI investment risk rises; CXMT begins HBM production.
   **Why it matters:** the downgrade and the open point the same way, down. The contracted-demand leg is intact (75% of 2027 sold; LTAs past 2031), so the market is repricing the cycle and the multiple, not the order book. CXMT entering HBM is a new long-horizon supply watch item, mostly confined to China. Drift unchanged; the 17 Dec print settles this → /dig MU.
+- **2026-12-09 (end-of-day)** — **Micron closes up ~10–11%** on the day the CHIPS Act buyback ban expires (Proactive, BigGo, 12-09), and the move lifts the memory group (SNDK rebounds with it). Topic feed: Micron is hiring HBM designers in Seoul (12-10).
+  **Why it matters:** this reverses the 12-07 "no lift from the buyback" tape. The market is now treating the $35B window as a floor under the stock. It is a capital-return signal, not an order-book one. The contracted-demand leg is unchanged, and the 17 Dec print is still the test. Drift unchanged → /dig MU.
 
 ## Social Mentions
 
@@ -330,3 +332,4 @@
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Goldman upgrade to Buy $1,100, +2% pre-market; new DRAM lawsuit; Amazon HBM4 picks Samsung/SK Hynix); buyback and P/E pieces are repeats; Drift unchanged → /dig MU
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (LTAs past 2031 + buyback restart; HBM-less Trainium3SR and MiniMax M4 as HBM-intensity watch items); Goldman upgrade and $719 lawsuit pieces repeat; Drift unchanged → /dig MU
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (Bernstein downgrade + falling despite buyback; 75% of 2027 sold; CXMT HBM); 2031-contract piece repeats; Drift unchanged → /dig MU
+- **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (+10–11% as the buyback ban lifts; Seoul HBM hiring); Gerber/Motley Fool buyback takes collapsed; Drift unchanged
