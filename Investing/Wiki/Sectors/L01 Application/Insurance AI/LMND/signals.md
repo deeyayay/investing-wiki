@@ -53,6 +53,8 @@
   **Why it matters:** the thesis leg is EBITDA profitability by Q4 2026. A 2028 *profit* target may be GAAP net income, which would be consistent, or a pushed-out timeline, which would weaken the leg. The headline cannot tell which → /dig LMND.
 - **2026-11-23 (post-open)** — Piper Sandler cuts its LMND price target to $37 'on growth concerns' (Investing.com, MarketBeat, GuruFocus). MarketBeat puts the consensus target at $60.12.
   **Why it matters:** this is a named cut that cites growth, and it lands on the revenue-growth leg while the Q4'26 EBITDA question from 11-19 is still open.
+- **2026-12-11 (post-open)** — **Keefe, Bruyette & Woods upgrades Lemonade** (Quantisnow, MarketBeat, 12-11). The new rating and target are not in the headline.
+  **Why it matters:** the first named upgrade since Piper's growth-driven cut to $37 (11-23). It leans against the growth worry, but the Q4'26 EBITDA question from 11-19 is still open. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -111,3 +113,4 @@
 - **2026-11-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (downgrade / MS PT cut)
 - **2026-11-19 (post-open)** — 📰 BRIEF | 4 items triaged, 1 logged (2028 profit target, ambiguous vs Q4'26 EBITDA leg → /dig); Drift unchanged
 - **2026-11-23 (post-open)** — 📰 BRIEF | 4 items triaged, 1 logged (Piper PT cut to $37 on growth); Drift unchanged
+- **2026-12-11 (post-open)** — 📰 BRIEF | 3 items triaged, 1 logged (KBW upgrade); Neutral-roundup piece skipped; EDGAR timed out; Drift unchanged

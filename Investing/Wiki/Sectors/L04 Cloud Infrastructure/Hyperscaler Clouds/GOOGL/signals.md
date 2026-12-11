@@ -90,6 +90,8 @@
   **Why it matters:** an analyst is putting a number on external TPU sales, which supports the silicon-moat and Cloud-growth legs. The class-action deadline and Anthropic-IPO pieces are repeats. Drift unchanged.
 - **2026-12-07** — Wing expands its drone-delivery partnership with DoorDash, and DoorDash stock jumps (Benzinga, ad-hoc-news, 12-07). Barron's: Alphabet is beating the tech slump.
   **Why it matters:** this is Other Bets, not the Cloud/TPU thesis, so it is low weight. The relative strength during a chip sell-off fits the view that the hyperscalers are the buyers, not the casualties, of NVIDIA's trouble. Drift unchanged.
+- **2026-12-11 (post-open)** — **Piper Sandler cuts its Alphabet target to $342** (ad-hoc-news, 12-11; the prior target is not in the headline). Separately, a 14-year Google engineer quits over the dropped AI-weapons pledge (Benzinga).
+  **Why it matters:** a valuation trim with no stated reason after a −4% session; the resignation is reputational, not Cloud/TPU. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -168,3 +170,4 @@
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (YouTube school-district settlement; Belgian DC halt on grid/permitting); class-action notice and Anthropic/SpaceX pieces skipped; Drift unchanged
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Baird PT $383 on TPU sales); class-action and Anthropic-IPO repeats; Drift unchanged
 - **2026-12-08 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Wing–DoorDash expansion); quote pages and price stories skipped; Drift unchanged
+- **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Piper PT cut to $342; engineer resignation); Broadcom and YouTube-checkout items skipped; Drift unchanged

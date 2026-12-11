@@ -22,6 +22,8 @@
 
 - **2026-08-31** — TSMC executive publicly confirms silicon photonics will surpass 50% of the transceiver market by 2027, with CPO mass production beginning H2 2026 (TrendForce, finance.biggo.com, GuruFocus); separately, SEMICON Taiwan puts CPO and silicon photonics commercialization center stage (Taipei Times, Focus Taiwan).
   **Why it matters:** The foundry directly enabling the CPO transition putting a public timeline on mass production (H2 2026) and market penetration (>50% by 2027) is harder confirmation than the Goldman Sachs TAM projection already logged — ShunSin's CPO assembly layer sits directly upstream of this ramp.
+- **2026-12-11 (post-open)** — Q3 earnings call: **November revenue NT$970M, +43.6% YoY** (finance.biggo.com, 12-11). TradingView's read: "sales grew, but losses persisted" as optical and AI data-center work shapes the roadmap.
+  **Why it matters:** the revenue leg re-accelerates against the 11-13 "fell sharply" headline that set Drifting, but continuing losses leave the margin step-up to CPO economics unproven. Mixed, so the drift stays as it is → /dig 6451.TW to size the losses.
 
 ---
 
@@ -43,3 +45,4 @@
 - **2026-09-07** — 📰 BRIEF (post-open) | 1 item triaged, 0 new logged — Selangor semiconductor-hub rebrand headline, not company-specific
 - **2026-09-07** — 📰 BRIEF (evening) | 1 item triaged, 0 new logged — same Selangor semiconductor-hub rebrand headline, not company-specific
 - **2026-11-13 (end-of-day)** — 📰 BRIEF | THESIS ↓ — TradingView (11-11): ShunSin's revenue and profit 'fell sharply, with margin pressure', and a new bond issuance is planned. **Why it matters:** the Drift line rested on a +45% revenue ramp with the margin trough as a temporary step before CPO economics; a sharp revenue decline plus continued margin pressure contradicts both, and new debt adds a funding question. One secondary headline with no figures or period, so this is headline-level only. 1 item triaged, 1 logged, drift flagged: On track, accelerating → Drifting. /dig 6451.TW to size it (no EDGAR — foreign filer).
+- **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Q3 call: Nov revenue +43.6% YoY, losses persist); off-ticker SVOL/TMI matches skipped; Drift unchanged (Drifting) → /dig 6451.TW

@@ -87,6 +87,8 @@
   **Why it matters:** a target trim with the rating intact, while data-center sales are reported doubling as Helios ships (Kalkine, 12-09). Valuation, not the share-capture leg. Drift unchanged.
 - **2026-12-10 (end-of-day)** — **HPE will ship AMD's Helios AI rack** (Kalkine, two wires, 12-10). This follows "data-center sales double as Helios ships" (12-09).
   **Why it matters:** a tier-one OEM carrying the rack-scale product is the open-alternative leg turning into channel reach, not just hyperscaler pilots. Volumes and timing are not in the headline. Drift unchanged.
+- **2026-12-11 (post-open)** — **Northland lowers its AMD earnings estimates** (MarketBeat, 12-11). The size and reason are not in the headline.
+  **Why it matters:** the second trim in two sessions after Citi's target cut, while Helios gains OEM reach through HPE. Estimates, not the share-capture leg, unless the cut is about MI-series volumes. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -168,3 +170,4 @@
 - **2026-12-09 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (5.02 identified: Papermaster president, Norrod retiring); valuation/options pieces skipped; Drift unchanged
 - **2026-12-10 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Citi PT $800→$720, Buy kept); 5.02 and ARK repeats skipped; Drift unchanged → /dig AMD --filings-only
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (HPE ships Helios racks); 5.02 and Citi PT repeats skipped; Drift unchanged
+- **2026-12-11 (post-open)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (Northland estimate cut); 5.02, Helios and Citi repeats skipped; Drift unchanged → /dig AMD --filings-only

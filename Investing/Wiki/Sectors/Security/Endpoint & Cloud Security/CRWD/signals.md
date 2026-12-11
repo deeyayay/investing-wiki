@@ -95,6 +95,8 @@
   **Why it matters:** CrowdStrike's own sizing of the target. ~$4B of ARR on top of $5.25B makes ZS the biggest consolidation move in the platform thesis, and the deal is still pending, so consideration and timing stay the open questions.
 - **2026-12-10 (end-of-day)** — **BTIG raises its target to $281 from $239** (TipRanks, 12-10). The stock fell 12-09 (Benzinga), and Burry names CRWD among "Wall Street's hottest stocks" he is targeting (TradingView).
   **Why it matters:** this is the fourth sell-side raise since the ZS deal, set against a public short thesis. Neither adds a company fact. The 425 consideration question is still open. Drift unchanged.
+- **2026-12-11 (post-open)** — **Jefferies raises its target to $300 from $240** (MarketScreener, 12-11), following BTIG's raise to $281. Barchart flags 18 Dec as the next test, with "the Zscaler deal" looming.
+  **Why it matters:** two raises in two sessions support the platform-consolidator leg. The Zscaler deal is the bigger fact, and the 12-08 425 filing is its primary source. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -172,3 +174,4 @@
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho/Piper PT → $300; ZS −8%); valuation piece skipped; Drift unchanged → /dig CRWD
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (425 on ZS deal, ~$4B ARR); valuation and SailPoint pieces skipped; Drift unchanged
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (BTIG PT $239→$281; Burry short call); 425 repeat skipped; Drift unchanged
+- **2026-12-11 (post-open)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (Jefferies PT $240→$300); 425 and BTIG repeats skipped; Drift unchanged

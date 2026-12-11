@@ -133,6 +133,8 @@
   **Why it matters:** this is the first time the PC-softness call extends into 2027. It cuts against the client leg while the DC-shortage point repeats (12-02, 12-07). The mix shifts toward server, but supply-constrained revenue caps the upside. Headline-level. Drift unchanged → /dig INTC.
 - **2026-12-10 (end-of-day)** — **Analyst downgrade sends INTC down 7.4%** (MarketBeat, 12-10; the firm and reasoning are not in the headline). Faruqi & Faruqi also reminds holders of a **securities class-action lead-plaintiff deadline in January** (Morningstar, 12-10).
   **Why it matters:** this is the first downgrade-driven drop since the PC-weakness-into-2027 call (12-09), and the class action is a new legal front this log has not recorded. Neither headline says what the downgrade or the suit is about. Drift unchanged → /dig INTC.
+- **2026-12-11 (post-open)** — **Intel is named among three AI chip stocks facing export-control pressure** (Yahoo Finance, 12-11). Context from 12-10: chip stocks fell as **the Broadcom and Intel CEOs warned about AI funding** (Investor's Business Daily).
+  **Why it matters:** export controls bear on the foundry-customer leg, and Intel's own CEO flagging AI funding risk sits awkwardly with an AI-interconnect thesis. The rule and the products it covers are not in the headline. Drift unchanged → /dig INTC.
 
 ## Social Mentions
 
@@ -224,3 +226,4 @@
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CPU flaw report, low-credibility); Q2 recap and comparison pieces skipped; Drift unchanged
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (PC weakness into 2027 vs server supply-constrained); Trefis/Benzinga recaps skipped; Drift unchanged
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (downgrade −7.4%; class-action deadline); PC/AI-share opinion pieces skipped; Drift unchanged → /dig INTC
+- **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (export-control pressure; CEO AI-funding warning); downgrade and class-action repeats skipped; Drift unchanged → /dig INTC
