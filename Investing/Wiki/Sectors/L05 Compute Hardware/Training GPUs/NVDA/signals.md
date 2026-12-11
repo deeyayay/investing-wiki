@@ -191,6 +191,8 @@
   **Why it matters:** two new facts beyond the NT 10-Q repeat: the buyback is now tied to filing compliance, and a European patent injunction is a second legal front. Both still resolve only through the filing itself.
 - **2026-12-09 (end-of-day)** — **The 10-Q is filed** (EDGAR, 12-09), along with a same-day **8-K item 5.02** (officer/director change; the name is not in the metadata). CNBC: the delayed 10-Q says the **SEC, DOJ and Commerce are investigating matters related to Megaspeed and others** (12-09). Topic feed: NVIDIA blames the ransomware leak on a third-party supplier.
   **Why it matters:** the filing-compliance overhang (and the buyback link Barron's drew on 12-08) clears. In its place is a disclosed three-agency probe on the China-diversion question. That is the export-control leg, now in a primary source rather than a headline. Scope, reserves and the 5.02 name are all inside documents not read here. Drift stays Drifting → /dig NVDA --filings-only (priority; the filings now exist).
+- **2026-12-10 (end-of-day)** — The 12-09 8-K 5.02 resolves: **Jensen Huang's pay is cut to $1**. The 10-Q **warns of potential fines** from the alleged China-diversion matter, **stock volatility and investor lawsuits** (BBC, MarketWatch, 12-10).
+  **Why it matters:** the board is acting on the CEO over the probe. That is governance taking the scandal seriously, and it ties into the 11-13 resignation headlines. Fines are now a disclosed risk, not just a press theory. The size is unquantified, so Drifting holds rather than worsening. → /dig NVDA --filings-only.
 
 ## Social Mentions
 
@@ -326,3 +328,4 @@
 - **2026-12-08 (post-open)** — 📰 BRIEF | 5 items + NT 10-Q + topic triaged, 1 logged (Monday −7% close on the reporting delay; supply-chain-shift commentary); DOJ/China/suit/NT 10-Q repeats; Drift stays Drifting → /dig NVDA (priority)
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (buyback tied to the late 10-Q; $2.5B DOJ case; EU patent risk); Drift stays Drifting → /dig NVDA priority
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 2 filings + 5 items + topic triaged, 1 logged (10-Q filed: SEC/DOJ/Commerce Megaspeed probes; 8-K 5.02); Megaspeed/judicial-ownership repeats skipped; Drift stays Drifting → /dig NVDA priority
+- **2026-12-10 (end-of-day)** — 📰 BRIEF | 2 filings + 5 items + topic triaged, 1 logged (5.02 = Huang pay cut to $1; 10-Q fines/lawsuit warnings); probe repeats skipped; Drift stays Drifting

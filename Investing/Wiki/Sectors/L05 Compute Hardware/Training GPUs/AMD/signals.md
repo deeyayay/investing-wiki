@@ -85,6 +85,8 @@
   **Why it matters:** Norrod runs the data-center business behind the share-capture leg, so the handoff in that org is now the thing to watch. Papermaster has been the CTO and Zen/CDNA architect, so this reads as continuity more than disruption. Successor for the DC unit not in the headline. Drift unchanged → /dig AMD --filings-only for the exhibit.
 - **2026-12-10 (post-open)** — **Citi cuts its target to $720 from $800, keeps Buy**; Barclays holds Buy at $665 (MarketScreener, Moomoo, 12-10).
   **Why it matters:** a target trim with the rating intact, while data-center sales are reported doubling as Helios ships (Kalkine, 12-09). Valuation, not the share-capture leg. Drift unchanged.
+- **2026-12-10 (end-of-day)** — **HPE will ship AMD's Helios AI rack** (Kalkine, two wires, 12-10). This follows "data-center sales double as Helios ships" (12-09).
+  **Why it matters:** a tier-one OEM carrying the rack-scale product is the open-alternative leg turning into channel reach, not just hyperscaler pilots. Volumes and timing are not in the headline. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -165,3 +167,4 @@
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (8-K item 5.02); Cathie Wood/ARK repeat skipped; Drift unchanged → /dig AMD --filings-only
 - **2026-12-09 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (5.02 identified: Papermaster president, Norrod retiring); valuation/options pieces skipped; Drift unchanged
 - **2026-12-10 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Citi PT $800→$720, Buy kept); 5.02 and ARK repeats skipped; Drift unchanged → /dig AMD --filings-only
+- **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (HPE ships Helios racks); 5.02 and Citi PT repeats skipped; Drift unchanged

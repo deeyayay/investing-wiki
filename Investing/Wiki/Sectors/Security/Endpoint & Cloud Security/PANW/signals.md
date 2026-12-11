@@ -104,6 +104,8 @@
   **Why it matters:** another platform tuck-in, this time into observability. It fits the platformization leg but adds integration load while the whistleblower claim is still open. Terms not in the headline. Drift unchanged → /dig PANW.
 - **2026-12-10 (post-open)** — **Two more Israeli tuck-ins: Tamnoon (~$70M, cloud-security remediation) and Botanica (10-person firm, "tens of millions")** (CTech, 12-10). Separately, PANW **warns of active exploit attempts against PAN-OS that can crash firewalls** (CyberSecurityNews, 12-10).
   **Why it matters:** three acquisitions in three sessions (Embrace 12-08) is the platformization leg running hot, with integration load piling up. A live PAN-OS exploit hits the core firewall franchise; it is routine for a security vendor unless it widens. Drift unchanged → /dig PANW.
+- **2026-12-10 (end-of-day)** — **8-K items 5.02, 5.07 and 9.01** filed 12-10 (https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm). 5.07 is the annual-meeting vote results; 5.02 is an officer/director or compensation change, and the name is not in the metadata.
+  **Why it matters:** a primary-source governance event landing in the same week as three tuck-ins and the open whistleblower claim. It is routine if the 5.02 is a board or pay item and not routine if it is a senior executive. Read the filing. Drift unchanged → /dig PANW --filings-only.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -180,3 +182,4 @@
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho PT $440→$510, Wedbush $400→$525); Applied Compute recap repeats; Drift unchanged → /dig PANW
 - **2026-12-08 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Embrace acquisition); PT-raise repeats; Drift unchanged → /dig PANW
 - **2026-12-10 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Tamnoon + Botanica acquisitions; PAN-OS exploit warning); PQC-warning repeats skipped; Drift unchanged → /dig PANW
+- **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (8-K 5.02/5.07); Tamnoon/Botanica and PQC repeats skipped; Drift unchanged → /dig PANW

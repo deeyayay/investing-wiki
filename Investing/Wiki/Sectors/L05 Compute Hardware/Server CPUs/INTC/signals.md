@@ -131,6 +131,8 @@
   **Why it matters:** the capacity point repeats the 12-02 DC-shortage item, and the flaw is new. Low-credibility source, with no severity, product line or fix cost given. Watch for an advisory before weighing it. Drift unchanged → /dig INTC.
 - **2026-12-09 (end-of-day)** — Intel sees **PC weakness into 2027 while server demand outruns supply** (Yahoo Finance, 12-08). 24/7 Wall St. frames it as Intel chasing a $7.3B rebound (12-09). Shares slipped with the sector on the NVIDIA probe (BigGo).
   **Why it matters:** this is the first time the PC-softness call extends into 2027. It cuts against the client leg while the DC-shortage point repeats (12-02, 12-07). The mix shifts toward server, but supply-constrained revenue caps the upside. Headline-level. Drift unchanged → /dig INTC.
+- **2026-12-10 (end-of-day)** — **Analyst downgrade sends INTC down 7.4%** (MarketBeat, 12-10; the firm and reasoning are not in the headline). Faruqi & Faruqi also reminds holders of a **securities class-action lead-plaintiff deadline in January** (Morningstar, 12-10).
+  **Why it matters:** this is the first downgrade-driven drop since the PC-weakness-into-2027 call (12-09), and the class action is a new legal front this log has not recorded. Neither headline says what the downgrade or the suit is about. Drift unchanged → /dig INTC.
 
 ## Social Mentions
 
@@ -221,3 +223,4 @@
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Terafab delay report; 18A yield worries; $5B custom run rate); Trefis recap skipped; Drift unchanged → /dig INTC
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CPU flaw report, low-credibility); Q2 recap and comparison pieces skipped; Drift unchanged
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (PC weakness into 2027 vs server supply-constrained); Trefis/Benzinga recaps skipped; Drift unchanged
+- **2026-12-10 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (downgrade −7.4%; class-action deadline); PC/AI-share opinion pieces skipped; Drift unchanged → /dig INTC

@@ -58,6 +58,8 @@
   **Why it matters:** insider selling at the top of the company. The headline does not say whether it is a 10b5-1 plan sale, which is the usual case for the CEO. No new fact about AI networking demand. Drift unchanged.
 - **2026-12-08 (end-of-day)** — TD Cowen keeps Buy and raises its Arista target to **$225 from $205** on AI switching strength (Investing.com, TradingView, 12-08).
   **Why it matters:** a raise with a stated reason (AI switching) during a chip sell-off, consistent with the Ethernet-share leg. Sell-side only, no new company fact.
+- **2026-12-10 (end-of-day)** — At Barclays, Arista's CFO says **"scale-up is not in our 2027 number"** and sizes the market at ~$220B. Investing.com's read is that growth "stays strong, but eases" (TIKR, Investing.com, 12-10).
+  **Why it matters:** management is guiding 2027 on scale-out Ethernet alone. Scale-up is optionality on top of the Ethernet-share leg, though the "eases" framing points to a slower growth rate. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -122,3 +124,4 @@
 - **2026-11-30 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (AI routing platform launch; tariff-exposure watch); Q1 transcript and 13F items skipped; Drift unchanged
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CEO $59.9M sale filing); transcript and comparison pieces skipped; Drift unchanged
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 4 items triaged, 1 logged (TD Cowen PT $205→$225); Drift unchanged
+- **2026-12-10 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Barclays: scale-up excluded from 2027; growth easing); Verizon comparison and tape stories skipped; Drift unchanged

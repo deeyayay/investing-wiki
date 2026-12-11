@@ -93,6 +93,8 @@
   **Why it matters:** three raises in two sessions, now with a stated reason (PQC + ZS integration) rather than bare price. ZS falling 8% matters only if the deal consideration floats — still the open /dig question. Drift unchanged.
 - **2026-12-08 (end-of-day)** — **Form 425** (business-combination communication) filed 12-08 on the pending Zscaler takeover (SEC EDGAR: https://www.sec.gov/Archives/edgar/data/1535527/000110465926135628/0001104659-26-135628-index.htm). Stock Titan: CrowdStrike puts ZS at about **$4B ARR**.
   **Why it matters:** CrowdStrike's own sizing of the target. ~$4B of ARR on top of $5.25B makes ZS the biggest consolidation move in the platform thesis, and the deal is still pending, so consideration and timing stay the open questions.
+- **2026-12-10 (end-of-day)** — **BTIG raises its target to $281 from $239** (TipRanks, 12-10). The stock fell 12-09 (Benzinga), and Burry names CRWD among "Wall Street's hottest stocks" he is targeting (TradingView).
+  **Why it matters:** this is the fourth sell-side raise since the ZS deal, set against a public short thesis. Neither adds a company fact. The 425 consideration question is still open. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -169,3 +171,4 @@
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Wedbush PT $250→$300, Best Ideas); Fool and MSN takes skipped; Drift unchanged → /dig CRWD
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho/Piper PT → $300; ZS −8%); valuation piece skipped; Drift unchanged → /dig CRWD
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (425 on ZS deal, ~$4B ARR); valuation and SailPoint pieces skipped; Drift unchanged
+- **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (BTIG PT $239→$281; Burry short call); 425 repeat skipped; Drift unchanged
