@@ -183,3 +183,4 @@
 - **2026-12-08 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Embrace acquisition); PT-raise repeats; Drift unchanged → /dig PANW
 - **2026-12-10 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Tamnoon + Botanica acquisitions; PAN-OS exploit warning); PQC-warning repeats skipped; Drift unchanged → /dig PANW
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (8-K 5.02/5.07); Tamnoon/Botanica and PQC repeats skipped; Drift unchanged → /dig PANW
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — 8-K items 5.02/5.07/9.01 filed 12-10 [SEC EDGAR] (likely annual-meeting vote + director change); PAN-OS SAML flaw under exploit attempts. **Why it matters:** governance filing is routine-looking; the exploited flaw is a product-trust watch item. Drift unchanged.

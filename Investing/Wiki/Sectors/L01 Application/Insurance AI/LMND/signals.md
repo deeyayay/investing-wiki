@@ -114,3 +114,4 @@
 - **2026-11-19 (post-open)** — 📰 BRIEF | 4 items triaged, 1 logged (2028 profit target, ambiguous vs Q4'26 EBITDA leg → /dig); Drift unchanged
 - **2026-11-23 (post-open)** — 📰 BRIEF | 4 items triaged, 1 logged (Piper PT cut to $37 on growth); Drift unchanged
 - **2026-12-11 (post-open)** — 📰 BRIEF | 3 items triaged, 1 logged (KBW upgrade); Neutral-roundup piece skipped; EDGAR timed out; Drift unchanged
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — KBW upgrade to Outperform, PT $48; shares gapped up. **Why it matters:** analyst validation of the loss-ratio/EBITDA path; no new company data. Drift unchanged.

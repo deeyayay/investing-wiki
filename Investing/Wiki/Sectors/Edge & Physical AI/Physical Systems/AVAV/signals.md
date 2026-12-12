@@ -117,3 +117,4 @@ _None yet — seeded on onboarding._
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FQ2 beat, FY27 guide, stock up); previews skipped; THESIS ↑ in analysis, Drift unchanged
 - **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (FY27 guide raised; +15.9% pre-market); $12.93M laser repeat and preview skipped; Drift unchanged
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (record ~$2B backlog; +13% held; $12.93M laser award); pre-market and earnings repeats collapsed; Drift unchanged
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — FQ2 print reaction: raised outlook and backlog, stock +34% (biggest gain since 2007 IPO), +29% on the week on 'greater visibility into the second half'. **Why it matters:** confirms the core-order-flow leg; the reset narrative is now priced, so valuation is the open question. Drift unchanged.

@@ -56,6 +56,7 @@ _Last scored: 2026-06-04 (revised) | [[Scoring Rubric]]_
 | 2026-10-07 | $525.6M Cohere sovereign-AI cloud contract; total contract value >$2.6B | ↑ Strengthened | Contracted backlog roughly doubles the $1.45B base and adds a non-TML customer; terms (take-or-pay vs usage, tenor, financing) still unread — /dig. |
 | 2026-11-12 | Q3 2026: revenue $82M (+496% YoY), TCV $2.7B; 10-Q filed; net loss widened | → Confirmed | Revenue is arriving off the contracted backlog, which confirms the conversion leg. TCV is only slightly above the >$2.6B logged 10-07, and the wider loss puts margins and financing in focus — read the 10-Q |
 | 2026-11-13 | Q3 revenue reported as a bad miss; Georgia delay undercuts $400M exit-ARR target | ↓ Weakened | First evidence against the backlog-conversion leg: the $2.7B backlog stands but deployment timing slipped. One headline (Finviz), size of miss and delay unknown — /dig the 10-Q before changing drift. |
+| 2026-12-11 | Georgia build slips to 2027; 2026 exit revenue cut (headline) | ↓ | Second delay datapoint; backlog conversion timing is the weak leg. Headline-level; /dig BRUN --filings-only before changing drift. |
 
 ---
 

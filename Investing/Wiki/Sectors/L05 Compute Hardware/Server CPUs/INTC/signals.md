@@ -227,3 +227,4 @@
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (PC weakness into 2027 vs server supply-constrained); Trefis/Benzinga recaps skipped; Drift unchanged
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (downgrade −7.4%; class-action deadline); PC/AI-share opinion pieces skipped; Drift unchanged → /dig INTC
 - **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (export-control pressure; CEO AI-funding warning); downgrade and class-action repeats skipped; Drift unchanged → /dig INTC
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — −7.4% on analyst downgrade; Broadcom/Intel CEOs warn on AI funding; export-control pressure and weak PC demand pieces; class-action reminder. **Why it matters:** stacks several headline risks against the rerate leg; none is a primary-source fact. Drift unchanged; /dig INTC.

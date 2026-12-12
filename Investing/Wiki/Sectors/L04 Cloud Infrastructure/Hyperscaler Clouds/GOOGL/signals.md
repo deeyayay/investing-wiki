@@ -171,3 +171,4 @@
 - **2026-12-02 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Baird PT $383 on TPU sales); class-action and Anthropic-IPO repeats; Drift unchanged
 - **2026-12-08 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Wing–DoorDash expansion); quote pages and price stories skipped; Drift unchanged
 - **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Piper PT cut to $342; engineer resignation); Broadcom and YouTube-checkout items skipped; Drift unchanged
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — Piper cuts PT to $342 on AI-search disruption; stock −4% on YouTube Checkout launch day; engineer resigns over AI-weapons pledge. **Why it matters:** search-disruption framing hits the franchise, not the Cloud leg that anchors the thesis. Drift unchanged.

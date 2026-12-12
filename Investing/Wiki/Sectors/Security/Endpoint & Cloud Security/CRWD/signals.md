@@ -175,3 +175,4 @@
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (425 on ZS deal, ~$4B ARR); valuation and SailPoint pieces skipped; Drift unchanged
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (BTIG PT $239→$281; Burry short call); 425 repeat skipped; Drift unchanged
 - **2026-12-11 (post-open)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (Jefferies PT $240→$300); 425 and BTIG repeats skipped; Drift unchanged
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — Form 425 filings 12-08 and 12-11 (business-combination communications) plus Form 4s [SEC EDGAR]. **Why it matters:** a 425 means CrowdStrike is party to a pending combination — acquirer or target unknown from metadata; could change the consolidator leg. /dig CRWD --filings-only **[priority]**.

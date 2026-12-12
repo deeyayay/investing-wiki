@@ -186,3 +186,4 @@
 - **2026-12-04 (post-open)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (120 Blue Origin launches for Kuiper); Ackman/NYC delivery-bill story and President Capital cut repeat; Drift unchanged
 - **2026-12-05 (end-of-day)** — 📰 BRIEF | 8-K + 4 items triaged, 1 logged (8-K 8.01/9.01 on the $13B 0.75% 2030 convert); Ackman/NYC and Blue Origin repeat; Drift unchanged
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 8-K + 5 items triaged, 1 logged (Stifel Buy initiation on AWS); 8-K and TD Cowen PT repeat; Drift unchanged
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — agreement for 70+ launches (Relativity/Blue Origin reports differ) to deploy LEO constellation; convertible notes revived as AI funding. **Why it matters:** capex/funding-mix datapoint on the AI-infra leg; headline sources conflict on launch provider. Drift unchanged.

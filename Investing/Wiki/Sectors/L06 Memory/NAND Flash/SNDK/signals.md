@@ -201,3 +201,4 @@
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (−11.9% on Bernstein memory-peak call; MFlashKV SSD KV-cache counterpoint); stale outlook recap skipped; Conviction ↓, Drift stays Drifting → /dig SNDK
 - **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (JPM PT cut to $281; 6× P/E framing); technical and Barron's volatility pieces skipped; Drift stays Drifting
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (CFO: contract floors ≥80% GM every year; rebound with MU); 12-07 fall explainer skipped; Drift stays Drifting
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — −5% to −9% on report China's YMTC plans 4 new fabs (supply fear); CFO: 3 US hyperscalers signed, 96% of bits to top credits. **Why it matters:** supply-side threat to NAND pricing against demand-side contract evidence; extends the open Drifting question. Drift unchanged; /dig SNDK.

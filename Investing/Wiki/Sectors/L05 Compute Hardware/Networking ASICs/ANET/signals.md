@@ -125,3 +125,4 @@
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CEO $59.9M sale filing); transcript and comparison pieces skipped; Drift unchanged
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 4 items triaged, 1 logged (TD Cowen PT $205→$225); Drift unchanged
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Barclays: scale-up excluded from 2027; growth easing); Verizon comparison and tape stories skipped; Drift unchanged
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — fastest revenue growth since IPO on AI networking demand; CFO frames a $220B TAM; IBD notes capex-funding fears. **Why it matters:** supports the Ethernet-wins leg, offsetting Barclays' 12-10 scale-up caution. Drift unchanged.

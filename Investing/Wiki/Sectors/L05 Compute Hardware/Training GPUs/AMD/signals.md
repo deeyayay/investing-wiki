@@ -171,3 +171,4 @@
 - **2026-12-10 (post-open)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Citi PT $800→$720, Buy kept); 5.02 and ARK repeats skipped; Drift unchanged → /dig AMD --filings-only
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (HPE ships Helios racks); 5.02 and Citi PT repeats skipped; Drift unchanged
 - **2026-12-11 (post-open)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (Northland estimate cut); 5.02, Helios and Citi repeats skipped; Drift unchanged → /dig AMD --filings-only
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — 8-K item 5.02 filed 12-08 (officer/director change, name not in digest) [SEC EDGAR]; Helios rack shipping with HPE; Citi PT $800→$720; Northland estimates lowered. **Why it matters:** Helios shipping supports the rack-scale leg; the 5.02 needs reading. /dig AMD --filings-only.

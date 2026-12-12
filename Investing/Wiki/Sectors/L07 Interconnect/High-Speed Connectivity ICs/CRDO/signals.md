@@ -125,3 +125,4 @@
 - **2026-12-02 (end-of-day)** — 📰 BRIEF | 10-Q + 3 items triaged, 1 logged (FQ2 10-Q on file); guidance headlines are repeats; Drift unchanged → /dig CRDO --filings-only
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + 8-K/10-Q triaged, 1 logged (Needham PT cut to $200; customer-risk framing); filings repeat; Drift unchanged → /dig CRDO --filings-only
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Marvell rival AECs, −6%); SA/GuruFocus opinion skipped; THESIS ↓, **Drift → Drifting** → /dig CRDO
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — stock hits 52-week low (~$86.41); sell-side bull pieces. **Why it matters:** price confirms the 12-08 AEC-competition drift (Marvell AECs); no new company fact. Drift unchanged; /dig CRDO.

@@ -122,3 +122,4 @@
 - **2026-11-20 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Northland estimate cut); 13G/A and off-topic matches skipped
 - **2026-11-27 (end-of-day)** — 📰 BRIEF | 2 items triaged, 1 logged (neocloud rental-price softening, indirect); off-topic match skipped; Drift unchanged
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (clusters-live claim, SA opinion); quote and macro pieces skipped; Drift unchanged
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | THESIS ↓ — Kalkine (3 pieces): Georgia build slipped into 2027, cutting the 2026 exit-revenue outlook; stock fell Thursday with AI-infra peers. **Why it matters:** second datapoint after the 11-13 delay report — backlog is contracted but conversion to revenue keeps slipping, directly on the backlog-conversion leg. Headline-level; /dig BRUN --filings-only for the 8-K/guide.

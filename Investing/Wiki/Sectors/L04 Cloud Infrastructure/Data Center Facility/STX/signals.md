@@ -113,3 +113,4 @@ _None yet — seeded on onboarding._
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (capacity-expansion warning / AI-demand questions); old transcript and comparison pieces skipped; Drift unchanged → /dig STX
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (MS PT $1,148→$1,073, OW kept); old transcript skipped; Drift unchanged → /dig STX
 - **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CFO: bigger buyback from March quarter); TIKR opinion and edge-IoT pieces skipped; Drift unchanged → /dig STX
+- **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — CFO promises 'much more' buyback from the March quarter; Form 4 from CCO. **Why it matters:** capital return supports cash-generation, adjacent to (not on) the HAMR leg. Drift unchanged.
