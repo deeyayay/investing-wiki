@@ -193,6 +193,7 @@
   **Why it matters:** the filing-compliance overhang (and the buyback link Barron's drew on 12-08) clears. In its place is a disclosed three-agency probe on the China-diversion question. That is the export-control leg, now in a primary source rather than a headline. Scope, reserves and the 5.02 name are all inside documents not read here. Drift stays Drifting → /dig NVDA --filings-only (priority; the filings now exist).
 - **2026-12-10 (end-of-day)** — The 12-09 8-K 5.02 resolves: **Jensen Huang's pay is cut to $1**. The 10-Q **warns of potential fines** from the alleged China-diversion matter, **stock volatility and investor lawsuits** (BBC, MarketWatch, 12-10).
   **Why it matters:** the board is acting on the CEO over the probe. That is governance taking the scandal seriously, and it ties into the 11-13 resignation headlines. Fines are now a disclosed risk, not just a press theory. The size is unquantified, so Drifting holds rather than worsening. → /dig NVDA --filings-only.
+- **2026-12-14** — H3C (NVDA's China partner) halves max credit guarantee for NVDA chip purchases (FT); Waters demands SEC probe of CEO reinstatement; analysts urge guidance cut as peers slash estimates. **Why it matters:** China channel financing tightening hits the demand leg; governance overhang persists. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -330,3 +331,4 @@
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 2 filings + 5 items + topic triaged, 1 logged (10-Q filed: SEC/DOJ/Commerce Megaspeed probes; 8-K 5.02); Megaspeed/judicial-ownership repeats skipped; Drift stays Drifting → /dig NVDA priority
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 2 filings + 5 items + topic triaged, 1 logged (5.02 = Huang pay cut to $1; 10-Q fines/lawsuit warnings); probe repeats skipped; Drift stays Drifting
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — NYT: stock 'erases gains since Jensen Huang's return', implying the 11-12 CEO resignation was reversed; Gerstner: <10x earnings, stock ~47% off high; 'estimates too high for 2027' call. **Why it matters:** leadership leg unresolved at headline level — no filing in this window confirms the return. /dig NVDA --filings-only.
+- **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — H3C credit-guarantee cut (China demand), governance/SEC-probe politics, guide-cut calls; Drift unchanged

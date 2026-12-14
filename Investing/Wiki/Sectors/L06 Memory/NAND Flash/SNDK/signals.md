@@ -101,6 +101,7 @@
   **Why it matters:** this is a third major house trimming after Goldman and Bernstein, all on the pricing leg. The 6× multiple says the market is pricing a cycle peak, not the HBF leg. Headline-level. Drift stays Drifting → /dig SNDK.
 - **2026-12-09 (end-of-day)** — SanDisk's CFO says contract floors deliver **"at least 80% gross margin for every single year"**; TIKR adds that the market isn't buying it (12-09). The stock rebounds alongside MU's buyback move (Crypto Briefing, StreetInsider). Mark Newman says it is "already baking in pretty close to the worst case" at 2.9× earnings.
   **Why it matters:** this is management's direct answer to the pricing-leg bear case that Goldman, Bernstein and JPM have each pressed. If the floors are contractual, the downside on gross margin is bounded. The floor terms and contract coverage are not in the headline. Drift stays Drifting → /dig SNDK (read the floor terms).
+| 2026-12-14 | Susquehanna cuts SNDK PT to $275; 24/7 Wall St: China NAND flood a risk | ad-hoc-news / 24/7 Wall St | Adds to pricing-pressure leg alongside Kioxia/TrendForce; Drift stays Drifting |
 
 ## Social Mentions
 
@@ -202,3 +203,4 @@
 - **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (JPM PT cut to $281; 6× P/E framing); technical and Barron's volatility pieces skipped; Drift stays Drifting
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (CFO: contract floors ≥80% GM every year; rebound with MU); 12-07 fall explainer skipped; Drift stays Drifting
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — −5% to −9% on report China's YMTC plans 4 new fabs (supply fear); CFO: 3 US hyperscalers signed, 96% of bits to top credits. **Why it matters:** supply-side threat to NAND pricing against demand-side contract evidence; extends the open Drifting question. Drift unchanged; /dig SNDK.
+- **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — PT cut + China NAND supply risk; Drift unchanged

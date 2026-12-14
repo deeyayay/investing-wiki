@@ -47,6 +47,7 @@
   **Why it matters:** a trim, not a downgrade, inside the memory/storage sell-side reshuffle; no reasoning in the headline. Drift unchanged.
 - **2026-12-11 (post-open)** — **The CFO promises "much more" buyback starting in the March quarter** (TIKR, 12-11). Barclays holds Buy at $1,250 (Moomoo, 12-10).
   **Why it matters:** stepping up capital return signals confidence in HAMR-era cash flow while the stock is ~54% below its high. Capital allocation, not the exabyte-demand leg. Drift unchanged.
+| 2026-12-14 | Seagate sells out 2027 data-center HDD capacity; price hikes continue | BigGo / Simply Wall St | Confirms exabyte-demand/pricing-power leg; WDC CEO: "no ceiling" on margins |
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -114,3 +115,4 @@ _None yet — seeded on onboarding._
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (MS PT $1,148→$1,073, OW kept); old transcript skipped; Drift unchanged → /dig STX
 - **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (CFO: bigger buyback from March quarter); TIKR opinion and edge-IoT pieces skipped; Drift unchanged → /dig STX
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — CFO promises 'much more' buyback from the March quarter; Form 4 from CCO. **Why it matters:** capital return supports cash-generation, adjacent to (not on) the HAMR leg. Drift unchanged.
+- **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — 2027 capacity sold out, pricing power confirmed; Conviction ↑, Drift unchanged

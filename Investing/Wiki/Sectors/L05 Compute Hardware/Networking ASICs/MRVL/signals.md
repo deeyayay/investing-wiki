@@ -92,6 +92,7 @@
   **Why it matters:** Marvell is moving into Credo's AEC product line with its own SerDes, which widens the interconnect leg. The CEO publicly defending Lumentum confirms the deal is the thing the market is selling.
 - **2026-12-09 (end-of-day)** — At Barclays, Murphy puts the **combined Marvell–Lumentum revenue outlook at ~$33B** and sees **EPS above $35 by FY2031** on the $115B deal (Futu, BigGo, Investing.com, 12-09). Merger-arbitrage coverage begins (Seeking Alpha).
   **Why it matters:** these are the first explicit pro-forma targets. They turn "merger bets on AI optics" into numbers the thesis can be held to. They are management targets, not guidance, and the deal is still pending. Drift unchanged → /dig MRVL.
+- **2026-12-14** — BofA upgrades MRVL to Buy from Hold; raised revenue guidance reported after an ~8% drop. **Why it matters:** supports the custom-ASIC/interconnect growth leg; the drop-before-raise shows a volatile tape. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -184,3 +185,4 @@
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (−5.9% post-record quarter; broker estimate raises); stale Aug preview and structured-note item skipped; Drift unchanged → /dig MRVL
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (AEC launch vs CRDO; CEO defends Lumentum deal); valuation and notes pieces skipped; Drift unchanged
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Barclays: ~$33B pro-forma revenue, EPS >$35 by FY31); arb and long-term-case pieces collapsed; Drift unchanged
+- **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — BofA upgrade + raised guidance; Drift unchanged

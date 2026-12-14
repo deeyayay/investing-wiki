@@ -41,6 +41,7 @@ _Not yet scored — run `/score-ticker STX`._
 | 2026-09-14 | Nearline HDD capacity reported locked through 2028 | ↑ | Extends demand visibility a year beyond the prior "sold out through 2026, visibility into 2027" framing — multi-year capacity contracts confirm the exabyte-tier archive demand persists beyond the current up-cycle. |
 
 ---
+| 2026-12-14 | 2027 HDD capacity sold out; price hikes continue | ↑ | Supply-side confirmation of exabyte demand and pricing power; headline-level, no drift change. |
 
 ## Cross-Ticker Signals
 
