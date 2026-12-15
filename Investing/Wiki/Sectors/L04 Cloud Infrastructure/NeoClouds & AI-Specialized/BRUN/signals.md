@@ -63,6 +63,8 @@
   **Why it matters:** sector-level, not company-specific, but it bears on the 85%+ gross-margin leg for any capacity not under take-or-pay. BRUN's contracted backlog insulates it more than spot-priced peers. Low-credibility source; Drift unchanged.
 - **2026-12-07 (post-open)** — Seeking Alpha: Boost Run's selloff looks overdone as its GPU clusters go live (12-07).
   **Why it matters:** if the clusters really are live, that answers part of the 11-13 Georgia-delay worry and supports the backlog-conversion leg. This is an opinion piece, though, and which sites are live is unconfirmed. Drift unchanged; /dig BRUN --filings-only.
+- **2026-12-15** — Boost Run converts $469M of backlog to revenue-generating production; contracts in operation now exceed $760M (Yahoo Finance UK, TradingView, StreetInsider). Dropped from Russell 2000/3000 Value benchmarks 12-14 (index reshuffle).
+  **Why it matters:** the first hard conversion datapoint since the 12-11 Georgia build slip — partly offsets the 2026 exit-revenue worry, but company PR only; whether it includes Georgia capacity is unstated. Drift unchanged → check at next filing.
 
 ## Social Mentions
 
@@ -123,3 +125,4 @@
 - **2026-11-27 (end-of-day)** — 📰 BRIEF | 2 items triaged, 1 logged (neocloud rental-price softening, indirect); off-topic match skipped; Drift unchanged
 - **2026-12-07 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (clusters-live claim, SA opinion); quote and macro pieces skipped; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | THESIS ↓ — Kalkine (3 pieces): Georgia build slipped into 2027, cutting the 2026 exit-revenue outlook; stock fell Thursday with AI-infra peers. **Why it matters:** second datapoint after the 11-13 delay report — backlog is contracted but conversion to revenue keeps slipping, directly on the backlog-conversion leg. Headline-level; /dig BRUN --filings-only for the 8-K/guide.
+- **2026-12-15 (post-open)** — 📰 BRIEF | MATERIAL — $469M backlog→production, >$760M in operation (partial offset to 12-11 slip); Drift unchanged

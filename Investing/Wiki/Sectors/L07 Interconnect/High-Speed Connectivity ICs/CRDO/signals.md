@@ -67,6 +67,8 @@
   **Why it matters:** the first direct challenge from a hyperscaler-embedded SerDes vendor to the "de facto AEC standard" leg. It lands a week after the soft guide and the "customer risk" framing, so it points the same way.
 - **2026-12-14 (end-of-day)** — **Credo sinks to a yearly low as rivals close in** (Kalkine, 12-14).
   **Why it matters:** price confirms the open 12-08 AEC-competition drift, adds no new fact. /dig CRDO is still the answer. Drift stays Drifting.
+- **2026-12-15** — Piper Sandler initiates CRDO at Overweight, $115 PT (TradingView), as the stock sits near a yearly low (~$84) with 'rivals closing in' (Kalkine, GuruFocus).
+  **Why it matters:** a new Buy with ~35% upside against a tape that is pricing the AEC-standard erosion flagged 12-08. Sentiment support, not evidence the leg holds. Stays Drifting.
 
 ## Social Mentions
 
@@ -129,3 +131,4 @@
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Marvell rival AECs, −6%); SA/GuruFocus opinion skipped; THESIS ↓, **Drift → Drifting** → /dig CRDO
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — stock hits 52-week low (~$86.41); sell-side bull pieces. **Why it matters:** price confirms the 12-08 AEC-competition drift (Marvell AECs); no new company fact. Drift unchanged; /dig CRDO.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
+- **2026-12-15 (post-open)** — 📰 BRIEF | MATERIAL — Piper Sandler initiates OW $115 into yearly-low tape; Stays Drifting

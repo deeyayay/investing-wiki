@@ -38,6 +38,8 @@
   **Why it matters:** A materials-scarcity signal for the entire silicon-photonics supply chain XFAB sits in — supportive of the photonixFAB TAM thesis (scarcity favors incumbent/qualified foundries) but industry-wide, not an XFAB-specific fact; no company detail yet.
 
 ---
+- **2026-12-15** — X-FAB and Navitas announce a long-term partnership with up to $100M co-investment to expand US SiC manufacturing capacity (MarketScreener, Quiver, Electronics Media).
+  **Why it matters:** new capital and a named anchor customer for X-FAB's SiC line — but SiC is power, not the photonixFAB/CPO leg the thesis rests on. Supportive of the foundry's utilisation, not a thesis event. Drift unchanged.
 
 ## Social Mentions
 
@@ -81,3 +83,4 @@
 - **2026-09-28 (post-open)** — 📰 BRIEF | 1 item triaged, 0 new logged — "WDP stock trades at EUR 20.54 after a Krefeld deal" repeats the standing WDP (Brussels-listed logistics) company-mismatch pattern recurring since 09-17
 - **2026-09-29 (end-of-day)** — 📰 BRIEF | 1 item triaged, 0 logged — Invezz "European chip stocks rise on Anthropic's $518B IPO spending plan" is a sector-sentiment piece with no X-FAB fact; photonixFAB/CPO leg untouched
 - **2026-10-30 (post-open)** — 📰 BRIEF | MATERIAL (low) — Q3 2026 results and call published 10-29/30 (headline-level; figures unread); photonixFAB leg not addressed in headlines; Drift unchanged — /dig XFAB if photonics commentary matters
+- **2026-12-15 (post-open)** — 📰 BRIEF | MATERIAL — Navitas up-to-$100M SiC co-investment (SiC, not photonics); Drift unchanged
