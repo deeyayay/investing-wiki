@@ -210,6 +210,8 @@
 - **2026-12-09 (end-of-day)** — **Micron closes up ~10–11%** on the day the CHIPS Act buyback ban expires (Proactive, BigGo, 12-09), and the move lifts the memory group (SNDK rebounds with it). Topic feed: Micron is hiring HBM designers in Seoul (12-10).
   **Why it matters:** this reverses the 12-07 "no lift from the buyback" tape. The market is now treating the $35B window as a floor under the stock. It is a capital-return signal, not an order-book one. The contracted-demand leg is unchanged, and the 17 Dec print is still the test. Drift unchanged → /dig MU.
 - **2026-12-14** — Wedbush: MU likely to beat FQ1 on strong contract pricing (print 12-17); Bernstein memory-peak warning still circulating; $35B buyback active. **Why it matters:** sell-side is split on cycle timing going into the print — pricing leg is the one the print will settle. Drift unchanged.
+- **2026-12-14 (end-of-day)** — **Wedbush warns of a sharp drop in secondary memory prices even as it expects a FQ1 beat** (BigGo Finance, 12-15); buyback room ~$35B (Kalkine). Print 12-17.
+  **Why it matters:** splits the contract-pricing strength from commodity DRAM/NAND, which is where the 'NAND upside' leg lives. Guidance commentary on 12-17 is the test. Drift unchanged.
 
 ## Social Mentions
 
@@ -336,3 +338,4 @@
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items + topic triaged, 1 logged (+10–11% as the buyback ban lifts; Seoul HBM hiring); Gerber/Motley Fool buyback takes collapsed; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — $35B buyback authorization back in play (ban lifted 12-09; Melius: could retire ~15% in a year); Samsung reportedly lifted Q4 DRAM contract prices ~20%, so Bernstein's peak call looks early; FQ1 print 12-17. **Why it matters:** supports the pricing/demand leg into the print. Drift unchanged.
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — Wedbush beat call vs Bernstein peak call into 12-17 print; recap/price-spam repeats skipped; Drift unchanged
+- **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged

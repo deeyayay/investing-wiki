@@ -1,21 +1,20 @@
 {
- "generated": "2026-12-14T14:15:43Z",
+ "generated": "2026-12-15T01:31:33Z",
  "window_hours": 36,
  "scanned": 25,
  "with_news": 21,
  "quiet": [
   "LPK",
-  "NB",
   "XFAB"
  ],
  "errors": [
   {
-   "ticker": "AMZN",
-   "provider": "edgar",
-   "error": "The read operation timed out"
+   "ticker": "285A.T",
+   "provider": "googlenews",
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "ticker": "ANET",
+   "ticker": "6451.TW",
    "provider": "googlenews",
    "error": "HTTP Error 429: Too Many Requests"
   }
@@ -23,19 +22,19 @@
  "providers": {
   "googlenews": {
    "attempts": 25,
-   "failures": 1,
-   "items": 491
+   "failures": 2,
+   "items": 642
   },
   "edgar": {
    "attempts": 25,
-   "failures": 1,
-   "items": 34
+   "failures": 0,
+   "items": 23
   }
  },
  "topic_stats": {
   "attempts": 7,
   "failures": 0,
-  "items": 258
+  "items": 292
  },
  "not_in_registry": [],
  "drift_index": {
@@ -66,80 +65,6 @@
  },
  "tickers": [
   {
-   "ticker": "285A.T",
-   "company": "KIOXIA Holdings Corporation",
-   "sector": "Memory",
-   "thesis": "Kioxia's BiCS FLASH 3D NAND IP and Flash Ventures fab scale make it the pure-play beneficiary of AI-driven NAND storage demand.",
-   "drift": "Drifting (12-01) — the pricing leg is under pressure: TrendForce 1Q27 contracts flat to −5% (11-20), oversupply call (11-25), Goldman target cut on a weakening NAND outlook and a Seoul Economic Daily earnings-risk report (12-01). Headline-level, so /dig 285A.T before anything stronger. Prior: On track — AI storage demand accelerating; NAND ASPs spiking; BiCS10 in mass production ramp. /dig 2026-09-08: Kioxia's own memory-business MD confirms 2026 capacity fully sold out with tightness into 2027 (Feb 2026 interview) — the clearest primary-adjacent confirmation of the demand leg to date. The 09-07 \"Apple signs long-term NAND deal, Kioxia seen as likely partner\" report remains unconfirmed by either company as of this pass. 09-25: CEO \"taps the brakes\" on NAND pricing — recurrence of the 09-09 pricing-caution watch item, not yet enough to move drift — flagged for /dig.",
-   "folder": "Investing/Wiki/Sectors/L06 Memory/HBM/285A.T",
-   "headlines": [
-    {
-     "t": "Kioxia (TSE:285A) Stock May Be Below Fair Value On A 25% Buyback",
-     "src": "Simply Wall St",
-     "d": "2026-12-14",
-     "kind": "news",
-     "impact": 72,
-     "impact_tag": "capital",
-     "impact_tier": "high"
-    },
-    {
-     "t": "JPMorgan Kioxia Research Report: Target Price Cut to 21,000 Yen, Maintains Overweight Rating",
-     "src": "深潮TechFlow",
-     "d": "2026-12-14",
-     "kind": "news",
-     "impact": 45,
-     "impact_tag": "analyst",
-     "impact_tier": "medium"
-    },
-    {
-     "t": "Kioxia Holdings Corporation (285A.T) latest stock news and headlines – Yahoo Finance",
-     "src": "Yahoo Finance Singapore",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "Tokyo Electron Limited (8035.T) Stock Price, News, Quote & History",
-     "src": "Yahoo! Finance Canada",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "Lion-Nomura Japan Active ETF (JJJ.SI) stock price, news, quote and history",
-     "src": "Yahoo Finance Singapore",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    }
-   ]
-  },
-  {
-   "ticker": "6451.TW",
-   "company": "ShunSin Technology Holdings Limited",
-   "sector": "Interconnect",
-   "thesis": "Foxconn's precision optical packaging arm — positioned to capture a structural margin step-up from OSAT-level returns to CPO assembly economics as NVIDIA's co-packaged optics supply chain scales.",
-   "drift": "Drifting — 11-13: revenue and profit reported to have fallen sharply with margin pressure and a planned bond issue (TradingView, headline-level; /dig to size). Prior: On track, accelerating — CPO TAM $164M→$91B (Goldman Sachs, 2026–2028); FY2025 revenue +45% YoY confirms ramp; net margin collapse to 0.4% is expected trough before CPO economics kick in",
-   "folder": "Investing/Wiki/Sectors/L07 Interconnect/Pluggable Optical Transceivers/6451.TW",
-   "headlines": [
-    {
-     "t": "【AmTRAN Technology FY2026 Q3 Earnings Call】Taiwan's AmTRAN Posts Record Q3 EPS of NT$0.59 as Video Conferencing Revenue Doubles and AIoT Contributes 5%",
-     "src": "finance.biggo.com",
-     "d": "2026-12-14",
-     "kind": "news",
-     "impact": 55,
-     "impact_tag": "earnings",
-     "impact_tier": "medium"
-    }
-   ]
-  },
-  {
    "ticker": "AEHR",
    "company": "Aehr Test Systems",
    "sector": "Semiconductor Equipment",
@@ -166,6 +91,24 @@
      "impact_tier": "low"
     },
     {
+     "t": "TRT: Trio-Tech International filed SEC Form 8-K: Costs Associated...",
+     "src": "Quantisnow",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "Aecon consolidates and extends credit facilities into $1 billion syndicated revolving credit facility and announces next quarterly dividend",
+     "src": "Yahoo Finance Singapore",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
      "t": "Ten stocks to watch in 2027: tech and AI hold up despite corrections, while pharma and aerospace appeal",
      "src": "Le Temps",
      "d": "2026-12-14",
@@ -185,18 +128,27 @@
    "folder": "Investing/Wiki/Sectors/L05 Compute Hardware/Training GPUs/AMD",
    "headlines": [
     {
-     "t": "AMD Stock Forecast: $1T Milestone Meets Helios Ramp as $617.80 Breakout Nears",
-     "src": "TradingKey",
-     "d": "2026-12-13",
+     "t": "Micron Likely to Beat Q1 Earnings Estimates: How to Play MU Stock?",
+     "src": "TradingView",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 52,
-     "impact_tag": "product",
+     "impact": 55,
+     "impact_tag": "earnings",
      "impact_tier": "medium"
     },
     {
-     "t": "Advanced Micro Devices, Inc. (NASDAQ:AMD) Stock Has Average Price Target of $637.89 According to Analysts",
-     "src": "MarketBeat",
-     "d": "2026-12-13",
+     "t": "Stifel Maintains Advanced Micro Devices(AMD.US) With Buy Rating, Maintains Target Price $725",
+     "src": "Moomoo",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "B of A Securities maintains Advanced Micro Devices at Buy, lowers price target to $550 from $700",
+     "src": "TradingView",
+     "d": "2026-12-14",
      "kind": "news",
      "impact": 45,
      "impact_tag": "analyst",
@@ -212,22 +164,13 @@
      "impact_tier": "medium"
     },
     {
-     "t": "Advanced Micro Devices (AMD) Enters Brain Computer Interface Market",
-     "src": "Simply Wall St",
-     "d": "2026-12-13",
+     "t": "Advanced Micro Devices (NASDAQ:AMD) Shares Down 2.8% After Analyst Downgrade",
+     "src": "MarketBeat",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-     "src": "TradingView",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
     }
    ]
   },
@@ -240,17 +183,8 @@
    "folder": "Investing/Wiki/Sectors/L04 Cloud Infrastructure/Hyperscaler Clouds/AMZN",
    "headlines": [
     {
-     "t": "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here’s the Better Buy for 2027.",
-     "src": "AOL.com",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 55,
-     "impact_tag": "earnings",
-     "impact_tier": "medium"
-    },
-    {
-     "t": "Micron Likely to Beat Q1 Earnings Estimates: How to Play MU Stock?",
-     "src": "Zacks Investment Research",
+     "t": "Oracle Earnings: Will ORCL Stock Pop Or Drop? The Probabilities",
+     "src": "Benzinga",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 55,
@@ -258,8 +192,17 @@
      "impact_tier": "medium"
     },
     {
-     "t": "Amazon to Expand Data-Center Capacity in Singapore",
+     "t": "Amazon Web Services and Singapore EDB Sign MoU for Proposed 100 MW of Data Center Capacity",
      "src": "marketscreener.com",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 52,
+     "impact_tag": "product",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "Amazon.com stock: AWS signs preliminary Singapore capacity deal",
+     "src": "AD HOC NEWS",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 52,
@@ -283,6 +226,61 @@
      "impact": 45,
      "impact_tag": "analyst",
      "impact_tier": "medium"
+    }
+   ]
+  },
+  {
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "sector": "Compute Hardware",
+   "thesis": "The dominant Ethernet switching platform for hyperscaler AI clusters; as AI workloads shift from InfiniBand to Ethernet, Arista is the primary beneficiary with proven software-driven networking at scale.",
+   "drift": "On track — hyperscaler AI capex cycle driving accelerating AI networking demand; Ethernet winning at scale",
+   "folder": "Investing/Wiki/Sectors/L05 Compute Hardware/Networking ASICs/ANET",
+   "headlines": [
+    {
+     "t": "J.P. Morgan Maintains Arista Networks(ANET.US) With Buy Rating, Maintains Target Price $270",
+     "src": "Moomoo",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "Weekly Recap: Arista guides 38% to 40% growth in 2027 and TD Cowen raises target to $225",
+     "src": "TradingView",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "Why Arista Networks Stock Is Central To The AI Infrastructure Buildout",
+     "src": "Simply Wall St",
+     "d": "2026-12-13",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET)",
+     "src": "Seeking Alpha",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "Arista Networks: Ullal’s Family Trust Gifts 422K Shares",
+     "src": "StockTitan",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
     }
    ]
   },
@@ -313,17 +311,17 @@
      "impact_tier": "medium"
     },
     {
-     "t": "Trump's Renewable Energy Pivot Could Be a Boon for These 3 Energy Stocks",
-     "src": "Nasdaq",
-     "d": "2026-12-13",
+     "t": "AeroVironment And 2 Other Top Robotics Stocks",
+     "src": "Simply Wall St",
+     "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
      "impact_tag": "unclassified",
      "impact_tier": "low"
     },
     {
-     "t": "AeroVironment And 2 Other Top Robotics Stocks",
-     "src": "Simply Wall St",
+     "t": "Cathie Wood Adds $6 Million of Kratos Defense Stock as Shares Rally 10%",
+     "src": "BigGo Finance",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
@@ -349,15 +347,6 @@
    "drift": "On track — strengthened; NVIDIA Exemplar Cloud (Blackwell) validates platform quality; Dell DFS $1.44B financing removes dilution risk; backlog $1.45B and growing 12x in 6 months",
    "folder": "Investing/Wiki/Sectors/L04 Cloud Infrastructure/NeoClouds & AI-Specialized/BRUN",
    "headlines": [
-    {
-     "t": "OpenAI Says GPT-6.3 Astra’s 3x Usage Boost Is Permanent",
-     "src": "FourWeekMBA",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
     {
      "t": "Boost Run, Inc.(NasdaqGM: BRUN) dropped from Russell 2000 Value Benchmark",
      "src": "www.marketscreener.com",
@@ -396,22 +385,13 @@
    "folder": "Investing/Wiki/Sectors/L07 Interconnect/High-Speed Connectivity ICs/CRDO",
    "headlines": [
     {
-     "t": "Seyonda Partners with Vital Group to Target Physical AI; Premium Share Placement Raises Nearly HK$287 Million",
-     "src": "BigGo Finance",
-     "d": "2026-12-13",
+     "t": "[Matsukiyo Cocokara & Company FY2026 Q2 Earnings Call] First-Half Sales Hit Record ¥577.5 Billion, Up 5.2%; Cosmetics and Dispensing Offset Duty-Free Decline and Bad Weather; Full-Year Forecast Unchanged, Annual Dividend Raised to ¥58",
+     "src": "finance.biggo.com",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 80,
-     "impact_tag": "deal",
+     "impact": 78,
+     "impact_tag": "guidance",
      "impact_tier": "high"
-    },
-    {
-     "t": "Credo Technology Group Holding Ltd (CRDO) stock price, news, quote and history",
-     "src": "Yahoo Finance Australia",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
     },
     {
      "t": "Coherent Corp. (COHR) Stock Price, News, Quote & History",
@@ -423,8 +403,8 @@
      "impact_tier": "low"
     },
     {
-     "t": "Rubrik, Inc. (RBRK) Stock Price, News, Quote & History",
-     "src": "Yahoo! Finance Canada",
+     "t": "Arm Holdings plc (ARM) stock price, news, quote and history",
+     "src": "Yahoo Finance Singapore",
      "d": "2026-12-13",
      "kind": "news",
      "impact": 30,
@@ -432,9 +412,18 @@
      "impact_tier": "low"
     },
     {
-     "t": "Arm Holdings plc (ARM) stock price, news, quote and history",
-     "src": "Yahoo Finance Australia",
-     "d": "2026-12-13",
+     "t": "Credo Technology Group (NASDAQ:CRDO) Sinks To A Yearly Low As Rivals Close In",
+     "src": "Kalkine Media",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "AI Infrastructure Stocks For Higher For Longer Rates and Data Center Demand",
+     "src": "Simply Wall St",
+     "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
      "impact_tag": "unclassified",
@@ -461,36 +450,36 @@
      "impact_tier": "high"
     },
     {
-     "t": "OpenAI Reportedly Joins Salesforce, Others In Testing Outcome-Based AI Pricing – Astra Launch In Focus",
-     "src": "Stocktwits",
-     "d": "2026-12-13",
+     "t": "CrowdStrike Rises 2% After Jefferies Raises Price Target",
+     "src": "Timothy Sykes",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 52,
-     "impact_tag": "product",
+     "impact": 45,
+     "impact_tag": "analyst",
      "impact_tier": "medium"
-    },
-    {
-     "t": "Cybersecurity stocks climb while the rest of AI sells off, and Burry says it's too much",
-     "src": "Startup Fortune",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "Palo Alto, CrowdStrike, Fortinet Each Double on AI Cyber Fears",
-     "src": "AI Weekly",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
     },
     {
      "t": "CrowdStrike (CRWD) Stock Eyes $229 After $1.17B Q2 Revenue, Falcon Flex Growth",
      "src": "TradingKey",
      "d": "2026-12-13",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "US Bank Stocks Slide Into a Bear Market as Investors Dump the KBWB ETF",
+     "src": "Benzinga",
+     "d": "2026-12-13",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "CrowdStrike Stock Pulls Back After Sector's Major Breaches",
+     "src": "Benzinga",
+     "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
      "impact_tag": "unclassified",
@@ -507,12 +496,39 @@
    "folder": "Investing/Wiki/Sectors/L04 Cloud Infrastructure/Hyperscaler Clouds/GOOGL",
    "headlines": [
     {
+     "t": "Top 4 Big Tech Talking Points for Investors: Apple Leads Alphabet by USD 1.9 Trillion, Alphabet Trades at 17.5x Against Meta's 19.9x Forward Earnings, Azure Disruption Lasted 11 Hours, Tesla Drops 10% After Merger Talks",
+     "src": "kalkine.ca",
+     "d": "2026-12-15",
+     "kind": "news",
+     "impact": 80,
+     "impact_tag": "deal",
+     "impact_tier": "high"
+    },
+    {
      "t": "Oracle Stock Looks Cheap Ahead of Earnings: Will It Rebound or Fall Further?",
      "src": "Benzinga",
      "d": "2026-12-13",
      "kind": "news",
      "impact": 55,
      "impact_tag": "earnings",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "Should You Hold or Fold Adobe Stock Post Q4 Earnings Beat?",
+     "src": "TradingView",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 55,
+     "impact_tag": "earnings",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "Alphabet: Neon Is A True Game-Changer (Rating Upgrade) (NASDAQ:GOOG)",
+     "src": "Seeking Alpha",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 45,
+     "impact_tag": "analyst",
      "impact_tier": "medium"
     },
     {
@@ -523,33 +539,6 @@
      "impact": 45,
      "impact_tag": "analyst",
      "impact_tier": "medium"
-    },
-    {
-     "t": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-     "src": "Nasdaq",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet",
-     "src": "TIKR.com",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "What OpenAI's Revenue Shortfall Means for Amazon and Alphabet",
-     "src": "The Motley Fool",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
     }
    ]
   },
@@ -561,6 +550,33 @@
    "drift": "On track — Apple preliminary IFS deal + Q1 beat + analyst upgrades accelerating rerate",
    "folder": "Investing/Wiki/Sectors/L05 Compute Hardware/Server CPUs/INTC",
    "headlines": [
+    {
+     "t": "A securities lawsuit alleges Intel misrepresent...",
+     "src": "Pluang",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 85,
+     "impact_tag": "regulatory",
+     "impact_tier": "high"
+    },
+    {
+     "t": "Intel (NASDAQ:INTC) Stock Price Down 5.1% After Analyst Downgrade",
+     "src": "MarketBeat",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls",
+     "src": "Yahoo Finance",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
+    },
     {
      "t": "Intel Tokenized Stock (Robinhood) price today, INTC to USD live price, marketcap and chart",
      "src": "CoinMarketCap",
@@ -578,33 +594,6 @@
      "impact": 30,
      "impact_tag": "unclassified",
      "impact_tier": "low"
-    },
-    {
-     "t": "Intel Corporation (ITLC34.SA) Stock Price, News, Quote & History",
-     "src": "Yahoo! Finance Canada",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "Intel Stock Forecast: INTC Breaks $116 as AI CPU Demand Revives the Turnaround",
-     "src": "TradingKey",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "Intel Stock $53: 7.4% Drop to Lowest Close Since Nov 20",
-     "src": "FinanceFeeds",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
     }
    ]
   },
@@ -616,6 +605,15 @@
    "drift": "On track — Q2 2026 revenue +79% YoY; FY guidance arithmetically implies positive Q4 adj. EBITDA (~+$8M); watch Pet mix shift, the one leg that weakened",
    "folder": "Investing/Wiki/Sectors/L01 Application/Insurance AI/LMND",
    "headlines": [
+    {
+     "t": "Keefe, Bruyette & Woods upgrades Lemonade to Outperform from Market Perform, raises price target to $48",
+     "src": "TradingView",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
+    },
     {
      "t": "What Investors Got Wrong About Lemonade Before A 53% Slide",
      "src": "Simply Wall St",
@@ -654,17 +652,17 @@
      "impact_tier": "low"
     },
     {
-     "t": "Directors to Watch 2027: The Honorable Elaine Chao",
-     "src": "Directors & Boards",
-     "d": "2026-12-13",
+     "t": "Vanda Pharmaceuticals, Anthropic, Johnson Outdoors And Other Big Stocks Moving Lower In Monday’s Pre-Mark",
+     "src": "Benzinga",
+     "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
      "impact_tag": "unclassified",
      "impact_tier": "low"
     },
     {
-     "t": "Vanda Pharmaceuticals, Anthropic, Johnson Outdoors And Other Big Stocks Moving Lower In Monday’s Pre-Mark",
-     "src": "Benzinga",
+     "t": "The Goodyear Tire & Rubber Company (GT) stock price, news, quote and history",
+     "src": "Yahoo Finance Australia",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
@@ -691,8 +689,17 @@
    "folder": "Investing/Wiki/Sectors/L05 Compute Hardware/Networking ASICs/MRVL",
    "headlines": [
     {
+     "t": "The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close",
+     "src": "TIKR.com",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 80,
+     "impact_tag": "deal",
+     "impact_tier": "high"
+    },
+    {
      "t": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
-     "src": "Yahoo Finance",
+     "src": "24/7 Wall St.",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 78,
@@ -709,15 +716,6 @@
      "impact_tier": "high"
     },
     {
-     "t": "BofA Securities Upgrades Marvell Technology(MRVL.US) to Buy Rating",
-     "src": "Moomoo",
-     "d": "2026-12-14",
-     "kind": "news",
-     "impact": 45,
-     "impact_tag": "analyst",
-     "impact_tier": "medium"
-    },
-    {
      "t": "BofA Securities Upgrades Marvell Technology to Buy From Hold",
      "src": "marketscreener.com",
      "d": "2026-12-14",
@@ -727,8 +725,8 @@
      "impact_tier": "medium"
     },
     {
-     "t": "Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (MRVL)",
-     "src": "Seeking Alpha",
+     "t": "Bank of America upgrades Marvell Technology to buy, lifts target to $200",
+     "src": "Crypto Briefing",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 45,
@@ -755,40 +753,77 @@
      "impact_tier": "high"
     },
     {
-     "t": "Micron Gains 187 Percent as Bernstein Warns of Memory Peak",
-     "src": "Peradaban.id",
-     "d": "2026-12-13",
+     "t": "Micron Targeted by Brokerages Ahead of Earnings; Wedbush Warns of Sharp Drop in Secondary Memory Prices",
+     "src": "BigGo Finance",
+     "d": "2026-12-15",
      "kind": "news",
      "impact": 78,
      "impact_tag": "guidance",
      "impact_tier": "high"
     },
     {
-     "t": "Micron Shares Gain 187% as Bernstein Warns of Peak Memory Prices",
-     "src": "cwibc.co.id",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 78,
-     "impact_tag": "guidance",
-     "impact_tier": "high"
-    },
-    {
-     "t": "Micron Shares Rally as Bernstein Warns of Memory Price Peak",
-     "src": "bsinews.id",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 78,
-     "impact_tag": "guidance",
-     "impact_tier": "high"
-    },
-    {
-     "t": "Micron Activates 35 Billion Dollar Share Buyback Ahead of Earnings",
-     "src": "Demokratis.co.id",
-     "d": "2026-12-13",
+     "t": "Micron: The Buyback Party Has Started Ahead Of Q1 FY27 Earnings (NASDAQ:MU)",
+     "src": "Seeking Alpha",
+     "d": "2026-12-14",
      "kind": "news",
      "impact": 72,
      "impact_tag": "capital",
      "impact_tier": "high"
+    },
+    {
+     "t": "Weekly Recap: Micron's buyback authorization activates and revenue sets records",
+     "src": "TradingView",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 72,
+     "impact_tag": "capital",
+     "impact_tier": "high"
+    },
+    {
+     "t": "Could USD 35.16 Billion of Buyback Room and HBM Pricing Be Micron Technology (NASDAQ:MU) Catalysts Into Dec 17?",
+     "src": "kalkine.ca",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 72,
+     "impact_tag": "capital",
+     "impact_tier": "high"
+    }
+   ]
+  },
+  {
+   "ticker": "NB",
+   "company": "NioCorp Developments Ltd.",
+   "sector": "Critical Minerals",
+   "thesis": "The leading US development-stage source of niobium, scandium, titanium, and magnetic rare earths (Elk Creek, Nebraska) — a financing-gated call option on reshored critical-mineral supply as China tightens rare-earth and gallium/germanium exports.",
+   "drift": "On track — Elk Creek economic assessment raised, price target increased to $12",
+   "folder": "Investing/Wiki/Sectors/L12 Critical Minerals/Technology Metals/NB",
+   "headlines": [
+    {
+     "t": "USA Rare Earth Announces Equity Offering of $300.0 Million",
+     "src": "Quantisnow",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 72,
+     "impact_tag": "capital",
+     "impact_tier": "high"
+    },
+    {
+     "t": "Critical Metals Corp. (CRML) Stock Price, News, Quote & History",
+     "src": "Yahoo! Finance Canada",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "USA Rare Earth Announces Fully Funded 2027 Capital Plan to Leverage...",
+     "src": "Quantisnow",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
     }
    ]
   },
@@ -801,26 +836,8 @@
    "folder": "Investing/Wiki/Sectors/L05 Compute Hardware/Training GPUs/NVDA",
    "headlines": [
     {
-     "t": "‘Big Short’ Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang — But Says Too Soon To Call Bottom In NVDA Stock",
-     "src": "Yahoo Finance",
-     "d": "2026-12-14",
-     "kind": "news",
-     "impact": 85,
-     "impact_tag": "regulatory",
-     "impact_tier": "high"
-    },
-    {
-     "t": "Maxine Waters Demands SEC Probe into Trump’s Role in NVIDIA CEO’s Reinstatement, Board Governance Failures, and Law Violations, Including Insider Trading",
-     "src": "The Tennessee Tribune",
-     "d": "2026-12-14",
-     "kind": "news",
-     "impact": 85,
-     "impact_tag": "regulatory",
-     "impact_tier": "high"
-    },
-    {
-     "t": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
-     "src": "TIKR.com",
+     "t": "Bill to ban stock trading by government officials passes House",
+     "src": "Missoula Current",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 85,
@@ -844,6 +861,24 @@
      "impact": 78,
      "impact_tag": "guidance",
      "impact_tier": "high"
+    },
+    {
+     "t": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+     "src": "Investor's Business Daily",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 55,
+     "impact_tag": "earnings",
+     "impact_tier": "medium"
+    },
+    {
+     "t": "NVIDIA Short Interest Climbs After Q3 Earnings",
+     "src": "Benzinga",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 55,
+     "impact_tag": "earnings",
+     "impact_tier": "medium"
     }
    ]
   },
@@ -856,13 +891,12 @@
    "folder": "Investing/Wiki/Sectors/Security/Endpoint & Cloud Security/PANW",
    "headlines": [
     {
-     "t": "8-K — Current report (items 5.02, 5.07 and 9.01)",
-     "src": "SEC EDGAR",
-     "d": "2026-12-10",
-     "kind": "filing",
-     "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm",
-     "impact": 100,
-     "impact_tag": "filing",
+     "t": "Palo Alto Networks acquires three new firms",
+     "src": "SDxCentral",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 80,
+     "impact_tag": "deal",
      "impact_tier": "high"
     },
     {
@@ -875,26 +909,26 @@
      "impact_tier": "high"
     },
     {
-     "t": "Up to 303 million Anthropic shares could hit the market on Tuesday. What an IPO 'Lock-Up Expiry' means if",
-     "src": "The Economic Times",
+     "t": "Weekly Recap: Palo Alto Networks revenue rose 34% and signed Jio deal",
+     "src": "TradingView",
      "d": "2026-12-14",
      "kind": "news",
-     "impact": 72,
-     "impact_tag": "capital",
-     "impact_tier": "high"
-    },
-    {
-     "t": "Vite Dev Server Flaw Exploited to Run Code Without a Login: Upgrade Vite Now",
-     "src": "Rescana",
-     "d": "2026-12-14",
-     "kind": "news",
-     "impact": 45,
-     "impact_tag": "analyst",
+     "impact": 55,
+     "impact_tag": "earnings",
      "impact_tier": "medium"
     },
     {
      "t": "Michael Burry Takes Aim at Palo Alto Networks Due to Its Rich Valuation, But PANW Stock Still Is a Good Buy Here",
      "src": "Barchart.com",
+     "d": "2026-12-13",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "Jefferies Raises Its Palo Alto Networks Target to $550. Is It Still Too Low?",
+     "src": "TIKR.com",
      "d": "2026-12-13",
      "kind": "news",
      "impact": 30,
@@ -912,8 +946,8 @@
    "folder": "Investing/Wiki/Sectors/L06 Memory/NAND Flash/SNDK",
    "headlines": [
     {
-     "t": "Micron Guides $61.5B at 3x Forward Earnings—SanDisk Faces a China NAND Flood",
-     "src": "24/7 Wall St.",
+     "t": "“NAND Is Just a Commodity”? Not Anymore, Says Sandisk’s CEO. At About 3.3x Earnings, the Market Disagrees",
+     "src": "Yahoo Finance",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 55,
@@ -921,17 +955,17 @@
      "impact_tier": "medium"
     },
     {
-     "t": "JPMorgan upgrades Airbnb to overweight as Booking and Expedia lag in 2026",
-     "src": "Startup Fortune",
-     "d": "2026-12-13",
+     "t": "MU Stock $759: Three Sessions Before Micron’s Q1 Results",
+     "src": "FinanceFeeds",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 45,
-     "impact_tag": "analyst",
+     "impact": 55,
+     "impact_tag": "earnings",
      "impact_tier": "medium"
     },
     {
-     "t": "Sandisk stock: Susquehanna cuts price target to 275 US dollars",
-     "src": "ad-hoc-news.de",
+     "t": "Sandisk Jumps 8.0% After Susquehanna Maintains Positive",
+     "src": "AlphaStreet",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 45,
@@ -939,22 +973,22 @@
      "impact_tier": "medium"
     },
     {
-     "t": "Sandisk (SNDK) Stock Sees Modest Fair Value Cut As Analysts Debate AI Demand",
-     "src": "Yahoo Finance",
-     "d": "2026-12-13",
+     "t": "Sandisk shares rose 3.9% after Susquehanna cut its price target to $275 but kept a positive rating.",
+     "src": "Pluang",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
     },
     {
-     "t": "Sell Sandisk As AI 'Shovel And Picks' Trade Is Over (NASDAQ:SNDK)",
-     "src": "Seeking Alpha",
-     "d": "2026-12-13",
+     "t": "SanDisk price target lowered to $275 from $340 at Susquehanna",
+     "src": "TipRanks",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
     }
    ]
   },
@@ -977,8 +1011,17 @@
      "impact_tier": "medium"
     },
     {
+     "t": "Weekly Recap: SoFi reports October revenue up 44% and analysts change ratings and targets",
+     "src": "TradingView",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 55,
+     "impact_tag": "earnings",
+     "impact_tier": "medium"
+    },
+    {
      "t": "SoFi Technologies stock price target cut to $20 by Mizuho on lower FinTech multiples",
-     "src": "Investing.com India",
+     "src": "Investing.com",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 45,
@@ -986,26 +1029,17 @@
      "impact_tier": "medium"
     },
     {
-     "t": "Technical Reactions to SOFI Trends in Macro Strategies",
-     "src": "Stock Traders Daily",
-     "d": "2026-12-13",
+     "t": "Mizuho Reiterates \"$20.00\" Price Target for SoFi Technologies (NASDAQ:SOFI)",
+     "src": "MarketBeat",
+     "d": "2026-12-14",
      "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
+     "impact": 45,
+     "impact_tag": "analyst",
+     "impact_tier": "medium"
     },
     {
-     "t": "SoFi Technologies stock: BofA raises rating to Neutral",
-     "src": "ad-hoc-news.de",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 30,
-     "impact_tag": "unclassified",
-     "impact_tier": "low"
-    },
-    {
-     "t": "SoFi Technologies (SOFI) PT Lowered to $20 at Mizuho",
-     "src": "StreetInsider",
+     "t": "SoFi Technologies (NASDAQ: SOFI) Stock Has Shed Half Its Value In 2026, But Fundamentals Tell A Different Story",
+     "src": "Foreign Policy Journal",
      "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
@@ -1022,15 +1056,6 @@
    "drift": "On track — record 2026 results + raised guidance confirm HAMR/cold-archive exabyte-tier demand",
    "folder": "Investing/Wiki/Sectors/L04 Cloud Infrastructure/Data Center Facility/STX",
    "headlines": [
-    {
-     "t": "What Is Seagate Technology Holdings (STX) Signaling By Selling Out 2027 Capacity?",
-     "src": "Simply Wall St",
-     "d": "2026-12-13",
-     "kind": "news",
-     "impact": 52,
-     "impact_tag": "product",
-     "impact_tier": "medium"
-    },
     {
      "t": "Seagate Sells Out 2027 Data Center HDD Capacity; Price Hikes Continue With No Demand Ceiling in Sight",
      "src": "BigGo Finance",
@@ -1050,6 +1075,15 @@
      "impact_tier": "low"
     },
     {
+     "t": "Seagate Technology Holdings plc (STX) Options Chain - Yahoo Finance",
+     "src": "Yahoo! Finance Canada",
+     "d": "2026-12-13",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
      "t": "“We Don’t Have a Ceiling” on Hard Drive Margins, Says Western Digital’s CEO. Seagate Gets the Same Room",
      "src": "TIKR.com",
      "d": "2026-12-13",
@@ -1059,9 +1093,9 @@
      "impact_tier": "low"
     },
     {
-     "t": "Seagate sells out 2027 hard drive supply as prices rise",
-     "src": "KarloBag.eu",
-     "d": "2026-12-13",
+     "t": "Seagate Technology Holdings plc (STX) Stock Price, News, Quote & History",
+     "src": "Yahoo! Finance Canada",
+     "d": "2026-12-14",
      "kind": "news",
      "impact": 30,
      "impact_tag": "unclassified",
@@ -1094,6 +1128,24 @@
      "impact": 30,
      "impact_tag": "unclassified",
      "impact_tier": "low"
+    },
+    {
+     "t": "Force Transducers Market To 2035: EV Testing Demand Accelerates Growth - News and Statistics",
+     "src": "IndexBox",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
+    },
+    {
+     "t": "Flexible Strain Gauge Sensor Arrays Market Forecast to 2035: Wearable Monitoring Drives Growth - News and Statistics",
+     "src": "IndexBox",
+     "d": "2026-12-14",
+     "kind": "news",
+     "impact": 30,
+     "impact_tag": "unclassified",
+     "impact_tier": "low"
     }
    ]
   }
@@ -1120,18 +1172,18 @@
      "d": "2026-12-14"
     },
     {
+     "t": "Beijing E-Town unveils stricter rules for 2027 humanoid robot half-marathon contest",
+     "src": "Global Times",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "Indo-MIM targets humanoid robot applications",
+     "src": "PIM International magazine",
+     "d": "2026-12-14"
+    },
+    {
      "t": "The Next Humanoid Robot Winners May Not Build Robots at All",
      "src": "InvestorPlace",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "DNP, Startup to Collaborate on Humanoid Robot Development",
-     "src": "Nippon.com",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Korea PIM approved as production supplier to US humanoid robot manufacturer",
-     "src": "PIM International magazine",
      "d": "2026-12-14"
     },
     {
@@ -1157,29 +1209,29 @@
    ],
    "headlines": [
     {
-     "t": "Your Neighbor’s Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion",
-     "src": "Trefis",
+     "t": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+     "src": "Robotics Tomorrow",
      "d": "2026-12-14"
     },
     {
-     "t": "Style3D sees simulation as key to scaling Physical AI",
-     "src": "Technology Org",
+     "t": "Is EU Privacy Law Ready for Physical AI?",
+     "src": "Tech Policy Press",
      "d": "2026-12-14"
     },
     {
-     "t": "LG To Showcase Physical AI Vision At CES 2027",
-     "src": "CES | Twice",
+     "t": "LG's AI Safety Certification Points to the Next Challenge for Industrial Robotics",
+     "src": "A3 Association for Advancing Automation",
      "d": "2026-12-14"
     },
     {
-     "t": "OPINION: The 4 developments which will shape physical AI",
-     "src": "EU-Startups",
+     "t": "Dexterity’s Foresight world model applies physical AI to truck loading",
+     "src": "The Robot Report",
      "d": "2026-12-14"
     },
     {
-     "t": "Chasing Physical AI's 'Nirvana'",
-     "src": "The AI Economy | Ken Yeung",
-     "d": "2026-12-13"
+     "t": "Trimble Dimensions 2026—Physical AI, Ground Truth, Trimble Tech",
+     "src": "Architosh",
+     "d": "2026-12-14"
     }
    ]
   },
@@ -1201,28 +1253,28 @@
    ],
    "headlines": [
     {
+     "t": "SK hynix (NasdaqGS:SKHY) Wins Second Straight GSA Award As HBM Push Gains Attention",
+     "src": "Yahoo Finance",
+     "d": "2026-12-15"
+    },
+    {
      "t": "HBM Could Take About 30% of “Global DRAM Wafer Capacity” in 2027, per Channel Checks. Bernstein’s DRAM Worry Shrinks",
      "src": "TIKR.com",
      "d": "2026-12-14"
     },
     {
+     "t": "Breaking the Memory Wall: How HBM Powers AI Data Centers",
+     "src": "Lam Research Newsroom",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "A Look at Hudbay Minerals Inc (HBM) After 5.0% Decline -- GF Value $11.61 vs Price $17.76",
+     "src": "GuruFocus",
+     "d": "2026-12-15"
+    },
+    {
      "t": "Samsung narrows SK Hynix's HBM lead to 9 points",
      "src": "digitimes",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Samsung weighs $227 mn investment in S.Korean AI chip unicorn Rebellions",
-     "src": "KED Global",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Samsung cuts SK Hynix’s HBM lead to 9 percentage points",
-     "src": "Crypto Briefing",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points",
-     "src": "Businesskorea",
      "d": "2026-12-14"
     }
    ]
@@ -1243,27 +1295,27 @@
     {
      "t": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides",
      "src": "InsideEVs",
-     "d": "2026-12-13"
-    },
-    {
-     "t": "Hesai Group (HSAI) Stock Price, News, Quote & History",
-     "src": "Yahoo! Finance Canada",
      "d": "2026-12-14"
     },
     {
-     "t": "Primer: Hesai Group (2525 HK) - Dec 2026",
-     "src": "Smartkarma",
+     "t": "Rivian Autonomy & AI Day Promises Graded One Year Later",
+     "src": "RivianTrackr",
      "d": "2026-12-14"
     },
     {
-     "t": "Autonomous driving – a solution for traffic of the future?",
-     "src": "RTE.ie",
+     "t": "Weekly Recap: MicroVision targets nearly 2,000 IRIS shipments and expands Mesa supply engagement",
+     "src": "TradingView",
      "d": "2026-12-14"
     },
     {
-     "t": "Sensing Attacks Are Coming",
-     "src": "Sebastian Barros Newsletter",
-     "d": "2026-12-13"
+     "t": "Aspheric Optical Lenses Market Forecast to 2035: Growth Driven by Lidar and Miniature Imaging - News and Statistics",
+     "src": "IndexBox",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "I Tried Nissan's Hands-Free Driving Tech in Tokyo—It's The Real Deal",
+     "src": "Motor1.com",
+     "d": "2026-12-14"
     }
    ]
   },
@@ -1286,28 +1338,28 @@
    ],
    "headlines": [
     {
-     "t": "H3C, Nvidia's partner in China, halves the maximum credit guarantee for Nvidia chip purchases by its subsidiaries to $1 billion, according to the Financial Times",
-     "src": "marketscreener.com",
+     "t": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA)",
+     "src": "Seeking Alpha",
      "d": "2026-12-14"
     },
     {
-     "t": "Nvidia China Partner H3C Cuts Financial Backing For Chip Purchases - FT",
-     "src": "TradingView",
+     "t": "Nvidia and the trade compliance dilemma",
+     "src": "Supply Chain Management Review",
      "d": "2026-12-14"
     },
     {
-     "t": "Here’s how much the Nvidia scandal cost N.J.’s $86.6B public pension fund — and what it means",
-     "src": "NJ.com",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier",
+     "t": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
      "src": "Yahoo Finance",
      "d": "2026-12-14"
     },
     {
-     "t": "Bill Ackman says Nvidia is hard to predict, avoids the stock",
-     "src": "qz.com",
+     "t": "Coherent Is the Real Loser in Nvidia’s Filing Saga. Nvidia Paid $2 Billion for Its Stock",
+     "src": "TIKR.com",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "NVIDIA (NVDA) China Partner H3C Halves Chip Purchase Guarantee Amid US Export Curbs",
+     "src": "GuruFocus",
      "d": "2026-12-14"
     }
    ]
@@ -1330,8 +1382,8 @@
    "gaps": [],
    "headlines": [
     {
-     "t": "Why Taiwan’s iPhone Lens Makers Are Betting on Silicon Photonics｜Industry｜2026-12-14｜web only",
-     "src": "天下雜誌",
+     "t": "UMC's AI Push Gains Momentum: Can Silicon Photonics Drive Growth?",
+     "src": "TradingView",
      "d": "2026-12-14"
     },
     {
@@ -1340,13 +1392,13 @@
      "d": "2026-12-13"
     },
     {
-     "t": "Taiwan’s Ma-tek and Keysight expand silicon photonics partnership",
-     "src": "Taiwan News",
+     "t": "Why Taiwan’s iPhone Lens Makers Are Betting on Silicon Photonics｜Industry｜2026-12-14｜web only",
+     "src": "天下雜誌",
      "d": "2026-12-14"
     },
     {
-     "t": "Taiwan's Materials Analysis Technology Adopts Keysight XP1-Class Optical Wave Analyzer, Pushing Silicon Photonics Verification to 200Gbps",
-     "src": "BigGo Finance",
+     "t": "Taiwan’s Ma-tek and Keysight expand silicon photonics partnership",
+     "src": "Taiwan News",
      "d": "2026-12-14"
     },
     {
@@ -1374,40 +1426,34 @@
    ],
    "headlines": [
     {
+     "t": "AESO Cuts Large Data Center Threshold to 20 MW",
+     "src": "RTO Insider",
+     "d": "2026-12-15"
+    },
+    {
+     "t": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+     "src": "Data Center Dynamics",
+     "d": "2026-12-14"
+    },
+    {
+     "t": "THE AI DATA CENTRE OPPORTUNITY: How Will Alberta Approve the Incredible Demand for Electricity From AI Data Centres? - Yogi Schulz",
+     "src": "EnergyNow",
+     "d": "2026-12-14"
+    },
+    {
      "t": "Texas Grid Flashes Warning of AI Infrastructure Bubble: 429 Data Center Applications, 286 With No Customers Lined Up",
      "src": "BigGo Finance",
      "d": "2026-12-14"
     },
     {
-     "t": "ERCOT Batch Zero Reports Give ‘Clearer’ Picture",
-     "src": "RTO Insider",
-     "d": "2026-12-13"
-    },
-    {
      "t": "LandGate's November Interconnection Review: CAISO Cluster 16 Drives a 110 GW Net Surge in Tracked Queue Capacity",
      "src": "PR Newswire",
      "d": "2026-12-14"
-    },
-    {
-     "t": "Bracewell Explains – Offtake Agreements For Power Projects (Video)",
-     "src": "Legal 500",
-     "d": "2026-12-14"
-    },
-    {
-     "t": "Reader's View: Column misstated fears over permitting reform",
-     "src": "Duluth News Tribune",
-     "d": "2026-12-13"
     }
    ]
   }
  ],
  "discovered": [
-  {
-   "ticker": "ANT",
-   "seen_in": [
-    "Anthropic PBC (ANT) Publicly Clashes Over China Chip Rules With A Key Supplier"
-   ]
-  },
   {
    "ticker": "GFS",
    "seen_in": [
@@ -1415,18 +1461,34 @@
    ]
   },
   {
-   "ticker": "HSAI",
+   "ticker": "HBM",
    "seen_in": [
-    "Hesai Group (HSAI) Stock Price, News, Quote & History",
-    "Primer: Hesai Group (2525 HK) - Dec 2026"
+    "A Look at Hudbay Minerals Inc (HBM) After 5.0% Decline -- GF Value $11.61 vs Price $17.76"
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "seen_in": [
+    "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up "
+   ]
+  },
+  {
+   "ticker": "MVIS",
+   "seen_in": [
+    "Weekly Recap: MicroVision targets nearly 2,000 IRIS shipments and expands Mesa supply engagement"
    ]
   },
   {
    "ticker": "SKHY",
    "seen_in": [
-    "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points",
-    "Samsung cuts SK Hynix’s HBM lead to 9 percentage points",
+    "SK hynix (NasdaqGS:SKHY) Wins Second Straight GSA Award As HBM Push Gains Attention",
     "Samsung narrows SK Hynix's HBM lead to 9 points"
+   ]
+  },
+  {
+   "ticker": "TRMB",
+   "seen_in": [
+    "Trimble Dimensions 2026—Physical AI, Ground Truth, Trimble Tech"
    ]
   },
   {

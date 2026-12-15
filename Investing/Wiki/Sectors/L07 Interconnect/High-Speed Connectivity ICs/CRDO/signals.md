@@ -65,6 +65,8 @@
   **Why it matters:** the sell-side is now marking down on the guide, and the "customer risk" framing points at concentration (the hyperscaler AEC leg), not just margin. Both questions are answerable from the FQ2 10-Q already on file. Drift unchanged → /dig CRDO --filings-only.
 - **2026-12-08 (end-of-day)** — **Marvell launches competing AECs** claiming the industry's longest reach; Credo falls ~6% (Yahoo Finance, Wisevoter, 12-08).
   **Why it matters:** the first direct challenge from a hyperscaler-embedded SerDes vendor to the "de facto AEC standard" leg. It lands a week after the soft guide and the "customer risk" framing, so it points the same way.
+- **2026-12-14 (end-of-day)** — **Credo sinks to a yearly low as rivals close in** (Kalkine, 12-14).
+  **Why it matters:** price confirms the open 12-08 AEC-competition drift, adds no new fact. /dig CRDO is still the answer. Drift stays Drifting.
 
 ## Social Mentions
 
@@ -126,3 +128,4 @@
 - **2026-12-03 (post-open)** — 📰 BRIEF | 5 items + 8-K/10-Q triaged, 1 logged (Needham PT cut to $200; customer-risk framing); filings repeat; Drift unchanged → /dig CRDO --filings-only
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Marvell rival AECs, −6%); SA/GuruFocus opinion skipped; THESIS ↓, **Drift → Drifting** → /dig CRDO
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — stock hits 52-week low (~$86.41); sell-side bull pieces. **Why it matters:** price confirms the 12-08 AEC-competition drift (Marvell AECs); no new company fact. Drift unchanged; /dig CRDO.
+- **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged

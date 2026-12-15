@@ -55,6 +55,8 @@
   **Why it matters:** this is a named cut that cites growth, and it lands on the revenue-growth leg while the Q4'26 EBITDA question from 11-19 is still open.
 - **2026-12-11 (post-open)** — **Keefe, Bruyette & Woods upgrades Lemonade** (Quantisnow, MarketBeat, 12-11). The new rating and target are not in the headline.
   **Why it matters:** the first named upgrade since Piper's growth-driven cut to $37 (11-23). It leans against the growth worry, but the Q4'26 EBITDA question from 11-19 is still open. Drift unchanged.
+- **2026-12-14 (end-of-day)** — **KBW upgrades Lemonade to Outperform from Market Perform, target $48** (TradingView, 12-14); Simply Wall St frames a 53% slide.
+  **Why it matters:** fills in the 12-11 upgrade: the rating and target are now known. It leans against the growth worry, but Q4'26 EBITDA remains the open leg. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -115,3 +117,4 @@
 - **2026-11-23 (post-open)** — 📰 BRIEF | 4 items triaged, 1 logged (Piper PT cut to $37 on growth); Drift unchanged
 - **2026-12-11 (post-open)** — 📰 BRIEF | 3 items triaged, 1 logged (KBW upgrade); Neutral-roundup piece skipped; EDGAR timed out; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — KBW upgrade to Outperform, PT $48; shares gapped up. **Why it matters:** analyst validation of the loss-ratio/EBITDA path; no new company data. Drift unchanged.
+- **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
