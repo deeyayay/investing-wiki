@@ -106,6 +106,7 @@
   **Why it matters:** three acquisitions in three sessions (Embrace 12-08) is the platformization leg running hot, with integration load piling up. A live PAN-OS exploit hits the core firewall franchise; it is routine for a security vendor unless it widens. Drift unchanged → /dig PANW.
 - **2026-12-10 (end-of-day)** — **8-K items 5.02, 5.07 and 9.01** filed 12-10 (https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm). 5.07 is the annual-meeting vote results; 5.02 is an officer/director or compensation change, and the name is not in the metadata.
   **Why it matters:** a primary-source governance event landing in the same week as three tuck-ins and the open whistleblower claim. It is routine if the 5.02 is a board or pay item and not routine if it is a senior executive. Read the filing. Drift unchanged → /dig PANW --filings-only.
+- **2026-12-16 (post-open)** — Stifel raises PT to $510 from $415 post-Q1 FY27 (TipRanks); Palo Alto warns of exploit attempts against PAN-OS (Digg). **Why it matters:** a large PT lift after the print offsets the margin-contraction read; the PAN-OS exploit warning is a product-security watch item for a security vendor, not yet a thesis fact.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -185,3 +186,4 @@
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (8-K 5.02/5.07); Tamnoon/Botanica and PQC repeats skipped; Drift unchanged → /dig PANW
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — 8-K items 5.02/5.07/9.01 filed 12-10 [SEC EDGAR] (likely annual-meeting vote + director change); PAN-OS SAML flaw under exploit attempts. **Why it matters:** governance filing is routine-looking; the exploited flaw is a product-trust watch item. Drift unchanged.
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — Q1 FY27 results headline: revenue +39% YoY, margins contract; three more acquisitions (SDxCentral); PAN-OS exploit warning repeats. **Why it matters:** growth strong but margin compression from acquisition mix is the leg to watch against the NGS ARR thesis; headline-level. Drift unchanged → /dig PANW.
+- **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL — Stifel PT $415→$510; PAN-OS exploit warning; Drift unchanged

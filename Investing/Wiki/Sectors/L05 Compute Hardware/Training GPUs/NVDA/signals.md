@@ -196,6 +196,7 @@
 - **2026-12-14** — H3C (NVDA's China partner) halves max credit guarantee for NVDA chip purchases (FT); Waters demands SEC probe of CEO reinstatement; analysts urge guidance cut as peers slash estimates. **Why it matters:** China channel financing tightening hits the demand leg; governance overhang persists. Drift stays Drifting.
 - **2026-12-15** — IBD: Nvidia leads a pre-market sell-off in S&P/Nasdaq futures; CNBC analyst says Nvidia should cut guidance as peers slash estimates; BofA's ~36% 2027 PT cut still circulating; Warren demands records on H200 export-licence exceptions, with chip-smuggling scrutiny reaching Super Micro (Reuters-sourced topic items).
   **Why it matters:** headline and futures point the same way (down) but this digest predates the open — no confirmation of the cash reaction yet. China-channel/governance leg of the Drifting call keeps accruing evidence. Stays Drifting.
+- **2026-12-16 (post-open)** — NVDA, AVGO, MU, AMD jumped overnight on a report that China says Trump is open to more chip exports (Yahoo, 12-16); EU General Court ruled for Nvidia on the Run:ai antitrust review. Offsetting: Forbes flags customers taking longer to pay, IBD cites a new low on relaxed chip financing, and 24/7 floats Nvidia as Oracle's $15.7B lender. **Why it matters:** export easing helps the China demand leg that H3C's credit cut (12-14) questioned, while receivables/vendor-financing stories are the circularity risk behind the Drifting status; all headline-level.
 
 ## Social Mentions
 
@@ -336,3 +337,4 @@
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — H3C credit-guarantee cut (China demand), governance/SEC-probe politics, guide-cut calls; Drift unchanged
 - **2026-12-15 (post-open)** — 📰 BRIEF | MATERIAL — futures sell-off led by NVDA; guide-cut calls; H200 export/smuggling scrutiny; Stays Drifting
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — Yahoo: CFO Kress awarded $35.25M package after 11 days as interim CEO — an interim-CEO stint that has ended, consistent with Huang back at the helm; Chip stocks attempt comeback on Oracle beat. **Why it matters:** leadership leg looks resolving but no filing in this window confirms terms or who runs the company — /dig NVDA --filings-only. Drift stays Drifting.
+- **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL — China-export-easing report lifts NVDA/AVGO/MU/AMD overnight; DSO and vendor-financing worries; Stays Drifting → /dig NVDA

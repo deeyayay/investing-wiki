@@ -62,6 +62,7 @@
   **Why it matters:** management is guiding 2027 on scale-out Ethernet alone. Scale-up is optionality on top of the Ethernet-share leg, though the "eases" framing points to a slower growth rate. Drift unchanged.
 - **2026-12-14 (end-of-day)** — **Arista guides 2027 growth of 38%–40%; JPMorgan adds ANET to its Analyst Focus List, PT $270 kept; TD Cowen raises to $225** (TradingView, Seeking Alpha, 12-14).
   **Why it matters:** a number on the scale-out-only 2027 framing from the 12-10 Barclays remarks, and it is strong. Confirms the Ethernet-share leg. Analyst sentiment on top. Drift unchanged.
+- **2026-12-16 (post-open)** — JPMorgan adds Arista to its Analyst Focus List (AD HOC NEWS); Bechtolsheim proposes a 300,000-share sale (kalkine); Ullal Form 4 for 12-10. **Why it matters:** sell-side endorsement of the Ethernet-AI leg against a founder-level insider sale; no reasoning in the headlines.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -129,3 +130,4 @@
 - **2026-12-10 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Barclays: scale-up excluded from 2027; growth easing); Verizon comparison and tape stories skipped; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — fastest revenue growth since IPO on AI networking demand; CFO frames a $220B TAM; IBD notes capex-funding fears. **Why it matters:** supports the Ethernet-wins leg, offsetting Barclays' 12-10 scale-up caution. Drift unchanged.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
+- **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL (low) — JPM Focus List add; Bechtolsheim 300k-share sale proposal; Drift unchanged
