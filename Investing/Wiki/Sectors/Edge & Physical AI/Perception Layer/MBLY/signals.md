@@ -78,3 +78,4 @@ _None yet — seeded on onboarding._
 - **2026-11-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Citi PT cut to $10); 13G is passive
 - **2026-11-24 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Seaport Buy initiation, $9 PT); Form 4 is a September filing
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (downgrade → new 1-year low ~$4.36); quote pages skipped
+- **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — RBC downgrades to Underperform, PT $5; Goldman holds, cuts PT to $5 (12-14/15). **Why it matters:** two sell-side cuts to ~$5 land at the 1-year-low zone; analyst action only, no company data. Drift unchanged.
