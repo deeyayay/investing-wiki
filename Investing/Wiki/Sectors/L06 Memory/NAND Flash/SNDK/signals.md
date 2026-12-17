@@ -103,6 +103,9 @@
   **Why it matters:** this is management's direct answer to the pricing-leg bear case that Goldman, Bernstein and JPM have each pressed. If the floors are contractual, the downside on gross margin is bounded. The floor terms and contract coverage are not in the headline. Drift stays Drifting → /dig SNDK (read the floor terms).
 | 2026-12-14 | Susquehanna cuts SNDK PT to $275; 24/7 Wall St: China NAND flood a risk | ad-hoc-news / 24/7 Wall St | Adds to pricing-pressure leg alongside Kioxia/TrendForce; Drift stays Drifting |
 
+- **2026-12-16 (end-of-day)** — TIKR (12-16): Sandisk's customer contract penalties limit how far margins can fall; NAND names rebound 4–5% into Micron's 12-17 print.
+  **Why it matters:** Take-or-pay style penalties support the pricing-floor argument against the Drift items, but this is a commentary piece, not a company disclosure. Micron's print tonight sets the tone for tomorrow. Drift stays Drifting.
+
 ## Social Mentions
 
 | Date | Author | Platform | Sentiment | Key Claims | Source |
@@ -204,3 +207,4 @@
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (CFO: contract floors ≥80% GM every year; rebound with MU); 12-07 fall explainer skipped; Drift stays Drifting
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — −5% to −9% on report China's YMTC plans 4 new fabs (supply fear); CFO: 3 US hyperscalers signed, 96% of bits to top credits. **Why it matters:** supply-side threat to NAND pricing against demand-side contract evidence; extends the open Drifting question. Drift unchanged; /dig SNDK.
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — PT cut + China NAND supply risk; Drift unchanged
+- **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — contract penalties argued as a margin floor; sympathy rebound ahead of MU print; Stays Drifting

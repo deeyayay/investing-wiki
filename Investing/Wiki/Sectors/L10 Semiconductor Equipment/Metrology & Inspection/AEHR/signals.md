@@ -37,6 +37,9 @@
 - **2026-12-01 (end-of-day)** — First production order from OpenLight Photonics; shares +13% (Investing.com, TradingView, Crypto Briefing, 12-01). A Form 4 for Chris Siu was filed the same day (StreetInsider).
   **Why it matters:** a silicon-photonics production order is a new AI-adjacent customer class, beyond processors, for wafer-level burn-in. Order size is undisclosed. The Form 4 direction is unread. Conviction ↑; Drift unchanged.
 
+- **2026-12-16 (end-of-day)** — Aehr jumps ~10.9% on 12-16 on a reported USD 150M revenue outlook (Kalkine, MarketBeat gap-up); Teradyne +8% same day on a 70% revenue jump (headline-level, outlook source unread).
+  **Why it matters:** A larger revenue outlook would show the AI wafer-level burn-in bookings converting to revenue, the leg the 3.5x book-to-bill pointed to. Unconfirmed: no filing or guidance release in the digest. /dig AEHR --filings-only if it holds.
+
 ## Social Mentions
 
 | Date | Author | Platform | Sentiment | Key Claims | Source |
@@ -95,3 +98,4 @@
 - **2026-11-10 (end-of-day)** — 📰 BRIEF | MATERIAL (low) — FOX-XP evaluation selection and AI-fueled growth in call coverage (TradingView, TipRanks); 10-Q (11-06) still unread. **Why it matters:** supports AI-pivot leg; no new fact beyond the filing. Drift unchanged.
 - **2026-11-11 (end-of-day)** — 📰 BRIEF | MATERIAL (low) — a new SCHEDULE 13G was filed 11-10 (https://www.sec.gov/Archives/edgar/data/1040470/000159588826000161/0001595888-26-000161-index.htm), so a passive holder has crossed 5%; the filer's identity is not visible in the metadata. Other headlines were unrelated companies. Drift unchanged; the 10-Q is still unread, so /dig AEHR --filings-only stays queued.
 - **2026-12-01 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (first OpenLight Photonics production order, +13%; Form 4 noted); quote page skipped; Conviction ↑, Drift unchanged
+- **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — +10.9% on reported USD 150M revenue outlook (headline-level, unconfirmed); Drift unchanged

@@ -94,6 +94,9 @@
   **Why it matters:** these are the first explicit pro-forma targets. They turn "merger bets on AI optics" into numbers the thesis can be held to. They are management targets, not guidance, and the deal is still pending. Drift unchanged → /dig MRVL.
 - **2026-12-14** — BofA upgrades MRVL to Buy from Hold; raised revenue guidance reported after an ~8% drop. **Why it matters:** supports the custom-ASIC/interconnect growth leg; the drop-before-raise shows a volatile tape. Drift unchanged.
 
+- **2026-12-16 (end-of-day)** — Oracle's $42B cloud haul lifts AI suppliers; BofA upgrades MRVL to Buy; Lumentum +3.5% as the market warms to the pending merger; MRVL +5.1% pre-market on heavy call buying (AD HOC NEWS, Moomoo, 12-15/16).
+  **Why it matters:** Hyperscaler capex demand supports the custom-ASIC leg, and arb spreads narrowing signal growing confidence the Lumentum deal closes. Options flow is sentiment only. Drift unchanged.
+
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
 
@@ -186,3 +189,4 @@
 - **2026-12-08 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (AEC launch vs CRDO; CEO defends Lumentum deal); valuation and notes pieces skipped; Drift unchanged
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Barclays: ~$33B pro-forma revenue, EPS >$35 by FY31); arb and long-term-case pieces collapsed; Drift unchanged
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — BofA upgrade + raised guidance; Drift unchanged
+- **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — Oracle $42B cloud haul lifts AI suppliers; Lumentum deal arb firming; Drift unchanged
