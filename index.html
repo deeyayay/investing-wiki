@@ -354,6 +354,42 @@ a.wl-ticker:hover{text-decoration:underline}
 .wl-news-src{font-size:10px;color:var(--muted)}
 @media(max-width:600px){#watchlist{padding:16px}.wl-cards{grid-template-columns:1fr}.wl-add-row{flex-direction:column;align-items:stretch}}
 #news{padding:40px 32px;max-width:1100px;margin:0 auto}
+/* ── Macro tab: top of the macro → sector → theme → tech → company funnel ── */
+#macro{padding:40px 32px;max-width:1100px;margin:0 auto}
+.mc-sec-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:28px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.mc-banner{background:var(--amber-bg);border:1px solid oklch(85% .09 75);border-radius:8px;padding:10px 14px;font-size:12px;line-height:1.6;margin-top:16px}
+.mc-press{display:grid;grid-template-columns:190px 1fr 44px;gap:6px 12px;align-items:center}
+.mc-press-name{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc-press-track{position:relative;height:16px;background:var(--bg2);border-radius:4px}
+.mc-press-track::after{content:'';position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--border)}
+.mc-press-bar{position:absolute;top:2px;bottom:2px;border-radius:3px}
+.mc-press-bar.pos{left:50%;background:oklch(62% .14 150)}
+.mc-press-bar.neg{right:50%;background:oklch(60% .17 27)}
+.mc-press-val{font-family:monospace;font-size:13px;font-weight:700;text-align:right}
+.mc-press-val.pos{color:oklch(45% .13 150)}.mc-press-val.neg{color:oklch(48% .17 27)}.mc-press-val.zero{color:var(--muted)}
+.mc-press-why{grid-column:2 / 4;font-size:11px;color:var(--muted);margin:-3px 0 4px}
+.mc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.mc-card{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:14px 16px;border-left-width:4px}
+.mc-card.tailwind{border-left-color:oklch(62% .14 150)}.mc-card.headwind{border-left-color:oklch(60% .17 27)}
+.mc-card.neutral{border-left-color:oklch(70% .02 260)}.mc-card.unrated{border-left-color:var(--border)}
+.mc-card-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.mc-label{font-weight:700;font-size:14px}
+.mc-status{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.mc-status.tailwind{background:oklch(93% .06 150);color:oklch(38% .12 150)}
+.mc-status.headwind{background:oklch(93% .05 27);color:oklch(42% .16 27)}
+.mc-status.neutral{background:var(--bg3);color:var(--muted)}
+.mc-status.unrated{background:transparent;color:var(--muted);border:1px dashed var(--border)}
+.mc-note{font-size:12px;line-height:1.5;margin-bottom:6px}
+.mc-why{font-size:12px;color:var(--muted);line-height:1.5}
+.mc-sectors{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0 4px}
+.mc-sector{font-size:10px;padding:2px 7px;border-radius:99px;background:var(--bg3);color:var(--muted)}
+.mc-sector.inv{background:transparent;border:1px solid var(--border)}
+.mc-watch{font-size:11px;color:var(--muted);margin-top:6px}
+.mc-watch summary{cursor:pointer}
+.mc-heads{margin-top:10px;border-top:1px solid var(--border);padding-top:8px}
+.mc-head{font-size:12px;line-height:1.45;padding:3px 0}
+.mc-head-src{font-size:10px;color:var(--muted);margin-left:6px}
+@media(max-width:600px){#macro{padding:16px}.mc-press{grid-template-columns:120px 1fr 34px}.mc-press-name{font-size:12px}}
 /* ── Stocks tab ── */
 #stocks{padding:40px 32px;max-width:1100px;margin:0 auto}
 .st-title{font-size:20px;font-weight:700;margin-bottom:4px}
@@ -593,6 +629,7 @@ a.sc-box:hover{text-decoration:underline}
   <span class="gen-date">Generated: 2026-06-27</span>
 </header>
 <div id="tab-nav">
+  <button class="tab-btn" data-tab="macro" onclick="showTab('macro')">Macro</button>
   <button class="tab-btn active" data-tab="news" onclick="showTab('news')">AI &amp; Robotics News</button>
   <button class="tab-btn" data-tab="watchlist" onclick="showTab('watchlist')">Watchlist</button>
   <button class="tab-btn" data-tab="tech-races" onclick="showTab('tech-races')">Tech Races</button>
@@ -607,6 +644,7 @@ a.sc-box:hover{text-decoration:underline}
 <div id="tech-race-detail" hidden></div>
 <div id="watchlist" hidden></div>
 <div id="news" hidden></div>
+<div id="macro" hidden></div>
 </div>
 <script>
 const DATA = {
@@ -1274,7 +1312,7 @@ function rawGithubUrl(sName,ticker,legacy,folderPath){const folder=folderPath?fo
 
 // Every top-level view. Showing one hides the rest — one list, so a new view
 // can't be forgotten by some hand-written hide-list and render under another.
-const VIEWS=["stocks","l0","l1","l2","l3","tech-races","tech-race-detail","watchlist","news"];
+const VIEWS=["stocks","l0","l1","l2","l3","tech-races","tech-race-detail","watchlist","news","macro"];
 function showView(id,tab){
   VIEWS.forEach(v=>{document.getElementById(v).hidden=v!==id;});
   if(tab)document.querySelectorAll(".tab-btn").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));
@@ -2495,6 +2533,9 @@ function showTab(tab) {
   } else if(tab==="news"){
     showView("news",tab);
     initNewsTab();
+  } else if(tab==="macro"){
+    showView("macro",tab);
+    initMacroTab();
   } else {
     renderTechRaces();
     showView("tech-races",tab);
@@ -3288,6 +3329,91 @@ async function initNewsTab(force){
   _wlRefresh=await fetchWatchlistRefresh();
   _newsInitialized=true;
   renderNewsTab(_wlRefresh);
+}
+
+// ── Macro tab ────────────────────────────────────────────────────────────────
+// Top of the macro → sector → theme → technology → company funnel. Reads the
+// digest's `macro` (every driver + its /brief rating) and `sector_pressure`
+// (the net push of rated drivers on each of the 11 market sectors). Both are
+// written by scripts/watchlist_refresh_fetch.py — keep this in step with it.
+const MC_STATUS_TEXT={tailwind:'Tailwind',headwind:'Headwind',neutral:'Neutral',unrated:'Not rated yet'};
+function renderMacroTab(digest){
+  const el=document.getElementById('macro');
+  const drivers=(digest&&digest.macro)||[];
+  if(!drivers.length){
+    el.innerHTML='<div class="nw-title">Macro Backdrop</div><div class="wiki-empty">No macro data in the digest yet.<br>'
+      +'The next <code>/brief</code> run fetches it from <code>Investing/Wiki/Reference/Macro Drivers.yaml</code>.</div>';
+    return;
+  }
+  const gen=(digest.generated||'').slice(0,16).replace('T',' ');
+  const rated=drivers.filter(d=>d.status&&d.status!=='unrated');
+  const count=s=>drivers.filter(d=>d.status===s).length;
+  let html='<div class="nw-title">Macro Backdrop</div>'
+    +'<div class="nw-sub">The big forces pushing on the whole market, and which sectors they are helping or hurting. '
+    +'Start here, then drill into the sectors under the most pressure. Updated '+esc(gen)+' UTC.</div>'
+    +'<div class="nw-stats">'
+    +'<div class="nw-stat"><div class="nw-stat-val">'+count('tailwind')+'</div><div class="nw-stat-lbl">Tailwinds</div></div>'
+    +'<div class="nw-stat"><div class="nw-stat-val">'+count('headwind')+'</div><div class="nw-stat-lbl">Headwinds</div></div>'
+    +'<div class="nw-stat"><div class="nw-stat-val">'+count('neutral')+'</div><div class="nw-stat-lbl">Neutral</div></div>'
+    +'<div class="nw-stat"><div class="nw-stat-val">'+drivers.filter(d=>(d.headlines||[]).length).length+'</div><div class="nw-stat-lbl">In the news</div></div>'
+    +'</div>';
+  if(!rated.length){
+    html+='<div class="mc-banner">None of the drivers has been rated yet, so every sector reads zero. '
+      +'Each <code>/brief</code> rates the drivers that were in the news as a tailwind, headwind or neutral, and the sector chart fills in from there.</div>';
+  }
+  // Sector pressure — diverging bars, most helped at the top.
+  const sp=(digest.sector_pressure)||{};
+  const labelOf={};drivers.forEach(d=>{labelOf[d.id]=d.label;});
+  const rows=Object.keys(sp).map(k=>({name:k,score:sp[k].score||0,drivers:sp[k].drivers||[]}))
+    .sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name));
+  const maxAbs=Math.max(1,...rows.map(r=>Math.abs(r.score)));
+  html+='<div class="mc-sec-h">Sector pressure</div>'
+    +'<div class="nw-sub" style="margin-bottom:12px">Each rated driver adds +1 to the sectors it helps and −1 to the ones it hurts. '
+    +'A high score means the backdrop is working in that sector’s favour. It shows direction, not a forecast.</div>'
+    +'<div class="mc-press">'
+    +rows.map(r=>{
+      const cls=r.score>0?'pos':(r.score<0?'neg':'zero');
+      const w=(Math.abs(r.score)/maxAbs*50).toFixed(1);
+      const why=r.drivers.map(d=>(d.effect>0?'+ ':'− ')+(labelOf[d.id]||d.id)).join(' · ');
+      return '<div class="mc-press-name">'+esc(r.name)+'</div>'
+        +'<div class="mc-press-track">'+(r.score?'<div class="mc-press-bar '+cls+'" style="width:'+w+'%"></div>':'')+'</div>'
+        +'<div class="mc-press-val '+cls+'">'+(r.score>0?'+':'')+r.score+'</div>'
+        +(why?'<div class="mc-press-why">'+esc(why)+'</div>':'');
+    }).join('')
+    +'</div>';
+  // Driver cards — headwinds and tailwinds first, unrated last.
+  const order={headwind:0,tailwind:1,neutral:2,unrated:3};
+  const sorted=drivers.slice().sort((a,b)=>(order[a.status]??3)-(order[b.status]??3));
+  html+='<div class="mc-sec-h">Drivers</div><div class="mc-grid">'
+    +sorted.map(d=>{
+      const st=MC_STATUS_TEXT[d.status]?d.status:'unrated';
+      const sectors=(d.sectors||[]).map(s=>s.startsWith('-')
+        ?'<span class="mc-sector inv" title="This driver pushes the opposite way on this sector">⇄ '+esc(s.slice(1))+'</span>'
+        :'<span class="mc-sector">'+esc(s)+'</span>').join('');
+      const heads=(d.headlines||[]).slice(0,3).map(h=>'<div class="mc-head">'+esc(h.t)
+        +'<span class="mc-head-src">'+esc(h.src||'')+(h.d?' · '+esc(h.d):'')+'</span></div>').join('');
+      return '<div class="mc-card '+st+'">'
+        +'<div class="mc-card-top"><span class="mc-label">'+esc(d.label)+'</span><span class="mc-status '+st+'">'+MC_STATUS_TEXT[st]+'</span></div>'
+        +(d.note?'<div class="mc-note">'+esc(d.note)+(d.as_of?' <span class="mc-head-src">'+esc(d.as_of)+'</span>':'')+'</div>':'')
+        +'<div class="mc-why">'+esc(d.why||'')+'</div>'
+        +'<div class="mc-sectors">'+sectors+'</div>'
+        +(d.watch?'<details class="mc-watch"><summary>What would change it</summary>'+esc(d.watch)+'</details>':'')
+        +(heads?'<div class="mc-heads">'+heads+'</div>':'')
+        +'</div>';
+    }).join('')
+    +'</div>';
+  el.innerHTML=html;
+}
+let _macroInitialized=false;
+async function initMacroTab(){
+  if(_macroInitialized)return;
+  const el=document.getElementById('macro');
+  if(!_wlRefresh){
+    el.innerHTML='<div class="nw-loading">Loading macro backdrop…</div>';
+    _wlRefresh=await fetchWatchlistRefresh();
+  }
+  _macroInitialized=true;
+  renderMacroTab(_wlRefresh);
 }
 
 // News is the landing tab — the daily check-in starts from headlines.
