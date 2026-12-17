@@ -213,6 +213,8 @@
 - **2026-12-14 (end-of-day)** — **Wedbush warns of a sharp drop in secondary memory prices even as it expects a FQ1 beat** (BigGo Finance, 12-15); buyback room ~$35B (Kalkine). Print 12-17.
   **Why it matters:** splits the contract-pricing strength from commodity DRAM/NAND, which is where the 'NAND upside' leg lives. Guidance commentary on 12-17 is the test. Drift unchanged.
 - **2026-12-16 (post-open)** — **Morgan Stanley: MU's HBM long-term contracts set for renegotiation, prices could nearly double** (BigGo, Globe and Mail, 12-16); KED Global: DRAM prices seen peaking in 2027. Print is 12-17 after the close. **Why it matters:** supports the pricing leg of the HBM thesis, but 'peak 2027' keeps the cycle-timing debate (Bernstein) alive; MU also named among chip stocks that jumped overnight on the China export report.
+- **2026-12-17 (end-of-day)** — **FQ1 beat: EPS topped consensus by $1.49, Q2 guidance above estimates, buyback lifted by $36B** ([8-K items 2.02/9.01](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm), StreetInsider, WSJ, 12-17). Same day: **$25B HBM packaging plant in New York** (production 2031) and reports that HBM is sold out, with $172B in future obligations (Electronics Weekly, Tom's Hardware, Breakingthenews). Stock −5% on the print.
+  **Why it matters:** the primary source confirms the AI-demand leg, and a New York HBM packaging site extends the "only US-domiciled" leg into packaging. The −5% is price action, not a thesis fact. Drift unchanged (On track).
 
 ## Social Mentions
 
@@ -342,3 +344,4 @@
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL — MS HBM LTA repricing call; DRAM-peak-2027 view; print 12-17; Drift unchanged
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Micron–Apple expanded partnership, American-made memory built in Virginia (UPI/MarketScreener); FQ1 print is today. **Why it matters:** US-domicile leg gets a named anchor customer; the print is the real test. Drift unchanged.
+- **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged + 5 HBM-topic hits, 1 logged (FQ1 8-K beat/raise, $36B buyback, $25B NY HBM plant); price-move story skipped; Drift unchanged

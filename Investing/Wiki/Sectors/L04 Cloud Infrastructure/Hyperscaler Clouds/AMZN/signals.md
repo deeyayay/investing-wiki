@@ -108,6 +108,8 @@
   **Why it matters:** this confirms from a primary source that the $13B of cheap convertible capital that funds the capex leg is closing. The dilution ceiling is in the exhibits and has not been read. Drift unchanged.
 - **2026-12-07 (end-of-day)** — Stifel initiates Amazon at Buy, citing AWS growth and AI exposure (Investing.com, TipRanks, 12-07). The 12-04 8-K is a repeat.
   **Why it matters:** a new Buy explicitly on the AWS leg of the thesis. Analyst sentiment only. Drift unchanged.
+- **2026-12-17 (end-of-day)** — **Bernstein flags weak AWS web-traffic metrics** (Seeking Alpha, 12-16); separately, **Nvidia offers Amazon a year-long payment window on AI chips** (ET CIO, 12-17).
+  **Why it matters:** the Bernstein read is an early, indirect check on the AWS-growth leg; supplier financing lowers AMZN's near-term capex cash burden. Neither moves the thesis yet. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -188,3 +190,4 @@
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 8-K + 5 items triaged, 1 logged (Stifel Buy initiation on AWS); 8-K and TD Cowen PT repeat; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — agreement for 70+ launches (Relativity/Blue Origin reports differ) to deploy LEO constellation; convertible notes revived as AI funding. **Why it matters:** capex/funding-mix datapoint on the AI-infra leg; headline sources conflict on launch provider. Drift unchanged.
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — STMicro expands AWS partnership to supply AI data-center lasers (Nasdaq). **Why it matters:** supply-chain datapoint on AWS optical build-out; $13B convert already logged. Drift unchanged.
+- **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Bernstein AWS metrics, NVDA payment terms); FCF opinion and ETF pieces skipped; Drift unchanged

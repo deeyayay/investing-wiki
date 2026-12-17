@@ -38,9 +38,9 @@ drivers:
     label: "Interest Rates & the Fed"
     query: '"Federal Reserve" OR FOMC OR "rate cut" OR "rate hike" OR "Treasury yields"'
     sectors: [Real Estate, Utilities, Consumer Discretionary, Information Technology, -Financials]
-    status: unrated
-    as_of: ""
-    note: ""
+    status: headwind
+    as_of: "2026-12-17"
+    note: "Fed has hiked; Trump publicly pressing Chair Warsh for cuts that have not come."
     why: "Borrowing costs. Falling rates help rate-sensitive and long-horizon growth companies; banks often earn more when rates are higher."
     watch: "A Fed decision or Fed-speak that shifts the expected path of rate cuts or hikes; a sharp move in 10-year Treasury yields."
 
@@ -48,9 +48,9 @@ drivers:
     label: "Inflation"
     query: '"inflation" CPI OR PCE OR "consumer prices" OR "producer prices"'
     sectors: [Consumer Discretionary, Consumer Staples, Real Estate, -Energy, -Materials]
-    status: unrated
-    as_of: ""
-    note: ""
+    status: headwind
+    as_of: "2026-12-17"
+    note: "Inflation still high; Nov PPI -0.1% only on plunging energy, ECB hiking."
     why: "Rising prices squeeze consumers and margins and keep rates high; commodity producers tend to benefit."
     watch: "Monthly CPI or PCE coming in well above or below expectations."
 
@@ -58,9 +58,9 @@ drivers:
     label: "Economic Growth & Jobs"
     query: '"jobs report" OR "nonfarm payrolls" OR "GDP growth" OR "ISM manufacturing" OR "recession fears" OR "unemployment rate"'
     sectors: [Industrials, Consumer Discretionary, Materials, Financials, Energy]
-    status: unrated
-    as_of: ""
-    note: ""
+    status: tailwind
+    as_of: "2026-12-17"
+    note: "Unemployment near lows across states; Kansas City Fed manufacturing still expanding in December."
     why: "Whether the economy is speeding up or slowing. Cyclical businesses rise and fall with it."
     watch: "Payrolls, GDP or factory surveys surprising strongly; recession talk gaining or fading."
 
@@ -68,9 +68,9 @@ drivers:
     label: "US Dollar Strength"
     query: '"dollar index" OR "US dollar" OR "dollar strength" OR "dollar weakens"'
     sectors: [Information Technology, Materials, Industrials, Consumer Staples]
-    status: unrated
-    as_of: ""
-    note: ""
+    status: headwind
+    as_of: "2026-12-17"
+    note: "Dollar index firm near 106 despite a pullback after ECB hike and BoE hold."
     why: "A strong dollar shrinks the overseas earnings of US multinationals and weighs on commodity prices; a weak dollar helps both."
     watch: "A sustained move in the dollar index, usually following rate expectations."
 
@@ -78,9 +78,9 @@ drivers:
     label: "Oil & Energy Prices"
     query: '"oil prices" OR "crude oil" OR OPEC OR "natural gas prices" OR Brent'
     sectors: [Consumer Discretionary, Industrials, -Energy]
-    status: unrated
-    as_of: ""
-    note: ""
+    status: headwind
+    as_of: "2026-12-17"
+    note: "Oil settled up 4% as Iran escalates attacks on Middle East tankers."
     why: "Fuel and power costs for consumers and industry. Cheap energy is a tailwind for them and a headwind for oil and gas producers."
     watch: "OPEC supply decisions, Middle East or Russia supply shocks, a big inventory surprise."
 
@@ -88,9 +88,9 @@ drivers:
     label: "Tariffs & Trade Policy"
     query: 'tariffs OR "trade war" OR "trade deal" OR "trade policy" OR "import duties"'
     sectors: [Industrials, Consumer Discretionary, Information Technology, Materials]
-    status: unrated
-    as_of: ""
-    note: ""
+    status: neutral
+    as_of: "2026-12-17"
+    note: "Canada trade deal and possible auto-tariff delay, offset by US-China affiliates-rule risk."
     why: "Taxes on imports raise costs for companies with global supply chains and invite retaliation against exporters."
     watch: "New tariffs announced or rolled back; a trade deal signed or collapsing."
 
@@ -98,9 +98,9 @@ drivers:
     label: "US–China Tech Controls"
     query: '"export controls" OR "chip export" OR "entity list" OR "US China tech" OR "rare earth export"'
     sectors: [Information Technology, Communication Services]
-    status: unrated
-    as_of: ""
-    note: ""
+    status: headwind
+    as_of: "2026-12-17"
+    note: "Commerce defending chip export controls; Congress pressing for tighter oversight of Nvidia sales."
     why: "Limits on selling advanced chips and tools to China, and China's limits on critical minerals. Cuts revenue for chip and equipment makers."
     watch: "New Commerce Department rules, licence approvals or denials, Chinese mineral export bans."
 

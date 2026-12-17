@@ -40,6 +40,8 @@
   **Why it matters:** staffing for construction signals that management expects the build to proceed. It is not the EXIM loan commitment that gates Elk Creek, which remains the leg to watch. Drift unchanged.
 - **2026-12-14 (end-of-day)** — **USA Rare Earth announces a $300M equity offering and a fully funded 2027 capital plan** (Quantisnow, 12-14).
   **Why it matters:** a sector peer raising in size shows the critical-minerals window is open to equity. It is read-across for NioCorp's financing gate, not NB news. Drift unchanged.
+- **2026-12-17 (end-of-day)** — **Congress passes legislation reauthorizing the U.S. Export-Import Bank through 2031** (NioCorp release, 12-17).
+  **Why it matters:** EXIM is the lender behind the financing gate on Elk Creek. Reauthorization removes the risk of the agency lapsing before a loan commitment; it is not the commitment itself. Drift unchanged.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -91,3 +93,4 @@ _None yet — seeded on onboarding._
 - **2026-11-20 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (B. Riley PT $12→$8, Buy kept); 13G/Form 4 repeats skipped
 - **2026-11-30 (end-of-day)** — 📰 BRIEF | 2 items triaged, 1 logged (four exec appointments ahead of construction); Drift unchanged
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
+- **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (EXIM reauthorized through 2031); quote/holder pages skipped; Drift unchanged

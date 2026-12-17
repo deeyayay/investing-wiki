@@ -81,6 +81,8 @@
   **Why it matters:** a small product-side fact for the mortgage line; the tape is still pricing the Goldman/Redburn $16 Holds. Drift unchanged.
 - **2026-12-10 (post-open)** — **Two upgrades in one morning: BofA to Hold (target cut to $15.50) and Morgan Stanley** (Moomoo, Quantisnow, 12-10).
   **Why it matters:** the first upgrades after a run of $16 Holds (Redburn, Goldman) and 52-week lows. BofA's is an upgrade from Underperform with a lower target, so it reads as "the selling is done" rather than a re-rating. No reasoning in the headlines. Drift unchanged.
+- **2026-12-17 (end-of-day)** — **Mizuho keeps Buy but cuts its SoFi PT to $20** (Moomoo, 12-17); shares sit ~56% below their high (Simply Wall St).
+  **Why it matters:** a Buy with a lower target reads as valuation reset, not a broken thesis. No fundamental news. Drift unchanged.
 
 ## Social Mentions
 
@@ -147,3 +149,4 @@
 - **2026-12-03 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Goldman Hold, PT cut to $16); stablecoin and valuation pieces repeat; Drift unchanged
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FICO preferred program; price weakness); Euronet/Upgrade and valuation pieces skipped; Drift unchanged
 - **2026-12-10 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BofA → Hold, MS upgrade); comparison pieces skipped; Drift unchanged
+- **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho PT $20, Buy kept); opinion pieces skipped; Drift unchanged

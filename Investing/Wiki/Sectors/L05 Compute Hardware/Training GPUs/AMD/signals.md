@@ -91,6 +91,8 @@
   **Why it matters:** the second trim in two sessions after Citi's target cut, while Helios gains OEM reach through HPE. Estimates, not the share-capture leg, unless the cut is about MI-series volumes. Drift unchanged.
 - **2026-12-14 (end-of-day)** — **BofA cuts AMD target to $550 from $700, Buy kept; shares −2.8% on an analyst downgrade** (TradingView, MarketBeat, 12-14). Stifel ($725) and Rosenblatt ($700) hold.
   **Why it matters:** a $150 cut from the most-followed bull, third trim in four sessions after Citi and Northland. It is valuation and estimates, not an MI-series volume fact, so the share-capture leg is untouched. Drift unchanged.
+- **2026-12-17 (end-of-day)** — **Deloitte announces a strategic relationship with AMD to accelerate enterprise AI on core-optimized infrastructure** (MarketScreener, 12-16).
+  **Why it matters:** a services channel into enterprise AI deployments supports the "credible alternative" leg. Small, not a design win. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -175,3 +177,4 @@
 - **2026-12-11 (post-open)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (Northland estimate cut); 5.02, Helios and Citi repeats skipped; Drift unchanged → /dig AMD --filings-only
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — 8-K item 5.02 filed 12-08 (officer/director change, name not in digest) [SEC EDGAR]; Helios rack shipping with HPE; Citi PT $800→$720; Northland estimates lowered. **Why it matters:** Helios shipping supports the rack-scale leg; the 5.02 needs reading. /dig AMD --filings-only.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
+- **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Deloitte relationship); Form 144 and price recaps skipped; Drift unchanged
