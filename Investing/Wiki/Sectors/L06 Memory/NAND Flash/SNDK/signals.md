@@ -208,3 +208,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — −5% to −9% on report China's YMTC plans 4 new fabs (supply fear); CFO: 3 US hyperscalers signed, 96% of bits to top credits. **Why it matters:** supply-side threat to NAND pricing against demand-side contract evidence; extends the open Drifting question. Drift unchanged; /dig SNDK.
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — PT cut + China NAND supply risk; Drift unchanged
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — contract penalties argued as a margin floor; sympathy rebound ahead of MU print; Stays Drifting
+- **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — AD HOC: contract floors are only half the story as spot NAND prices slide; Josh Brown 'negative PE' debate. **Why it matters:** spot weakness vs contract protection restates the pricing-leg tension; headline-level. Stays Drifting → /dig SNDK.

@@ -341,3 +341,4 @@
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — Wedbush beat call vs Bernstein peak call into 12-17 print; recap/price-spam repeats skipped; Drift unchanged
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL — MS HBM LTA repricing call; DRAM-peak-2027 view; print 12-17; Drift unchanged
+- **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Micron–Apple expanded partnership, American-made memory built in Virginia (UPI/MarketScreener); FQ1 print is today. **Why it matters:** US-domicile leg gets a named anchor customer; the print is the real test. Drift unchanged.

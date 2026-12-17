@@ -187,3 +187,4 @@
 - **2026-12-05 (end-of-day)** — 📰 BRIEF | 8-K + 4 items triaged, 1 logged (8-K 8.01/9.01 on the $13B 0.75% 2030 convert); Ackman/NYC and Blue Origin repeat; Drift unchanged
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 8-K + 5 items triaged, 1 logged (Stifel Buy initiation on AWS); 8-K and TD Cowen PT repeat; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — agreement for 70+ launches (Relativity/Blue Origin reports differ) to deploy LEO constellation; convertible notes revived as AI funding. **Why it matters:** capex/funding-mix datapoint on the AI-infra leg; headline sources conflict on launch provider. Drift unchanged.
+- **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — STMicro expands AWS partnership to supply AI data-center lasers (Nasdaq). **Why it matters:** supply-chain datapoint on AWS optical build-out; $13B convert already logged. Drift unchanged.

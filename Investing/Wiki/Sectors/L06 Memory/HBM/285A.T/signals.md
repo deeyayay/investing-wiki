@@ -202,3 +202,4 @@
 - **2026-12-09 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (JPM OW; buyback clears the SK Hynix threshold); listing repeat, quote pages and an off-ticker match skipped; Drift stays Drifting
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (9th-gen QLC with Sandisk; −5.68% ahead of ¥2.2T buyback); JPM repeat and quote pages skipped; Drift stays Drifting
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — JPMorgan cuts PT to ¥21,000; weekly recap restates profit growth + ¥2.2T buyback. **Why it matters:** analyst caution adds to the standing pricing-leg drift; buyback already logged. Drift stays Drifting → /dig 285A.T.
+- **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Citi cuts PT; AD HOC: ¥2.2T buyback lands beside two halved targets. **Why it matters:** more analyst caution stacked on the standing pricing-leg drift; buyback already logged. Stays Drifting → /dig 285A.T.

@@ -231,3 +231,4 @@
 - **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (export-control pressure; CEO AI-funding warning); downgrade and class-action repeats skipped; Drift unchanged → /dig INTC
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — −7.4% on analyst downgrade; Broadcom/Intel CEOs warn on AI funding; export-control pressure and weak PC demand pieces; class-action reminder. **Why it matters:** stacks several headline risks against the rerate leg; none is a primary-source fact. Drift unchanged; /dig INTC.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
+- **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Cantor cuts PT $90→$60; AD HOC: packaging-capacity bet as targets trim and litigation widens. **Why it matters:** analyst caution against the rerate leg; packaging bet is on-thesis. Drift unchanged.

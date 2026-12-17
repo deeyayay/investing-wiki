@@ -190,3 +190,4 @@
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Barclays: ~$33B pro-forma revenue, EPS >$35 by FY31); arb and long-term-case pieces collapsed; Drift unchanged
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — BofA upgrade + raised guidance; Drift unchanged
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — Oracle $42B cloud haul lifts AI suppliers; Lumentum deal arb firming; Drift unchanged
+- **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — MRVL +5.1% pre-market on unusual call activity; Lumentum up on pending merger; KeyBanc PT cut to $350. **Why it matters:** headline and tape agree on merger-arb support; no new primary fact. Drift unchanged.
