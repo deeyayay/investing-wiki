@@ -1,0 +1,115 @@
+# Macro Drivers — the top of the top-down funnel.
+#
+#   Macro  →  Sector  →  Theme  →  Technology  →  Company
+#
+# Market-wide forces, not tied to any one theme. Each driver is rated by /brief
+# and pushes on the sectors it lists; the fetcher turns those ratings into a
+# per-sector pressure score that tells you which sectors to look at first.
+#
+# Consumed by scripts/watchlist_refresh_fetch.py (zero model tokens): news is
+# fetched per `query`, and status + pressure are copied into the digest.
+#
+# Fields (keep every value on ONE line — the parser is regex-based, stdlib only)
+#   id       slug, stable
+#   label    display name
+#   query    Google News query. Quote phrases; OR is supported. Keep it tight.
+#   sectors  the 11 standard market sectors this driver pushes on. A leading "-"
+#            means the effect runs the OTHER way for that sector (rising oil
+#            hurts airlines but helps oil producers).
+#   status   tailwind | neutral | headwind | unrated — is this force currently
+#            HELPING or HURTING the sectors it lists (unprefixed ones)?
+#   as_of    date /brief last changed status
+#   note     one line: the evidence behind the current status
+#   why      plain English: what this driver is and why it matters
+#   watch    what would flip the status
+#
+# /brief rates status from headlines only, and changes it only when the
+# direction actually changes. After editing, re-sync the digest:
+#   python3 scripts/watchlist_refresh_fetch.py --sync-macro
+#
+# Valid sectors: Information Technology, Communication Services, Consumer
+# Discretionary, Consumer Staples, Energy, Financials, Health Care, Industrials,
+# Materials, Real Estate, Utilities
+
+last_updated: "2026-12-17"
+
+drivers:
+  - id: rates
+    label: "Interest Rates & the Fed"
+    query: '"Federal Reserve" OR FOMC OR "rate cut" OR "rate hike" OR "Treasury yields"'
+    sectors: [Real Estate, Utilities, Consumer Discretionary, Information Technology, -Financials]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "Borrowing costs. Falling rates help rate-sensitive and long-horizon growth companies; banks often earn more when rates are higher."
+    watch: "A Fed decision or Fed-speak that shifts the expected path of rate cuts or hikes; a sharp move in 10-year Treasury yields."
+
+  - id: inflation
+    label: "Inflation"
+    query: '"inflation" CPI OR PCE OR "consumer prices" OR "producer prices"'
+    sectors: [Consumer Discretionary, Consumer Staples, Real Estate, -Energy, -Materials]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "Rising prices squeeze consumers and margins and keep rates high; commodity producers tend to benefit."
+    watch: "Monthly CPI or PCE coming in well above or below expectations."
+
+  - id: growth
+    label: "Economic Growth & Jobs"
+    query: '"jobs report" OR "nonfarm payrolls" OR "GDP growth" OR "ISM manufacturing" OR "recession fears" OR "unemployment rate"'
+    sectors: [Industrials, Consumer Discretionary, Materials, Financials, Energy]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "Whether the economy is speeding up or slowing. Cyclical businesses rise and fall with it."
+    watch: "Payrolls, GDP or factory surveys surprising strongly; recession talk gaining or fading."
+
+  - id: dollar
+    label: "US Dollar Strength"
+    query: '"dollar index" OR "US dollar" OR "dollar strength" OR "dollar weakens"'
+    sectors: [Information Technology, Materials, Industrials, Consumer Staples]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "A strong dollar shrinks the overseas earnings of US multinationals and weighs on commodity prices; a weak dollar helps both."
+    watch: "A sustained move in the dollar index, usually following rate expectations."
+
+  - id: energy
+    label: "Oil & Energy Prices"
+    query: '"oil prices" OR "crude oil" OR OPEC OR "natural gas prices" OR Brent'
+    sectors: [Consumer Discretionary, Industrials, -Energy]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "Fuel and power costs for consumers and industry. Cheap energy is a tailwind for them and a headwind for oil and gas producers."
+    watch: "OPEC supply decisions, Middle East or Russia supply shocks, a big inventory surprise."
+
+  - id: trade
+    label: "Tariffs & Trade Policy"
+    query: 'tariffs OR "trade war" OR "trade deal" OR "trade policy" OR "import duties"'
+    sectors: [Industrials, Consumer Discretionary, Information Technology, Materials]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "Taxes on imports raise costs for companies with global supply chains and invite retaliation against exporters."
+    watch: "New tariffs announced or rolled back; a trade deal signed or collapsing."
+
+  - id: china-tech
+    label: "US–China Tech Controls"
+    query: '"export controls" OR "chip export" OR "entity list" OR "US China tech" OR "rare earth export"'
+    sectors: [Information Technology, Communication Services]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "Limits on selling advanced chips and tools to China, and China's limits on critical minerals. Cuts revenue for chip and equipment makers."
+    watch: "New Commerce Department rules, licence approvals or denials, Chinese mineral export bans."
+
+  - id: ai-capex
+    label: "Big Tech AI Spending"
+    query: '"capital expenditure" AI OR "AI spending" OR "data center spending" OR "AI capex" OR hyperscaler'
+    sectors: [Information Technology, Utilities, Industrials, Communication Services]
+    status: unrated
+    as_of: ""
+    note: ""
+    why: "How much Microsoft, Google, Amazon, Meta and others spend on AI data centers. It pays for chips, power, cooling and construction."
+    watch: "A hyperscaler raising or cutting its capex guidance on an earnings call; signs of AI spending fatigue."

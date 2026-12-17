@@ -32,7 +32,13 @@ than this script.
 Usage:
   python3 scripts/watchlist_refresh_fetch.py [--all] [--limit 50] [--hours 36]
       [--max-per-ticker 5] [--tickers CRDO,SNDK] [--providers googlenews,edgar]
-      [--dry-run]
+      [--no-topics] [--no-macro] [--dry-run]
+  python3 scripts/watchlist_refresh_fetch.py --sync-macro
+      (no fetch: copy Macro Drivers.yaml ratings into the existing digest)
+
+Macro pass: every driver in Macro Drivers.yaml gets a news query, and the
+digest carries each driver's rating plus a per-sector pressure score — the top
+of the macro -> sector -> theme -> technology -> company funnel.
 
 Exit status:
   0  ran (even on a legitimately quiet day)
@@ -58,6 +64,15 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRY = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Monitor Registry.yaml")
 WATCHLIST = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Watchlist.md")
 TOPICS = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Topics.yaml")
+MACRO = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Macro Drivers.yaml")
+# The 11 standard market sectors. Macro drivers push on these, not on the AI
+# stack's layers, so the top of the funnel works for any stock.
+SECTORS = [
+    "Information Technology", "Communication Services", "Consumer Discretionary",
+    "Consumer Staples", "Energy", "Financials", "Health Care", "Industrials",
+    "Materials", "Real Estate", "Utilities",
+]
+MACRO_STATUS_SCORE = {"tailwind": 1, "neutral": 0, "headwind": -1, "unrated": 0}
 SECTORS_DIR = os.path.join(REPO_ROOT, "Investing", "Wiki", "Sectors")
 INBOX_DIR = os.path.join(REPO_ROOT, "Investing", "Raw", "Inbox")
 DIGEST_PATH = os.path.join(INBOX_DIR, "watchlist-refresh-digest.json")
@@ -269,6 +284,96 @@ def parse_topics(path):
                 current[m.group(1)] = [
                     t.strip().strip('"\'') for t in m.group(2).split(",") if t.strip()]
     return [t for t in topics if t.get("query")]
+
+
+def parse_macro(path):
+    """Parse Macro Drivers.yaml — same fixed list-of-mappings shape as Topics."""
+    if not os.path.exists(path):
+        return []
+    drivers, current = [], None
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            m = re.match(r"^  - id:\s*(\S+)", line)
+            if m:
+                current = {"id": m.group(1), "sectors": [], "status": "unrated"}
+                drivers.append(current)
+                continue
+            if current is None:
+                continue
+            m = re.match(r"^    (label|query|status|as_of|note|why|watch):\s*(.*)$", line)
+            if m:
+                current[m.group(1)] = unquote(m.group(2).strip())
+                continue
+            m = re.match(r"^    sectors:\s*\[(.*)\]", line)
+            if m:
+                current["sectors"] = [
+                    s.strip().strip('"\'') for s in m.group(1).split(",") if s.strip()]
+    for d in drivers:
+        d["status"] = (d.get("status") or "unrated").lower()
+    return [d for d in drivers if d.get("query")]
+
+
+def sector_pressure(drivers):
+    """Net push of every rated driver on each sector.
+
+    A tailwind adds +1 to each sector it lists and -1 to each "-"-prefixed one;
+    a headwind the reverse. The result says which sectors the macro backdrop is
+    currently helping or hurting — the first cut of where to look. Every sector
+    is present, so a zero is "nothing pushing", not "not computed".
+    """
+    out = {s: {"score": 0, "drivers": []} for s in SECTORS}
+    for d in drivers:
+        base = MACRO_STATUS_SCORE.get(d.get("status", "unrated"), 0)
+        for raw in d.get("sectors", []):
+            inverted = raw.startswith("-")
+            name = raw.lstrip("-").strip()
+            if name not in out:
+                continue
+            effect = -base if inverted else base
+            out[name]["score"] += effect
+            if effect:
+                out[name]["drivers"].append({"id": d["id"], "effect": effect})
+    return out
+
+
+def macro_block(drivers, headlines_by_id=None):
+    """Every driver, rated or not, for the digest — the dashboard shows the
+    whole backdrop, not just the drivers that happened to have news today."""
+    headlines_by_id = headlines_by_id or {}
+    return [{
+        "id": d["id"],
+        "label": d.get("label", d["id"]),
+        "status": d.get("status", "unrated"),
+        "as_of": d.get("as_of", ""),
+        "note": d.get("note", ""),
+        "why": d.get("why", ""),
+        "watch": d.get("watch", ""),
+        "sectors": d.get("sectors", []),
+        "headlines": headlines_by_id.get(d["id"], []),
+    } for d in drivers]
+
+
+def sync_macro(digest_path, macro_path=None):
+    """Re-copy driver ratings from the YAML into an existing digest, keeping its
+    headlines. No network. /brief runs this after it rates the drivers, so the
+    dashboard shows today's ratings rather than the ones from before triage."""
+    drivers = parse_macro(macro_path or MACRO)
+    try:
+        with open(digest_path, encoding="utf-8") as f:
+            digest = json.load(f)
+    except (OSError, ValueError) as exc:
+        print("sync-macro: cannot read %s: %s" % (digest_path, exc), file=sys.stderr)
+        return 1
+    old = {m["id"]: m.get("headlines", []) for m in digest.get("macro", [])}
+    digest["macro"] = macro_block(drivers, old)
+    digest["sector_pressure"] = sector_pressure(drivers)
+    with open(digest_path, "w", encoding="utf-8") as f:
+        json.dump(digest, f, indent=1, ensure_ascii=False)
+    rated = sum(1 for d in drivers if d["status"] != "unrated")
+    print("Synced %d macro drivers (%d rated) into %s"
+          % (len(drivers), rated, os.path.relpath(digest_path, REPO_ROOT)))
+    return 0
 
 
 # Financial headlines sometimes tag a company with its exchange. Reliable when
@@ -631,12 +736,22 @@ def main(argv=None):
                     help="also scan Topics.yaml themes (default on)")
     ap.add_argument("--no-topics", dest="topics", action="store_false",
                     help="ticker pass only")
+    ap.add_argument("--macro", dest="macro", action="store_true", default=True,
+                    help="also scan Macro Drivers.yaml (default on)")
+    ap.add_argument("--no-macro", dest="macro", action="store_false",
+                    help="skip the macro pass")
+    ap.add_argument("--sync-macro", action="store_true",
+                    help="no fetch: copy driver ratings from Macro Drivers.yaml into "
+                         "the existing digest, then exit")
     ap.add_argument("--providers", default=DEFAULT_PROVIDERS,
                     help="comma-separated providers (default %(default)s; available: "
                          + ",".join(sorted(PROVIDERS)) + ")")
     ap.add_argument("--dry-run", action="store_true", help="resolve + select only; no network, no writes")
     ap.add_argument("--output", default=DIGEST_PATH, help="digest path (default %(default)s)")
     args = ap.parse_args(argv)
+
+    if args.sync_macro:
+        return sync_macro(args.output)
 
     chosen = [p.strip() for p in args.providers.split(",") if p.strip()]
     unknown = [p for p in chosen if p not in PROVIDERS]
@@ -772,6 +887,42 @@ def main(argv=None):
         discovered = [{"ticker": k, "seen_in": sorted(v)[:3]}
                       for k, v in sorted(merged.items())]
 
+    # ---- macro pass ---------------------------------------------------------
+    # Top of the funnel: market-wide forces. Every driver lands in the digest
+    # (with its current rating) whether or not it had news, because the
+    # dashboard shows the whole backdrop. Like topics, macro hits never count
+    # as content for the empty-digest guard, and they feed no discovery —
+    # macro headlines name the same handful of mega-caps every day.
+    macro_drivers, macro_hits = [], {}
+    macro_stats = {"attempts": 0, "failures": 0, "items": 0}
+    if args.macro:
+        macro_drivers = parse_macro(MACRO)
+        for d in macro_drivers:
+            macro_stats["attempts"] += 1
+            try:
+                items = parse_rss_items(
+                    fetch_url(topic_query_url(d["query"], args.hours)), args.hours)
+            except Exception as exc:
+                macro_stats["failures"] += 1
+                errors.append({"ticker": "macro:" + d["id"], "provider": "googlenews",
+                               "error": str(exc)[:120]})
+                continue
+            macro_stats["items"] += len(items)
+            fresh = []
+            for it in items:
+                if NOISE_RE.search(it["t"]):
+                    continue
+                key = item_key(it)
+                if key in state["seen"]:
+                    continue
+                state["seen"][key] = today
+                fresh.append(it)
+                if len(fresh) >= args.max_per_ticker:
+                    break
+            if fresh:
+                macro_hits[d["id"]] = fresh
+            time.sleep(0.5)
+
     digest = {
         "generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "window_hours": args.hours,
@@ -791,6 +942,9 @@ def main(argv=None):
         "tickers": digest_tickers,
         "topics": topic_results,
         "discovered": discovered,
+        "macro_stats": macro_stats,
+        "macro": macro_block(macro_drivers, macro_hits),
+        "sector_pressure": sector_pressure(macro_drivers),
     }
 
     # A broken run produces a well-formed digest with zero headlines, which is
@@ -842,8 +996,11 @@ def main(argv=None):
     summary = ", ".join("%s %d" % (n, v["items"]) for n, v in stats.items())
     if args.topics:
         summary += ", topics %d" % topic_stats["items"]
+    if args.macro:
+        summary += ", macro %d" % macro_stats["items"]
     print(f"Scanned {len(selected)} tickers → {len(digest_tickers)} with new items, "
-          f"{len(topic_results)} topics with hits, {len(errors)} fetch errors. "
+          f"{len(topic_results)} topics with hits, {len(macro_hits)} macro drivers with hits, "
+          f"{len(errors)} fetch errors. "
           f"Items by provider: {summary}. "
           f"Digest: {os.path.relpath(args.output, REPO_ROOT)}")
     if discovered:

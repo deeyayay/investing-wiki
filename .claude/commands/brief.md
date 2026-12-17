@@ -1,5 +1,5 @@
 ---
-description: The daily pass. A local script fetches news, SEC filings and topic themes for every Watchlist ticker at zero model tokens; Claude only triages the digest against each One-Line Thesis. Material items → signals.md, thesis drift → analysis.md, one summary → Output/Digest. Also files any social signals staged in Tweets.md. Usage: /brief [--all] [--hours H] [--tickers CSV] [--no-topics] [--no-push]
+description: The daily pass. A local script fetches news, SEC filings, topic themes and macro drivers at zero model tokens; Claude rates the macro drivers and triages the digest against each One-Line Thesis. Material items → signals.md, thesis drift → analysis.md, macro ratings → Macro Drivers.yaml, one summary → Output/Digest. Also files any social signals staged in Tweets.md. Usage: /brief [--all] [--hours H] [--tickers CSV] [--no-topics] [--no-macro] [--no-push]
 allowed-tools: Bash(python3 scripts/watchlist_refresh_fetch.py:*), Bash(python3 scripts/check_registry.py:*), Bash(git add:*), Bash(git commit:*), Bash(git push:*), Read, Edit, Write
 ---
 
@@ -32,11 +32,36 @@ stderr and stop; do not paper over it by triaging a stale digest.
 ## Phase 2 — Read the digest
 
 Read `Investing/Raw/Inbox/watchlist-refresh-digest.json`. It is the ONLY file
-you read unconditionally. Keys: `tickers`, `topics`, `discovered`, `errors`,
-`providers`, `not_in_registry`.
+you read unconditionally. Keys: `tickers`, `topics`, `discovered`, `macro`,
+`sector_pressure`, `errors`, `providers`, `not_in_registry`.
 
-If `with_news` is 0 and `topics` is empty: report "Quiet day — N scanned" plus
-any errors, and **stop**. Write nothing.
+If `with_news` is 0, `topics` is empty and no `macro` driver has headlines:
+report "Quiet day — N scanned" plus any errors, and **stop**. Write nothing.
+
+## Phase 2b — Rate the macro drivers (top of the funnel)
+
+The funnel runs **macro → sector → theme → technology → company**. `macro`
+lists every driver in `Investing/Wiki/Reference/Macro Drivers.yaml` with its
+current `status`, `note`, `why`, `watch` and any fresh `headlines`.
+
+For each driver **with headlines**, decide whether the force is currently
+**helping** (`tailwind`), **hurting** (`headwind`) or **not clearly pushing**
+(`neutral`) the sectors it lists. Judge the direction of the force, not the
+market's mood: a Fed cut is a tailwind for rate-sensitive sectors even on a day
+stocks fell.
+
+- Change `status` only when the direction actually changes. Same direction →
+  leave the driver alone (no edit, no tokens).
+- A driver still `unrated` gets its first rating as soon as its headlines say
+  which way it is pushing; if they don't, leave it `unrated`.
+- On a change, edit only that driver's `status:`, `as_of:` (today) and `note:`
+  (≤20 words, the evidence) lines in `Macro Drivers.yaml`. Never touch `query`,
+  `sectors`, `why` or `watch` here.
+- Then sync the digest so the dashboard shows the new rating:
+  `python3 scripts/watchlist_refresh_fetch.py --sync-macro`
+
+A macro headline that bears on a specific registered ticker's thesis is a
+THESIS item for that ticker — write it through Phase 5 like any other.
 
 ## Phase 3 — Triage tickers against their thesis
 
@@ -118,6 +143,9 @@ if it exists):
 # Brief — YYYY-MM-DD
 Scanned N | with news M | material K | drift flags J | topics T | errors E
 
+**Macro:** driver — status (↑ changed today from X) · one line per driver that changed
+**Sector pressure:** most-helped and most-hurt sectors from `sector_pressure` (score, drivers)
+
 | Ticker | Verdict | Item | Action |
 |--------|---------|------|--------|
 
@@ -134,12 +162,14 @@ Print the same summary in chat.
 
 ## Phase 8 — Publish (skip with --no-push)
 
-Commit everything touched (digest, signals.md / analysis.md edits, the summary,
-any archived sentiment) as `Brief YYYY-MM-DD` and push.
+Commit everything touched (digest, Macro Drivers.yaml, signals.md / analysis.md
+edits, the summary, any archived sentiment) as `Brief YYYY-MM-DD` and push.
 
 ## Token discipline
 
 The digest is pre-deduped and pre-filtered — trust it. Never re-read Monitor
-Registry.yaml, Watchlist.md, Topics.yaml or facts.md here. Read analysis.md
+Registry.yaml, Watchlist.md, Topics.yaml or facts.md here, and read Macro
+Drivers.yaml only to edit a driver whose status changed — the digest already
+carries every driver's rating. Read analysis.md
 only for a THESIS write. No searches, no agents, no subagents. A typical run is
 the digest (~3–6k tokens in) plus a handful of small edits.

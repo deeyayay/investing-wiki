@@ -18,6 +18,7 @@ Investing/
     Reference/
       Monitor Registry.yaml        ← master ticker index (machine-readable YAML)
       Topics.yaml                  ← theme registry (news themes, not tickers)
+      Macro Drivers.yaml           ← market-wide forces, rated by /brief (top of the funnel)
       Sentiment Index.md           ← aggregated sentiment tracking
       Watchlist.md                 ← core holdings + speculative + compounders
       AI Buildout Stack.md         ← canonical 12-layer taxonomy + dashboard JSON
@@ -164,6 +165,27 @@ A name earns depth rather than starting with it: `/track` costs a row, `/dig`
 costs a research pass, and only names that survive both get three-layer files.
 
 ## Key Reference Files
+
+### Macro Drivers — the top of a top-down funnel
+
+The wiki is moving to a top-down read: **macro → sector → theme → technology → company**.
+Step 1 of that build is live; the levels below macro are linked in later steps.
+
+`Investing/Wiki/Reference/Macro Drivers.yaml` holds 8 market-wide forces (rates, inflation,
+growth, the dollar, oil, trade, US–China tech controls, Big Tech AI spending). They are **not**
+AI-specific: each one pushes on the 11 standard market sectors, and a `-` prefix on a sector
+means the effect runs the other way for it (cheap oil helps airlines, hurts producers).
+
+- The fetcher gives every driver a news query (zero tokens) and writes `macro` (every driver,
+  rated or not) plus `sector_pressure` (tailwind +1 / headwind −1 per listed sector, summed)
+  into the digest. `--no-macro` skips it. Macro hits, like topic hits, never count as content
+  for the empty-digest guard and feed no discovery.
+- `/brief` rates drivers that were in the news (`tailwind` / `neutral` / `headwind`), editing
+  only `status`, `as_of`, `note`, and only on a change of direction, then runs
+  `python3 scripts/watchlist_refresh_fetch.py --sync-macro` so the digest carries the new rating.
+- The dashboard's **Macro** tab renders both: a sector pressure chart and one card per driver.
+  Pressure is direction, not a forecast. Changing the `macro` / `sector_pressure` schema in the
+  fetcher without updating `renderMacroTab` in `index.html` makes the tab go blank, not error.
 
 ### Topics — theme coverage alongside tickers
 

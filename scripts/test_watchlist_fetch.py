@@ -55,7 +55,7 @@ class GuardTests(unittest.TestCase):
         w.PROVIDERS.clear()
         w.PROVIDERS["test"] = provider
         return w.main(["--tickers", "NVDA,CRDO", "--providers", "test",
-                       "--no-topics", "--output", self.digest])
+                       "--no-topics", "--no-macro", "--output", self.digest])
 
     def digest_tickers(self):
         with open(self.digest) as f:
@@ -103,7 +103,7 @@ class GuardTests(unittest.TestCase):
             raise OSError("blocked")
         w.PROVIDERS["dead"] = boom
         rc = w.main(["--tickers", "NVDA", "--providers", "alive,dead",
-                     "--no-topics", "--output", self.digest])
+                     "--no-topics", "--no-macro", "--output", self.digest])
         self.assertEqual(rc, 1, "a dead provider must be reported in the exit status")
         self.assertTrue(self.digest_tickers(), "live provider's items must still be written")
 
@@ -293,6 +293,81 @@ class GuardTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             w.main(["--tickers", "NVDA", "--providers", "nope", "--no-topics",
                     "--output", self.digest])
+
+    # ---- macro drivers ----------------------------------------------------
+
+    def test_every_macro_sector_is_a_real_sector(self):
+        """A misspelt sector silently drops out of the pressure score."""
+        drivers = w.parse_macro(w.MACRO)
+        self.assertTrue(drivers, "Macro Drivers.yaml parsed to nothing")
+        for d in drivers:
+            self.assertTrue(d["sectors"], "driver %s pushes on no sector" % d["id"])
+            for s in d["sectors"]:
+                self.assertIn(s.lstrip("-"), w.SECTORS,
+                              "driver %s names unknown sector %r" % (d["id"], s))
+            self.assertIn(d["status"], w.MACRO_STATUS_SCORE,
+                          "driver %s has invalid status %r" % (d["id"], d["status"]))
+
+    def test_macro_query_keeps_inner_quotes(self):
+        rates = next(d for d in w.parse_macro(w.MACRO) if d["id"] == "rates")
+        self.assertIn('"Federal Reserve"', rates["query"])
+
+    def test_sector_pressure_respects_inversion(self):
+        drivers = [{"id": "oil", "status": "headwind", "sectors": ["Industrials", "-Energy"]},
+                   {"id": "rates", "status": "tailwind", "sectors": ["Industrials"]},
+                   {"id": "x", "status": "unrated", "sectors": ["Utilities"]}]
+        p = w.sector_pressure(drivers)
+        self.assertEqual(p["Energy"]["score"], 1, "an inverted headwind must help")
+        self.assertEqual(p["Industrials"]["score"], 0, "opposing drivers must net out")
+        self.assertEqual(len(p["Industrials"]["drivers"]), 2)
+        self.assertEqual(p["Utilities"]["score"], 0, "unrated must not push")
+        self.assertEqual(sorted(p), sorted(w.SECTORS), "every sector must be present")
+
+    def test_macro_pass_lists_every_driver_and_never_counts_as_content(self):
+        """All drivers appear (the dashboard shows the whole backdrop), and macro
+        hits alone must not let a dead ticker pass overwrite a good digest."""
+        self.write_good_digest()
+        saved = w.fetch_url
+        w.fetch_url = lambda url, **kw: RSS_TWO_ITEMS
+        try:
+            w.PROVIDERS.clear()
+            w.PROVIDERS["test"] = lambda entry, hours: []
+            rc = w.main(["--tickers", "NVDA", "--providers", "test", "--no-topics",
+                         "--output", self.digest])
+        finally:
+            w.fetch_url = saved
+        self.assertEqual(rc, 1)
+        self.assertEqual(self.digest_tickers(), GOOD_DIGEST["tickers"])
+
+        os.remove(self.digest)
+        w.fetch_url = lambda url, **kw: RSS_TWO_ITEMS
+        try:
+            w.STATE_PATH = os.path.join(self.tmp, "state2.json")
+            w.main(["--tickers", "NVDA", "--providers", "test", "--no-topics",
+                    "--output", self.digest])
+        finally:
+            w.fetch_url = saved
+        with open(self.digest) as f:
+            digest = json.load(f)
+        self.assertEqual(len(digest["macro"]), len(w.parse_macro(w.MACRO)))
+        self.assertTrue(any(m["headlines"] for m in digest["macro"]))
+        self.assertEqual(sorted(digest["sector_pressure"]), sorted(w.SECTORS))
+
+    def test_sync_macro_updates_ratings_and_keeps_headlines(self):
+        yaml_path = os.path.join(self.tmp, "macro.yaml")
+        with open(yaml_path, "w", encoding="utf-8") as f:
+            f.write("drivers:\n  - id: rates\n    label: \"Rates\"\n"
+                    "    query: 'Fed'\n    sectors: [Utilities]\n    status: tailwind\n"
+                    "    note: \"cut priced in\"\n")
+        with open(self.digest, "w") as f:
+            json.dump({"tickers": [], "macro": [{"id": "rates", "status": "unrated",
+                                                 "headlines": [{"t": "Fed holds"}]}]}, f)
+        self.assertEqual(w.sync_macro(self.digest, yaml_path), 0)
+        with open(self.digest) as f:
+            digest = json.load(f)
+        self.assertEqual(digest["macro"][0]["status"], "tailwind")
+        self.assertEqual(digest["macro"][0]["headlines"], [{"t": "Fed holds"}])
+        self.assertEqual(digest["sector_pressure"]["Utilities"]["score"], 1)
 
 
 if __name__ == "__main__":
