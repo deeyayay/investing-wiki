@@ -172,7 +172,8 @@ costs a research pass, and only names that survive both get three-layer files.
 ### Macro Drivers — the top of a top-down funnel
 
 The wiki is moving to a top-down read: **macro → sector → theme → technology → company**.
-Steps 1 (macro → sector), 2 (sector → theme layer) and 3 (layer → company) are live.
+Steps 1 (macro → sector), 2 (sector → theme layer), 3 (layer → company) and 4 (drill-down +
+mismatch flags) are live.
 
 `Investing/Wiki/Reference/Macro Drivers.yaml` holds 8 market-wide forces (rates, inflation,
 growth, the dollar, oil, trade, US–China tech controls, Big Tech AI spending). They are **not**
@@ -222,7 +223,19 @@ live only after `/dashboard` copies it to `gh-pages`.
 - `--sync-macro` also re-reads pillars and drift and rebuilds `catalysts` + `attention` from the
   cache, so run it after any `/brief` or `/dig` edit. `--no-catalysts` skips the pass;
   `--refresh-catalysts` forces the weekly refetch. Changing the `attention` / `catalysts` /
-  `pillar_index` schema without updating `renderFocusTab` blanks the tab.
+  `pillar_index` / `mismatches` schema without updating `renderFocusTab` / `renderDrill` blanks them.
+**Step 4 — drill-down and mismatch flags.** Zero model tokens.
+
+- **Drill-down** (top of the Macro tab): pick a driver or a sector → the sectors it pushes on →
+  the theme layers it lands on, each with *this driver's share* of the layer's score (the same
+  decomposition the fetcher uses, split per driver) → the watched names in each layer with their
+  pillars. An unrated driver still shows its exposure via `layer_pressure[..].links`.
+- **Mismatch flags** — `attention[].mismatches`, where two views of a name disagree:
+  `drift_vs_pillars` (drift On track, a pillar at risk or half behind), `pillars_vs_drift`
+  (drifting, every pillar on track), `against_macro` (pillars holding, layer ≤ −3),
+  `company_specific` (layer ≥ +1, name slipping), `peer_laggard` (pillar health ≥ 0.5 below the
+  median of ≥ 3 names in its layer). Flags explain, they never add attention points. Shown as ⚑
+  and in the Focus tab's **Mixed signals**. A drift flag means one of the two is stale — `/dig`.
 - **Registry CIKs are verified** against SEC's ticker list by `check_registry.py`. A wrong CIK is
   silent: on 2026-12-18 twelve were wrong (ANET pointed at another company), so the brief showed
   the wrong filings and earnings estimates came from the wrong history.

@@ -99,6 +99,9 @@ no interpretation.
   track, WEAKENED → Behind (At risk if a second leg leans on it), BROKEN → At
   risk. This is the one place pillars may be added, renamed or removed — the
   daily brief only moves a row's status. Create the section if it is missing.
+- Reconcile the drift line with the pillars: if the digest flagged a
+  `drift_vs_pillars` or `pillars_vs_drift` mismatch for this ticker, the
+  dig's verdict settles it — leave the two agreeing.
 - Then `python3 scripts/watchlist_refresh_fetch.py --sync-macro` so the
   dashboard's Focus tab reflects the new pillars.
 

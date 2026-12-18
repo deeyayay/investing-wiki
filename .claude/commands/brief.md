@@ -168,6 +168,7 @@ Scanned N | with news M | material K | drift flags J | topics T | errors E
 **Sector pressure:** most-helped and most-hurt sectors from `sector_pressure` (score, drivers)
 **Where it lands:** the 3 most-hurt and most-helped theme layers from `layer_pressure` (e.g. AI Buildout L10 −4)
 **Needs a look:** top 5 of `attention` with score ≥ 2 — TICK (score) reasons · pillar changes made today marked ↑/↓
+**Mixed signals:** each `attention[].mismatches` entry of kind `drift_vs_pillars` / `pillars_vs_drift` → add TICK to the deep-pass queue (one of the two is stale); list the rest in one line
 **Coming up (7 days):** each `catalysts` event in the next 7 days — date, label, est./confirmed
 
 | Ticker | Verdict | Item | Action |

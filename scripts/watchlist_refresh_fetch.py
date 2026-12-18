@@ -404,6 +404,9 @@ def layer_pressure(theme_rows, drivers, pressure=None):
             "driver_part": driver_part,
             "sectors": sector_scores,
             "drivers": direct,
+            # Every direct link, rated or not — the drill-down shows exposure
+            # to a driver before /brief has rated it.
+            "links": list(r.get("drivers", [])),
             "note": r.get("note", ""),
         }
     return out
@@ -899,7 +902,70 @@ def attention_list(entries, pillars, drift, events, lpressure, today, calendar=N
             # However far out — the page separates "later" from "unknown".
             "next_earnings": (cal.get(t) or {}).get("next_earnings"),
         })
+    add_mismatches(rows, drift, lpressure)
     rows.sort(key=lambda r: (-r["score"], r["health"] if r["health"] is not None else 2, r["ticker"]))
+    return rows
+
+
+# ---- Step 4: mismatch flags ------------------------------------------------
+#
+# The funnel's layers each give a verdict on a name: its own drift line, its
+# pillars, its layer's macro pressure, and its peers in that layer. Where two
+# of them disagree, one is stale or the story is more specific than it looks —
+# either way it is worth knowing. Flags never add attention points: they say
+# WHY a name is odd, not that it is urgent.
+MISMATCH_MACRO_LOW = -3     # layer pressure at or below this is a real headwind
+MISMATCH_MACRO_HIGH = 1     # at or above this, the backdrop is helping
+MISMATCH_PEER_GAP = 0.5     # health this far below the layer median = laggard
+MISMATCH_PEER_MIN = 3       # peers needed before a median means anything
+
+
+def add_mismatches(rows, drift, lpressure):
+    """Attach `mismatches` [{kind, text}] to each attention row.
+
+    drift_vs_pillars   drift line says On track, pillars say otherwise
+    pillars_vs_drift   drift line says Drifting/Broken, every pillar holds
+    against_macro      pillars holding while the layer is under real pressure
+    company_specific   the layer has a tailwind, the name is slipping anyway
+    peer_laggard       well below the median pillar health of its layer
+    """
+    peers = {}
+    for r in rows:
+        if r.get("theme") and r.get("layer") and r.get("health") is not None:
+            peers.setdefault((r["theme"], r["layer"]), []).append(r["health"])
+    for r in rows:
+        out = []
+        c, h = r.get("pillars") or {}, r.get("health")
+        scored = c.get("ok", 0) + c.get("behind", 0) + c.get("risk", 0)
+        head = (drift.get(r["ticker"]) or "").split("\u2014")[0].strip()
+        bad_drift = any(rx.search(head) for rx, _, _ in DRIFT_POINTS)
+        if scored:
+            slipping = c.get("risk", 0) or c.get("behind", 0) * 2 >= scored
+            if re.match(r"on track", head, re.I) and slipping:
+                out.append({"kind": "drift_vs_pillars", "text":
+                            "Drift line says on track, but %s" % (
+                                "%d pillar%s at risk" % (c["risk"], "s" if c["risk"] > 1 else "")
+                                if c.get("risk") else "half the pillars are behind")})
+            if bad_drift and not c.get("risk") and not c.get("behind"):
+                out.append({"kind": "pillars_vs_drift", "text":
+                            "Drift line says %s, but every pillar is on track" % head.lower()})
+            lp = (lpressure.get(r.get("theme") or "") or {}).get(r.get("layer") or "")
+            if lp:
+                if lp["score"] <= MISMATCH_MACRO_LOW and not c.get("risk") and not bad_drift:
+                    out.append({"kind": "against_macro", "text":
+                                "Thesis holding while its layer is under macro pressure (%+g)" % lp["score"]})
+                if lp["score"] >= MISMATCH_MACRO_HIGH and (c.get("risk") or bad_drift):
+                    out.append({"kind": "company_specific", "text":
+                                "Its layer has a macro tailwind (%+g) — the trouble is company-specific" % lp["score"]})
+            ps = peers.get((r.get("theme"), r.get("layer")), [])
+            if h is not None and len(ps) >= MISMATCH_PEER_MIN:
+                srt = sorted(ps)
+                n = len(srt)
+                med = srt[n // 2] if n % 2 else (srt[n // 2 - 1] + srt[n // 2]) / 2
+                if med - h >= MISMATCH_PEER_GAP:
+                    out.append({"kind": "peer_laggard", "text":
+                                "Lagging its %d layer peers (pillar health %.2f vs median %.2f)" % (n - 1, h, med)})
+        r["mismatches"] = out
     return rows
 
 

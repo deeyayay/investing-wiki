@@ -505,6 +505,45 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(rows[1]["score"], 2 + 1)
         self.assertEqual(rows[1]["health"], 1.0)
 
+    def test_mismatch_flags(self):
+        """Each funnel layer's verdict is compared; disagreements are flagged."""
+        def row(t, ok, behind, risk, layer="05"):
+            n = ok + behind + risk
+            return {"ticker": t, "theme": "ai-buildout", "layer": layer,
+                    "pillars": {"ok": ok, "behind": behind, "risk": risk, "unknown": 0},
+                    "health": round((ok - risk) / n, 2) if n else None}
+        rows = [row("OT", 3, 0, 1), row("HALF", 2, 2, 0), row("STALE", 3, 0, 0),
+                row("P1", 4, 0, 0), row("P2", 4, 0, 0),
+                row("TIDE", 3, 0, 0, "10"), row("OWN", 2, 0, 1, "12"), row("NONE", 0, 0, 0)]
+        drift = {"OT": "On track — fine", "HALF": "On track", "STALE": "Drifting (12-01) — x",
+                 "OWN": "Drifting — x"}
+        lp = {"ai-buildout": {"05": {"score": -2}, "10": {"score": -3}, "12": {"score": 2}}}
+        w.add_mismatches(rows, drift, lp)
+        kinds = {r["ticker"]: sorted(m["kind"] for m in r["mismatches"]) for r in rows}
+        self.assertEqual(kinds["OT"], ["drift_vs_pillars", "peer_laggard"])
+        self.assertEqual(kinds["HALF"], ["drift_vs_pillars", "peer_laggard"])
+        self.assertEqual(kinds["STALE"], ["pillars_vs_drift"])
+        self.assertEqual(kinds["P1"], [])
+        self.assertEqual(kinds["TIDE"], ["against_macro"])
+        self.assertEqual(kinds["OWN"], ["company_specific"])
+        self.assertEqual(kinds["NONE"], [], "no pillars, nothing to compare")
+
+    def test_mismatches_ride_on_attention_rows(self):
+        from datetime import date
+        rows = w.attention_list([{"ticker": "A", "path": "Investing/Wiki/Sectors/L06 Memory/HBM/A"}],
+                                {"A": [{"state": "risk"}]}, {"A": "On track"}, [], {}, date(2026, 12, 18))
+        self.assertEqual([m["kind"] for m in rows[0]["mismatches"]], ["drift_vs_pillars"])
+        self.assertEqual(rows[0]["score"], 2, "flags explain; they never add points")
+
+    def test_layer_pressure_keeps_unrated_links(self):
+        rows = [{"theme": "ai-buildout", "layer": "04", "name": "Cloud",
+                 "sectors": ["Real Estate"], "drivers": ["ai-capex", "-rates"]}]
+        drivers = [{"id": "ai-capex", "status": "unrated", "sectors": []},
+                   {"id": "rates", "status": "headwind", "sectors": []}]
+        p = w.layer_pressure(rows, drivers)["ai-buildout"]["04"]
+        self.assertEqual(p["links"], ["ai-capex", "-rates"])
+        self.assertEqual(p["drivers"], [{"id": "rates", "effect": 1}])
+
     def test_catalyst_failure_never_marks_a_ticker_failed(self):
         """A dead Fed page or EDGAR timeout must not block or poison the digest."""
         saved = w.fetch_url
