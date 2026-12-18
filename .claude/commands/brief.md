@@ -145,6 +145,7 @@ Scanned N | with news M | material K | drift flags J | topics T | errors E
 
 **Macro:** driver — status (↑ changed today from X) · one line per driver that changed
 **Sector pressure:** most-helped and most-hurt sectors from `sector_pressure` (score, drivers)
+**Where it lands:** the 3 most-hurt and most-helped theme layers from `layer_pressure` (e.g. AI Buildout L10 −4)
 
 | Ticker | Verdict | Item | Action |
 |--------|---------|------|--------|

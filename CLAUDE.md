@@ -19,6 +19,7 @@ Investing/
       Monitor Registry.yaml        ← master ticker index (machine-readable YAML)
       Topics.yaml                  ← theme registry (news themes, not tickers)
       Macro Drivers.yaml           ← market-wide forces, rated by /brief (top of the funnel)
+      Theme Map.yaml               ← each theme layer → sectors + direct drivers (funnel step 2)
       Sentiment Index.md           ← aggregated sentiment tracking
       Watchlist.md                 ← core holdings + speculative + compounders
       AI Buildout Stack.md         ← canonical 12-layer taxonomy + dashboard JSON
@@ -169,7 +170,7 @@ costs a research pass, and only names that survive both get three-layer files.
 ### Macro Drivers — the top of a top-down funnel
 
 The wiki is moving to a top-down read: **macro → sector → theme → technology → company**.
-Step 1 of that build is live; the levels below macro are linked in later steps.
+Steps 1 (macro → sector) and 2 (sector → theme layer) are live; companies are linked in step 3.
 
 `Investing/Wiki/Reference/Macro Drivers.yaml` holds 8 market-wide forces (rates, inflation,
 growth, the dollar, oil, trade, US–China tech controls, Big Tech AI spending). They are **not**
@@ -186,6 +187,19 @@ means the effect runs the other way for it (cheap oil helps airlines, hurts prod
 - The dashboard's **Macro** tab renders both: a sector pressure chart and one card per driver.
   Pressure is direction, not a forecast. Changing the `macro` / `sector_pressure` schema in the
   fetcher without updating `renderMacroTab` in `index.html` makes the tab go blank, not error.
+
+**Step 2 — theme layers.** `Investing/Wiki/Reference/Theme Map.yaml` maps every layer and rail
+of the dashboard's three stacks (AI Buildout, Robotics, Healthcare) to its sectors and to any
+driver that hits it directly (`-` = inverted, e.g. export controls help non-Chinese miners).
+The fetcher writes `layer_pressure[theme][layer]` = average of the layer's sector scores + its
+direct driver effects, on every fetch and every `--sync-macro`. The stack map tints each layer
+(red/green edge, a `macro ±N` pill, a "why" line) and the Macro tab lists the most-hurt and
+most-helped layers. A `note:` marks a debatable mapping (⚑ on the map). The tests fail if a
+theme or layer in the map is missing from the `STACKS` registry in `index.html`, or vice versa.
+
+**Pushing to `master` does not deploy the page.** GitHub Pages serves the `gh-pages` branch;
+the digest (ratings, pressure) updates live from `master`, but any `index.html` change goes
+live only after `/dashboard` copies it to `gh-pages`.
 
 ### Topics — theme coverage alongside tickers
 

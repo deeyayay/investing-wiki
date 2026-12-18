@@ -2048,5 +2048,550 @@
     }
    ]
   }
+ },
+ "layer_pressure": {
+  "ai-buildout": {
+   "01": {
+    "name": "Application",
+    "score": -2.0,
+    "sector_part": -2.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     },
+     {
+      "name": "Communication Services",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "02": {
+    "name": "AI Model",
+    "score": -2.0,
+    "sector_part": -2.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     },
+     {
+      "name": "Communication Services",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": "Most model labs are private; the listed exposure sits inside hyperscalers and Big Tech."
+   },
+   "03": {
+    "name": "Software Infrastructure",
+    "score": -3.0,
+    "sector_part": -3.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "04": {
+    "name": "Cloud Infrastructure",
+    "score": -2.0,
+    "sector_part": -2.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     },
+     {
+      "name": "Communication Services",
+      "score": -1
+     },
+     {
+      "name": "Real Estate",
+      "score": -2
+     }
+    ],
+    "drivers": [],
+    "note": "Hyperscalers are the AI spenders, so AI spending is their own buildout; neoclouds and colocation REITs are its direct beneficiaries."
+   },
+   "05": {
+    "name": "Compute Hardware",
+    "score": -4.0,
+    "sector_part": -3.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "06": {
+    "name": "Memory",
+    "score": -4.0,
+    "sector_part": -3.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "07": {
+    "name": "Interconnect",
+    "score": -3.0,
+    "sector_part": -3.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "08": {
+    "name": "Advanced Packaging",
+    "score": -3.0,
+    "sector_part": -3.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "09": {
+    "name": "Semiconductor Foundry",
+    "score": -4.0,
+    "sector_part": -3.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "10": {
+    "name": "Semiconductor Equipment",
+    "score": -4.0,
+    "sector_part": -3.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "11": {
+    "name": "Semiconductor Materials",
+    "score": -2.0,
+    "sector_part": -1.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Materials",
+      "score": 1
+     },
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "12": {
+    "name": "Critical Minerals & Raw Elements",
+    "score": 2.0,
+    "sector_part": 1.0,
+    "driver_part": 1,
+    "sectors": [
+     {
+      "name": "Materials",
+      "score": 1
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": 1
+     }
+    ],
+    "note": "Inverted on purpose: tighter US-China controls (incl. China's own mineral export bans) push buyers toward non-Chinese miners."
+   },
+   "power": {
+    "name": "Power Infrastructure",
+    "score": -1.0,
+    "sector_part": -1.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Utilities",
+      "score": -1
+     },
+     {
+      "name": "Industrials",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "space": {
+    "name": "Space & Comms",
+    "score": -1.0,
+    "sector_part": -1.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Industrials",
+      "score": -1
+     },
+     {
+      "name": "Communication Services",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "thermal": {
+    "name": "Thermal Management",
+    "score": -1.0,
+    "sector_part": -1.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Industrials",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "security": {
+    "name": "Security",
+    "score": -3.0,
+    "sector_part": -3.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "edge": {
+    "name": "Edge & Physical AI",
+    "score": -2.0,
+    "sector_part": -2.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     },
+     {
+      "name": "Industrials",
+      "score": -1
+     },
+     {
+      "name": "Consumer Discretionary",
+      "score": -2
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   }
+  },
+  "robotics": {
+   "01": {
+    "name": "AI Brains",
+    "score": -3.0,
+    "sector_part": -3.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "02": {
+    "name": "Sensors & Perception",
+    "score": -2.5,
+    "sector_part": -2.5,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     },
+     {
+      "name": "Consumer Discretionary",
+      "score": -2
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "03": {
+    "name": "Edge AI Inference",
+    "score": -4.0,
+    "sector_part": -3.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "04": {
+    "name": "Motors & Motion",
+    "score": -1.0,
+    "sector_part": -1.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Industrials",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "05": {
+    "name": "Joints & Precision Motion",
+    "score": -1.0,
+    "sector_part": -1.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Industrials",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": "Precision reducers and bearings are dominated by Japanese and Chinese suppliers, so tariffs bite here first."
+   },
+   "06": {
+    "name": "Power Electronics & Control",
+    "score": -2.0,
+    "sector_part": -2.0,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     },
+     {
+      "name": "Industrials",
+      "score": -1
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   },
+   "07": {
+    "name": "Energy & Rare Earth Materials",
+    "score": 2.0,
+    "sector_part": 1.0,
+    "driver_part": 1,
+    "sectors": [
+     {
+      "name": "Materials",
+      "score": 1
+     }
+    ],
+    "drivers": [
+     {
+      "id": "china-tech",
+      "effect": 1
+     }
+    ],
+    "note": "Inverted on purpose: China's rare-earth export controls are a headwind for magnet users but a tailwind for non-Chinese producers."
+   }
+  },
+  "healthcare": {
+   "01": {
+    "name": "Therapeutic Applications",
+    "score": -1.0,
+    "sector_part": 0.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Health Care",
+      "score": 0
+     }
+    ],
+    "drivers": [
+     {
+      "id": "rates",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "02": {
+    "name": "Molecular Design & Simulation",
+    "score": -2.5,
+    "sector_part": -1.5,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Health Care",
+      "score": 0
+     },
+     {
+      "name": "Information Technology",
+      "score": -3
+     }
+    ],
+    "drivers": [
+     {
+      "id": "rates",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "03": {
+    "name": "Clinical Trial AI",
+    "score": -1.0,
+    "sector_part": 0.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Health Care",
+      "score": 0
+     }
+    ],
+    "drivers": [
+     {
+      "id": "rates",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "04": {
+    "name": "Lab Automation & Instruments",
+    "score": -1.0,
+    "sector_part": 0.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Health Care",
+      "score": 0
+     }
+    ],
+    "drivers": [
+     {
+      "id": "dollar",
+      "effect": -1
+     }
+    ],
+    "note": "Instrument makers are global exporters: a strong dollar and tariffs hit them more than drug developers."
+   },
+   "05": {
+    "name": "Genomics & Sequencing",
+    "score": -1.0,
+    "sector_part": 0.0,
+    "driver_part": -1,
+    "sectors": [
+     {
+      "name": "Health Care",
+      "score": 0
+     }
+    ],
+    "drivers": [
+     {
+      "id": "rates",
+      "effect": -1
+     }
+    ],
+    "note": ""
+   },
+   "06": {
+    "name": "Compute & Data Infrastructure",
+    "score": -1.5,
+    "sector_part": -1.5,
+    "driver_part": 0,
+    "sectors": [
+     {
+      "name": "Information Technology",
+      "score": -3
+     },
+     {
+      "name": "Health Care",
+      "score": 0
+     }
+    ],
+    "drivers": [],
+    "note": ""
+   }
+  }
  }
 }

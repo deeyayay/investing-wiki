@@ -1,0 +1,225 @@
+# Theme Map — step 2 of the top-down funnel.
+#
+#   Macro  →  Sector  →  THEME LAYER  →  Technology  →  Company
+#
+# Links each layer of each theme (the stacks on the dashboard's Stocks tab) to
+# the market sectors it belongs to and to any macro driver that hits it more
+# precisely than its sector does. The fetcher turns these links into a pressure
+# score per layer (zero model tokens), so the stack map can show which layers
+# the macro backdrop is currently helping or hurting.
+#
+# Score for a layer =
+#     average of its sectors' scores (from sector_pressure)
+#   + the effect of each direct driver (+1 tailwind / −1 headwind, sign flipped
+#     for a "-"-prefixed driver)
+# A direct driver can therefore count twice — once through its sector, once
+# directly. That is deliberate: it is listed because it hits this layer harder
+# than the rest of the sector.
+#
+# Fields (one line each — regex-parsed, stdlib only)
+#   theme     stack key on the dashboard: ai-buildout | robotics | healthcare
+#   layer     two-digit layer number ("05"), or a rail id (power, space,
+#             thermal, security, edge) for the AI Buildout rails
+#   name      display name (must match the dashboard)
+#   sectors   1–3 of the 11 market sectors in Macro Drivers.yaml
+#   drivers   macro driver ids that hit this layer directly; "-" = inverted
+#   note      why a mapping is debatable. Present = flagged as contested.
+#
+# Keep in step with the STACKS registry in Investing/Output/Dashboard/index.html;
+# scripts/test_watchlist_fetch.py fails if a theme or layer here is missing there.
+
+last_updated: "2026-12-17"
+
+layers:
+  # ── AI Buildout — 12 layers ───────────────────────────────────────────────
+  - theme: ai-buildout
+    layer: "01"
+    name: "Application"
+    sectors: [Information Technology, Communication Services]
+    drivers: []
+
+  - theme: ai-buildout
+    layer: "02"
+    name: "AI Model"
+    sectors: [Information Technology, Communication Services]
+    drivers: []
+    note: "Most model labs are private; the listed exposure sits inside hyperscalers and Big Tech."
+
+  - theme: ai-buildout
+    layer: "03"
+    name: "Software Infrastructure"
+    sectors: [Information Technology]
+    drivers: []
+
+  - theme: ai-buildout
+    layer: "04"
+    name: "Cloud Infrastructure"
+    sectors: [Information Technology, Communication Services, Real Estate]
+    drivers: [ai-capex]
+    note: "Hyperscalers are the AI spenders, so AI spending is their own buildout; neoclouds and colocation REITs are its direct beneficiaries."
+
+  - theme: ai-buildout
+    layer: "05"
+    name: "Compute Hardware"
+    sectors: [Information Technology]
+    drivers: [ai-capex, china-tech]
+
+  - theme: ai-buildout
+    layer: "06"
+    name: "Memory"
+    sectors: [Information Technology]
+    drivers: [ai-capex, china-tech]
+
+  - theme: ai-buildout
+    layer: "07"
+    name: "Interconnect"
+    sectors: [Information Technology]
+    drivers: [ai-capex]
+
+  - theme: ai-buildout
+    layer: "08"
+    name: "Advanced Packaging"
+    sectors: [Information Technology]
+    drivers: [ai-capex, trade]
+
+  - theme: ai-buildout
+    layer: "09"
+    name: "Semiconductor Foundry"
+    sectors: [Information Technology]
+    drivers: [china-tech, trade]
+
+  - theme: ai-buildout
+    layer: "10"
+    name: "Semiconductor Equipment"
+    sectors: [Information Technology]
+    drivers: [china-tech]
+
+  - theme: ai-buildout
+    layer: "11"
+    name: "Semiconductor Materials"
+    sectors: [Materials, Information Technology]
+    drivers: [china-tech]
+
+  - theme: ai-buildout
+    layer: "12"
+    name: "Critical Minerals & Raw Elements"
+    sectors: [Materials]
+    drivers: [-china-tech]
+    note: "Inverted on purpose: tighter US-China controls (incl. China's own mineral export bans) push buyers toward non-Chinese miners."
+
+  # ── AI Buildout — rails and deployment surface ───────────────────────────
+  - theme: ai-buildout
+    layer: power
+    name: "Power Infrastructure"
+    sectors: [Utilities, Industrials]
+    drivers: [ai-capex]
+
+  - theme: ai-buildout
+    layer: space
+    name: "Space & Comms"
+    sectors: [Industrials, Communication Services]
+    drivers: []
+
+  - theme: ai-buildout
+    layer: thermal
+    name: "Thermal Management"
+    sectors: [Industrials]
+    drivers: [ai-capex]
+
+  - theme: ai-buildout
+    layer: security
+    name: "Security"
+    sectors: [Information Technology]
+    drivers: []
+
+  - theme: ai-buildout
+    layer: edge
+    name: "Edge & Physical AI"
+    sectors: [Information Technology, Industrials, Consumer Discretionary]
+    drivers: [trade]
+
+  # ── Robotics — 7 layers ──────────────────────────────────────────────────
+  - theme: robotics
+    layer: "01"
+    name: "AI Brains"
+    sectors: [Information Technology]
+    drivers: [ai-capex]
+
+  - theme: robotics
+    layer: "02"
+    name: "Sensors & Perception"
+    sectors: [Information Technology, Consumer Discretionary]
+    drivers: [trade]
+
+  - theme: robotics
+    layer: "03"
+    name: "Edge AI Inference"
+    sectors: [Information Technology]
+    drivers: [china-tech]
+
+  - theme: robotics
+    layer: "04"
+    name: "Motors & Motion"
+    sectors: [Industrials]
+    drivers: [trade]
+
+  - theme: robotics
+    layer: "05"
+    name: "Joints & Precision Motion"
+    sectors: [Industrials]
+    drivers: [trade]
+    note: "Precision reducers and bearings are dominated by Japanese and Chinese suppliers, so tariffs bite here first."
+
+  - theme: robotics
+    layer: "06"
+    name: "Power Electronics & Control"
+    sectors: [Information Technology, Industrials]
+    drivers: [trade]
+
+  - theme: robotics
+    layer: "07"
+    name: "Energy & Rare Earth Materials"
+    sectors: [Materials]
+    drivers: [-china-tech]
+    note: "Inverted on purpose: China's rare-earth export controls are a headwind for magnet users but a tailwind for non-Chinese producers."
+
+  # ── Healthcare & Drug Discovery — 6 layers ───────────────────────────────
+  # Health Care has no macro driver of its own in step 1, so interest rates are
+  # mapped directly here: early-stage biotech is among the most rate-sensitive
+  # corners of the market.
+  - theme: healthcare
+    layer: "01"
+    name: "Therapeutic Applications"
+    sectors: [Health Care]
+    drivers: [rates]
+
+  - theme: healthcare
+    layer: "02"
+    name: "Molecular Design & Simulation"
+    sectors: [Health Care, Information Technology]
+    drivers: [rates]
+
+  - theme: healthcare
+    layer: "03"
+    name: "Clinical Trial AI"
+    sectors: [Health Care]
+    drivers: [rates]
+
+  - theme: healthcare
+    layer: "04"
+    name: "Lab Automation & Instruments"
+    sectors: [Health Care]
+    drivers: [dollar, trade]
+    note: "Instrument makers are global exporters: a strong dollar and tariffs hit them more than drug developers."
+
+  - theme: healthcare
+    layer: "05"
+    name: "Genomics & Sequencing"
+    sectors: [Health Care]
+    drivers: [rates]
+
+  - theme: healthcare
+    layer: "06"
+    name: "Compute & Data Infrastructure"
+    sectors: [Information Technology, Health Care]
+    drivers: [ai-capex]

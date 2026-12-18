@@ -353,6 +353,59 @@ class GuardTests(unittest.TestCase):
         self.assertTrue(any(m["headlines"] for m in digest["macro"]))
         self.assertEqual(sorted(digest["sector_pressure"]), sorted(w.SECTORS))
 
+    # ---- theme map (step 2) -----------------------------------------------
+
+    def test_theme_map_uses_real_sectors_and_drivers(self):
+        rows = w.parse_theme_map(w.THEME_MAP)
+        self.assertTrue(rows, "Theme Map.yaml parsed to nothing")
+        driver_ids = {d["id"] for d in w.parse_macro(w.MACRO)}
+        for r in rows:
+            where = "%s/%s" % (r["theme"], r["layer"])
+            self.assertTrue(r["sectors"], "%s maps to no sector" % where)
+            for s in r["sectors"]:
+                self.assertIn(s, w.SECTORS, "%s names unknown sector %r" % (where, s))
+            for d in r["drivers"]:
+                self.assertIn(d.lstrip("-"), driver_ids,
+                              "%s names unknown driver %r" % (where, d))
+
+    def test_theme_map_matches_dashboard_stacks(self):
+        """A layer missing from the dashboard (or vice versa) renders no tint,
+        silently — the same failure mode as a digest-schema drift."""
+        html_path = os.path.join(w.REPO_ROOT, "Investing", "Output", "Dashboard", "index.html")
+        with open(html_path, encoding="utf-8") as f:
+            html = f.read()
+        import re
+        stacks = {}
+        keys = [(m.group(1), m.start()) for m in re.finditer(r'^"([a-z-]+)":\{"label"', html, re.M)]
+        for i, (key, start) in enumerate(keys):
+            end = keys[i + 1][1] if i + 1 < len(keys) else len(html)
+            body = html[start:end]
+            layers = set(re.findall(r'\{"num":"(\d+)","name"', body))
+            rails = set(re.findall(r'\{"id":"([a-z]+)","side"', body))
+            stacks[key] = layers | rails
+        mapped = {}
+        for r in w.parse_theme_map(w.THEME_MAP):
+            self.assertIn(r["theme"], stacks, "theme %r is not a dashboard stack" % r["theme"])
+            self.assertIn(r["layer"], stacks[r["theme"]],
+                          "%s/%s is not on the dashboard" % (r["theme"], r["layer"]))
+            mapped.setdefault(r["theme"], set()).add(r["layer"])
+        for key, layers in stacks.items():
+            self.assertEqual(layers - mapped.get(key, set()), set(),
+                             "stack %s has layers with no theme mapping" % key)
+
+    def test_layer_pressure_combines_sector_mean_and_direct_drivers(self):
+        drivers = [{"id": "china-tech", "status": "headwind", "sectors": ["Information Technology"]},
+                   {"id": "rates", "status": "tailwind", "sectors": ["Materials"]}]
+        rows = [{"theme": "t", "layer": "10", "sectors": ["Information Technology"],
+                 "drivers": ["china-tech"]},
+                {"theme": "t", "layer": "12", "sectors": ["Materials", "Information Technology"],
+                 "drivers": ["-china-tech"]}]
+        lp = w.layer_pressure(rows, drivers)["t"]
+        self.assertEqual(lp["10"]["score"], -2, "IT −1 plus a direct headwind")
+        self.assertEqual(lp["12"]["sector_part"], 0.0, "mean of Materials +1 and IT −1")
+        self.assertEqual(lp["12"]["score"], 1, "an inverted direct headwind must help")
+        self.assertEqual(lp["12"]["drivers"], [{"id": "china-tech", "effect": 1}])
+
     def test_sync_macro_updates_ratings_and_keeps_headlines(self):
         yaml_path = os.path.join(self.tmp, "macro.yaml")
         with open(yaml_path, "w", encoding="utf-8") as f:

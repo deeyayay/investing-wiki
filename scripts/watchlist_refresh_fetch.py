@@ -65,6 +65,7 @@ REGISTRY = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Monitor Re
 WATCHLIST = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Watchlist.md")
 TOPICS = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Topics.yaml")
 MACRO = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Macro Drivers.yaml")
+THEME_MAP = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Theme Map.yaml")
 # The 11 standard market sectors. Macro drivers push on these, not on the AI
 # stack's layers, so the top of the funnel works for any stock.
 SECTORS = [
@@ -337,6 +338,69 @@ def sector_pressure(drivers):
     return out
 
 
+def parse_theme_map(path):
+    """Parse Theme Map.yaml — a flat list of {theme, layer, name, sectors,
+    drivers, note} mappings, same regex style as the other registries."""
+    if not os.path.exists(path):
+        return []
+    rows, current = [], None
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            m = re.match(r"^  - theme:\s*(\S+)", line)
+            if m:
+                current = {"theme": m.group(1), "sectors": [], "drivers": []}
+                rows.append(current)
+                continue
+            if current is None:
+                continue
+            m = re.match(r"^    (layer|name|note):\s*(.*)$", line)
+            if m:
+                current[m.group(1)] = unquote(m.group(2).strip())
+                continue
+            m = re.match(r"^    (sectors|drivers):\s*\[(.*)\]", line)
+            if m:
+                current[m.group(1)] = [
+                    s.strip().strip('"\'') for s in m.group(2).split(",") if s.strip()]
+    return [r for r in rows if r.get("layer")]
+
+
+def layer_pressure(theme_rows, drivers, pressure=None):
+    """Step 2 of the funnel: push sector pressure down onto each theme layer.
+
+    score = mean of the layer's sector scores + each direct driver's effect.
+    Returns {theme: {layer: {...}}} with both parts and their sources, so the
+    dashboard can say WHY a layer is red rather than just that it is.
+    """
+    pressure = pressure if pressure is not None else sector_pressure(drivers)
+    status = {d["id"]: MACRO_STATUS_SCORE.get(d.get("status", "unrated"), 0) for d in drivers}
+    out = {}
+    for r in theme_rows:
+        secs = [s for s in r.get("sectors", []) if s in pressure]
+        sector_scores = [{"name": s, "score": pressure[s]["score"]} for s in secs]
+        sector_part = (sum(x["score"] for x in sector_scores) / len(sector_scores)
+                       if sector_scores else 0.0)
+        direct = []
+        for raw in r.get("drivers", []):
+            inverted = raw.startswith("-")
+            did = raw.lstrip("-").strip()
+            base = status.get(did, 0)
+            effect = -base if inverted else base
+            if effect:
+                direct.append({"id": did, "effect": effect})
+        driver_part = sum(x["effect"] for x in direct)
+        out.setdefault(r["theme"], {})[r["layer"]] = {
+            "name": r.get("name", r["layer"]),
+            "score": round(sector_part + driver_part, 1),
+            "sector_part": round(sector_part, 1),
+            "driver_part": driver_part,
+            "sectors": sector_scores,
+            "drivers": direct,
+            "note": r.get("note", ""),
+        }
+    return out
+
+
 def macro_block(drivers, headlines_by_id=None):
     """Every driver, rated or not, for the digest — the dashboard shows the
     whole backdrop, not just the drivers that happened to have news today."""
@@ -368,6 +432,8 @@ def sync_macro(digest_path, macro_path=None):
     old = {m["id"]: m.get("headlines", []) for m in digest.get("macro", [])}
     digest["macro"] = macro_block(drivers, old)
     digest["sector_pressure"] = sector_pressure(drivers)
+    digest["layer_pressure"] = layer_pressure(
+        parse_theme_map(THEME_MAP), drivers, digest["sector_pressure"])
     with open(digest_path, "w", encoding="utf-8") as f:
         json.dump(digest, f, indent=1, ensure_ascii=False)
     rated = sum(1 for d in drivers if d["status"] != "unrated")
@@ -945,6 +1011,10 @@ def main(argv=None):
         "macro_stats": macro_stats,
         "macro": macro_block(macro_drivers, macro_hits),
         "sector_pressure": sector_pressure(macro_drivers),
+        # Step 2 of the funnel: the same pressure pushed down onto each layer
+        # of each theme stack (Theme Map.yaml). Empty when --no-macro.
+        "layer_pressure": (layer_pressure(parse_theme_map(THEME_MAP), macro_drivers)
+                           if macro_drivers else {}),
     }
 
     # A broken run produces a well-formed digest with zero headlines, which is
