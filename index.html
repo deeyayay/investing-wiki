@@ -126,6 +126,11 @@ a.co-ticker:hover{color:var(--d3);text-decoration:underline}
 @media(max-width:600px){#search-wrap{order:3;flex:0 0 100%}#hdr{flex-wrap:wrap;padding:10px 16px;row-gap:8px}}
 /* Tab navigation */
 #tab-nav{display:flex;gap:2px;padding:0 24px;background:var(--bg2);border-bottom:1px solid var(--border)}
+/* Seven tabs no longer fit a phone: the bar scrolls on its own instead of the page. */
+#tab-nav{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#tab-nav::-webkit-scrollbar{display:none}
+.tab-btn{flex-shrink:0;white-space:nowrap}
+@media(max-width:600px){#tab-nav{padding:0 8px}.tab-btn{padding:10px 11px}}
 .tab-btn{background:none;border:none;border-bottom:2px solid transparent;padding:10px 16px;font:13px/1 system-ui,sans-serif;color:var(--muted);cursor:pointer;transition:color .15s,border-color .15s;margin-bottom:-1px;border-radius:0}
 .tab-btn:hover{color:var(--text)}
 .tab-btn.active{color:var(--text);border-bottom-color:var(--text);font-weight:600}
@@ -425,6 +430,16 @@ a.wl-ticker:hover{text-decoration:underline}
 .fc-layer-row{display:flex;gap:8px;align-items:center;font-size:13px;padding:3px 0}
 .fc-layer-row .fc-tk{font-size:13px;min-width:62px}
 .fc-layer-row .fc-next{margin-left:auto;font-size:11px;color:var(--muted)}
+@media(max-width:600px){
+  #focus{padding:16px}
+  .fc-row{grid-template-columns:34px 1fr auto;row-gap:4px}
+  .fc-row>div:nth-child(3){grid-column:2 / 4;grid-row:2}
+  .fc-row>div:nth-child(4){grid-column:3;grid-row:1}
+  .fc-ev{grid-template-columns:74px 1fr}
+  .fc-ev .fc-tag{grid-column:2;text-align:left;white-space:normal}
+  .fc-layers{grid-template-columns:1fr}
+  .mm-row{grid-template-columns:1fr;gap:2px}
+}
 .wl-pillars{margin-top:4px}
 .wl-pillar{display:grid;grid-template-columns:12px 1fr;gap:8px;font-size:12px;line-height:1.45;padding:3px 0}
 .wl-pillar .pl-dot{margin-top:4px}
@@ -448,6 +463,25 @@ a.wl-ticker:hover{text-decoration:underline}
 .mc-land-val.pos{color:oklch(45% .13 150)}.mc-land-val.neg{color:oklch(48% .17 27)}
 .mc-land-name{font-size:13px}
 .mc-land-theme{font-size:10px;color:var(--muted);margin-left:auto;white-space:nowrap}
+.dd-step{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:14px 0 6px}
+.dd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.dd-chip{font:inherit;font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--border);background:var(--bg2);color:var(--text);cursor:pointer;border-left-width:3px}
+.dd-chip:hover{border-color:var(--muted)}
+.dd-chip.sel{background:var(--text);color:var(--bg);border-color:var(--text)}
+.dd-chip.tailwind{border-left-color:oklch(62% .14 150)}.dd-chip.headwind{border-left-color:oklch(60% .17 27)}
+.dd-chip .dd-n{font-family:monospace;font-weight:700;margin-left:5px}
+.dd-chip .dd-n.pos{color:oklch(45% .13 150)}.dd-chip .dd-n.neg{color:oklch(48% .17 27)}
+.dd-chip.sel .dd-n{color:inherit}
+.dd-crumb{font-size:13px;margin:16px 0 4px;line-height:1.6}
+.dd-crumb a{color:var(--muted)}
+.dd-sum{font-size:13px;line-height:1.55;margin:4px 0 12px}
+.dd-contrib{font-size:11px;color:var(--muted);margin:-2px 0 6px;line-height:1.45}
+.dd-none{font-size:12px;color:var(--muted);font-style:italic}
+.dd-also{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.6}
+.mm-flag{color:oklch(55% .15 62);font-size:12px;cursor:help;margin-left:2px}
+.mm-row{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--border);align-items:baseline}
+.mm-text{font-size:13px;line-height:1.45}
+.mm-hint{font-size:11px;color:var(--muted);margin-top:2px}
 @media(max-width:600px){#macro{padding:16px}.mc-press{grid-template-columns:120px 1fr 34px}.mc-press-name{font-size:12px}}
 /* ── Stocks tab ── */
 #stocks{padding:40px 32px;max-width:1100px;margin:0 auto}
@@ -1376,7 +1410,12 @@ function rawGithubUrl(sName,ticker,legacy,folderPath){const folder=folderPath?fo
 const VIEWS=["stocks","l0","l1","l2","l3","tech-races","tech-race-detail","watchlist","news","macro","focus"];
 function showView(id,tab){
   VIEWS.forEach(v=>{document.getElementById(v).hidden=v!==id;});
-  if(tab)document.querySelectorAll(".tab-btn").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));
+  if(tab)document.querySelectorAll(".tab-btn").forEach(b=>{b.classList.toggle("active",b.dataset.tab===tab);
+    const nav=b.parentElement;
+    if(b.dataset.tab===tab&&nav&&nav.scrollWidth>nav.clientWidth){
+      const l=b.offsetLeft-nav.offsetLeft, r=l+b.offsetWidth;
+      if(l<nav.scrollLeft)nav.scrollLeft=l-8;else if(r>nav.scrollLeft+nav.clientWidth)nav.scrollLeft=r-nav.clientWidth+8;
+    }});
   window.scrollTo(0,0);
 }
 // The stack map (l0–l2) and stock pages (l3) live under the Stocks tab.
@@ -3493,6 +3532,9 @@ function renderMacroTab(digest){
     html+='<div class="mc-banner">None of the drivers has been rated yet, so every sector reads zero. '
       +'Each <code>/brief</code> rates the drivers that were in the news as a tailwind, headwind or neutral, and the sector chart fills in from there.</div>';
   }
+  html+='<div class="mc-sec-h">Drill down</div>'
+    +'<div class="nw-sub">Follow one force all the way down: pick a driver (or a sector) to see which sectors it pushes on, '
+    +'which theme layers that lands on, and how the companies you watch in those layers are holding up.</div><div id="mc-drill"></div>';
   // Sector pressure — diverging bars, most helped at the top.
   const sp=(digest.sector_pressure)||{};
   const labelOf={};drivers.forEach(d=>{labelOf[d.id]=d.label;});
@@ -3560,6 +3602,105 @@ function renderMacroTab(digest){
     }).join('')
     +'</div>';
   el.innerHTML=html;
+  renderDrill();
+}
+
+// ── Drill-down (step 4): driver → sectors → layers → companies ──────────────
+// Reads `macro`, `sector_pressure`, `layer_pressure` (incl. `links`) and
+// `attention` (incl. `mismatches`). Pure arithmetic on the digest — the same
+// decomposition the fetcher uses for layer pressure, split out per driver.
+const _dd={driver:null,sector:null};
+const _DD_SCORE={tailwind:1,headwind:-1};
+function ddPick(kind,val){
+  if(kind==='driver'){_dd.driver=(_dd.driver===val?null:val);_dd.sector=null;}
+  else if(kind==='sector')_dd.sector=(_dd.sector===val?null:val);
+  else{_dd.driver=null;_dd.sector=null;}
+  renderDrill();
+  const el=document.getElementById('mc-drill');if(el)el.scrollIntoView({block:'nearest'});
+}
+function _ddSign(d,sector){
+  for(const raw of d.sectors||[]){
+    const inv=raw.startsWith('-');if(raw.replace(/^-/,'').trim()===sector)return inv?-1:1;
+  }
+  return 0;
+}
+const MM_SHORT={drift_vs_pillars:'drift vs pillars',pillars_vs_drift:'pillars vs drift',
+  against_macro:'holding vs macro',company_specific:'own problem',peer_laggard:'lags its layer'};
+function _mmFlag(r){
+  const m=(r&&r.mismatches)||[];
+  return m.length?'<span class="mm-flag" title="'+_lpAttr(m.map(x=>x.text).join(' · '))+'">⚑</span>':'';
+}
+function renderDrill(){
+  const el=document.getElementById('mc-drill');
+  const dg=_wlRefresh;
+  if(!el||!dg)return;
+  const drivers=dg.macro||[], sp=dg.sector_pressure||{}, lp=dg.layer_pressure||{};
+  const att=dg.attention||[], pi=dg.pillar_index||{};
+  const D=drivers.find(x=>x.id===_dd.driver)||null;
+  const st=D?(_DD_SCORE[D.status]||0):0;
+  let h='<div class="dd-step">1 · Pick a driver</div><div class="dd-chips">'
+    +drivers.map(d=>'<button class="dd-chip '+esc(d.status)+(D&&D.id===d.id?' sel':'')+'" onclick="ddPick(\'driver\',\''+_q(d.id)+'\')" title="'
+      +_lpAttr((MC_STATUS_TEXT[d.status]||d.status)+(d.note?' — '+d.note:''))+'">'+esc(d.label)+'</button>').join('')+'</div>';
+  // Step 2 — sectors: the driver's own list, or every sector by pressure.
+  const secs=D?(D.sectors||[]).map(raw=>{const n=raw.replace(/^-/,'').trim();const sg=raw.startsWith('-')?-1:1;return {name:n,val:sg*st,sign:sg};})
+    :Object.keys(sp).map(n=>({name:n,val:sp[n].score||0})).sort((a,b)=>a.val-b.val||a.name.localeCompare(b.name));
+  h+='<div class="dd-step">2 · '+(D?'Sectors it pushes on':'…or start from a sector')+'</div><div class="dd-chips">'
+    +secs.map(x=>'<button class="dd-chip'+(_dd.sector===x.name?' sel':'')+'" onclick="ddPick(\'sector\',\''+_q(x.name)+'\')"'
+      +(D&&x.sign<0?' title="This driver pushes the opposite way on this sector"':'')+'>'+(D&&x.sign<0?'⇄ ':'')+esc(x.name)
+      +(x.val||!D?'<span class="dd-n '+_lpCls(x.val)+'">'+_lpFmt(x.val)+'</span>':'')+'</button>').join('')+'</div>';
+  if(!D&&!_dd.sector){el.innerHTML=h;return;}
+  // Step 3 — layers hit, with this driver's share of each layer's score.
+  const byLayer={};att.forEach(r=>{if(r.theme&&r.layer)(byLayer[r.theme+'|'+r.layer]=byLayer[r.theme+'|'+r.layer]||[]).push(r);});
+  const hits=[];
+  Object.entries(lp).forEach(([theme,layers])=>{
+    if(!STACKS[theme])return;
+    Object.entries(layers).forEach(([key,p])=>{
+      const names=(p.sectors||[]).map(x=>x.name);
+      if(_dd.sector&&!names.includes(_dd.sector))return;
+      let exp=0,via=[],direct=0;
+      if(D){
+        names.forEach(n=>{const sg=_ddSign(D,n);if(sg){exp+=sg/names.length;via.push((sg<0?'⇄ ':'')+n);}});
+        (p.links||[]).forEach(raw=>{if(raw.replace(/^-/,'')===D.id){direct=raw.startsWith('-')?-1:1;exp+=direct;}});
+        if(!exp&&!via.length&&!direct)return;
+      }
+      hits.push({theme,key,p,exp:Math.round(exp*10)/10,contrib:Math.round(exp*st*10)/10,via,direct,rows:byLayer[theme+'|'+key]||[]});
+    });
+  });
+  hits.sort((a,b)=>D?(a.contrib-b.contrib||Math.abs(b.exp)-Math.abs(a.exp)):(a.p.score-b.p.score));
+  const crumb=['<a href="#" onclick="ddPick(\'clear\');return false">Macro</a>'];
+  if(D)crumb.push('<strong>'+esc(D.label)+'</strong> <span class="mc-status '+esc(D.status)+'">'+esc(MC_STATUS_TEXT[D.status]||D.status)+'</span>');
+  if(_dd.sector)crumb.push('<strong>'+esc(_dd.sector)+'</strong>');
+  h+='<div class="dd-crumb">'+crumb.join(' › ')+'</div>';
+  const withNames=hits.filter(x=>x.rows.length), empty=hits.filter(x=>!x.rows.length);
+  const nNames=withNames.reduce((a,x)=>a+x.rows.length,0);
+  let sum;
+  if(D&&!st)sum='Not rated yet, so it adds nothing to any score — but '+hits.length+' layer'+(hits.length===1?'':'s')+' holding '+nNames+' of your names are exposed to it.';
+  else if(D){
+    const hurt=withNames.filter(x=>x.contrib<0), help=withNames.filter(x=>x.contrib>0);
+    const nm=a=>a.reduce((n,x)=>n+x.rows.length,0);
+    sum='Right now this '+(st>0?'helps':'hurts')+' '+(st>0?help:hurt).length+' layer'+((st>0?help:hurt).length===1?'':'s')
+      +' holding '+nm(st>0?help:hurt)+' of your names'
+      +((st>0?hurt:help).length?' and '+(st>0?'hurts':'helps')+' '+(st>0?hurt:help).length+' ('+nm(st>0?hurt:help)+' names) where it runs the other way':'')+'.';
+  } else sum=hits.length+' layer'+(hits.length===1?'':'s')+' sit in '+esc(_dd.sector)+', holding '+nNames+' of your names.';
+  h+='<div class="dd-sum">'+esc(sum)+'</div><div class="dd-step">3 · Layers it lands on, and 4 · your companies there</div>';
+  h+='<div class="fc-layers">'+withNames.map(x=>{
+    const contrib=D?(st?'This driver: '+_lpFmt(x.contrib)+' of the layer’s '+_lpFmt(x.p.score):'Exposed (unrated)')
+      +' — '+(x.via.length?'via '+x.via.join(', '):'')+(x.direct?(x.via.length?' + ':'')+'hits it directly'+(x.direct<0?' (inverted)':''):''):_lpWhy(x.p);
+    const rows=x.rows.slice().sort((a,b)=>(b.health==null?-9:b.health)-(a.health==null?-9:a.health)).map(r=>
+      '<div class="fc-layer-row">'+_fcTk(r.ticker)+_plDots(pi[r.ticker])+_mmFlag(r)
+      +'<span class="fc-next">'+esc((r.mismatches||[]).map(m=>MM_SHORT[m.kind]||m.kind).join(' · '))+'</span></div>').join('');
+    return '<div class="fc-layer"><div class="fc-layer-h"><a href="#" onclick="'+_fcLayerGo(x.theme,x.key)+';return false">'
+      +esc(_fcLayerName(x.theme,x.key)||x.p.name)+'</a>'+_lpPill(x.p)+'</div>'
+      +'<div class="dd-contrib">'+esc(contrib)+'</div>'+rows+'</div>';
+  }).join('')+'</div>';
+  if(!withNames.length)h+='<div class="dd-none">None of the companies you watch sit in these layers.</div>';
+  if(empty.length){
+    const byTheme={};empty.forEach(x=>(byTheme[x.theme]=byTheme[x.theme]||[]).push(x));
+    h+='<div class="dd-also"><strong>Also lands on</strong> (no watched names yet):'
+      +Object.keys(byTheme).map(t=>'<br>'+esc(STACKS[t].label)+': '+byTheme[t].map(x=>'<a href="#" onclick="'+_fcLayerGo(x.theme,x.key)+';return false">'
+        +esc(_fcLayerName(x.theme,x.key)||x.p.name)+'</a>'+(D&&st?' '+_lpFmt(x.contrib):'')).join(' · ')).join('')+'</div>';
+  }
+  el.innerHTML=h;
 }
 let _macroInitialized=false;
 async function initMacroTab(){
@@ -3635,11 +3776,27 @@ function renderFocusTab(digest){
     const lname=_fcLayerName(r.theme,r.layer);
     return '<div class="fc-row"><div class="fc-score '+cls+'" title="Attention points">'+r.score+'</div>'
       +'<div>'+_fcTk(r.ticker)+'<div class="fc-co">'+esc(r.company||'')+'</div></div>'
-      +'<div><div class="fc-why">'+esc((r.reasons||[]).join(' · '))+'</div>'
+      +'<div><div class="fc-why">'+esc((r.reasons||[]).join(' · '))+_mmFlag(r)+'</div>'
       +'<div class="fc-sub">'+_plDots(pi[r.ticker])
       +(lname?' &nbsp;<a href="#" onclick="'+_fcLayerGo(r.theme,r.layer)+';return false">'+esc(lname)+'</a>':'')+'</div></div>'
       +'<div class="fc-next-col">'+digButtonHtml(r.ticker)+'</div></div>';
   }).join('');
+
+  // 1b — Mixed signals: where two layers of the funnel disagree about a name.
+  const MM_HINT={
+    drift_vs_pillars:'One of the two is out of date — a /dig settles which.',
+    pillars_vs_drift:'One of the two is out of date — a /dig settles which.',
+    against_macro:'The company is holding up; watch whether the backdrop catches up with it.',
+    company_specific:'The market is not the problem here — the company is.',
+    peer_laggard:'Its layer is doing fine, so this looks like the company’s own problem.'};
+  const mm=[];att.forEach(r=>(r.mismatches||[]).forEach(m=>mm.push({r,m})));
+  if(mm.length){
+    html+='<div class="mc-sec-h">Mixed signals</div>'
+      +'<div class="nw-sub">Places where the funnel disagrees with itself — a name’s drift line vs its pillars, its pillars vs its layer’s macro pressure, '
+      +'or the name vs its peers in the same layer. Not a warning on its own: a hint that one view is stale or the story is more specific than it looks.</div>'
+      +mm.map(x=>'<div class="mm-row"><div>'+_fcTk(x.r.ticker)+' '+_plDots(pi[x.r.ticker])+'</div>'
+        +'<div><div class="mm-text">⚑ '+esc(x.m.text)+'</div><div class="mm-hint">'+esc(MM_HINT[x.m.kind]||'')+'</div></div></div>').join('');
+  }
 
   // 2 — Coming up, grouped by week (Mon–Sun)
   html+='<div class="mc-sec-h">Coming up</div>'
