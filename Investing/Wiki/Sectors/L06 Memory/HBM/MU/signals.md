@@ -215,6 +215,8 @@
 - **2026-12-16 (post-open)** — **Morgan Stanley: MU's HBM long-term contracts set for renegotiation, prices could nearly double** (BigGo, Globe and Mail, 12-16); KED Global: DRAM prices seen peaking in 2027. Print is 12-17 after the close. **Why it matters:** supports the pricing leg of the HBM thesis, but 'peak 2027' keeps the cycle-timing debate (Bernstein) alive; MU also named among chip stocks that jumped overnight on the China export report.
 - **2026-12-17 (end-of-day)** — **FQ1 beat: EPS topped consensus by $1.49, Q2 guidance above estimates, buyback lifted by $36B** ([8-K items 2.02/9.01](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm), StreetInsider, WSJ, 12-17). Same day: **$25B HBM packaging plant in New York** (production 2031) and reports that HBM is sold out, with $172B in future obligations (Electronics Weekly, Tom's Hardware, Breakingthenews). Stock −5% on the print.
   **Why it matters:** the primary source confirms the AI-demand leg, and a New York HBM packaging site extends the "only US-domiciled" leg into packaging. The −5% is price action, not a thesis fact. Drift unchanged (On track).
+- **2026-12-18 (post-open)** — **10-Q filed** for FQ1 ([SEC EDGAR](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.htm), 12-18). Micron says HBM for 2027 is already sold out, memory prices will keep rising and DRAM supply will get tighter (topic feed, 12-18). **Opening reaction:** "Micron dips on guidance" (Seeking Alpha), and IBD has tech futures falling on the print; Livemint has NVDA, AMD and INTC down up to 3% in sympathy.
+  **Why it matters:** the headline and the tape point opposite ways. The order-book leg strengthens again (2027 HBM sold out), while the market sells guidance and cycle timing. The 10-Q is the primary source for the HBM-obligations figure. Drift unchanged (On track).
 
 ## Social Mentions
 
@@ -345,3 +347,4 @@
 - **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL — MS HBM LTA repricing call; DRAM-peak-2027 view; print 12-17; Drift unchanged
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Micron–Apple expanded partnership, American-made memory built in Virginia (UPI/MarketScreener); FQ1 print is today. **Why it matters:** US-domicile leg gets a named anchor customer; the print is the real test. Drift unchanged.
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged + 5 HBM-topic hits, 1 logged (FQ1 8-K beat/raise, $36B buyback, $25B NY HBM plant); price-move story skipped; Drift unchanged
+- **2026-12-18 (post-open)** — 📰 BRIEF | 2 filings + 3 items + HBM-topic hits triaged, 1 logged (10-Q; 2027 HBM sold out; stock dips on guide); 8-K/buyback repeats skipped; Drift unchanged

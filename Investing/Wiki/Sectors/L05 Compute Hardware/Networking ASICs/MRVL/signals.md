@@ -96,6 +96,8 @@
 
 - **2026-12-16 (end-of-day)** — Oracle's $42B cloud haul lifts AI suppliers; BofA upgrades MRVL to Buy; Lumentum +3.5% as the market warms to the pending merger; MRVL +5.1% pre-market on heavy call buying (AD HOC NEWS, Moomoo, 12-15/16).
   **Why it matters:** Hyperscaler capex demand supports the custom-ASIC leg, and arb spreads narrowing signal growing confidence the Lumentum deal closes. Options flow is sentiment only. Drift unchanged.
+- **2026-12-18 (post-open)** — **Needham keeps Buy, cuts PT to $215** (scanx, 12-18). **BofA names its top-5 chip stocks for 2027 but warns of a Q1 trough** (TipRanks, 12-17). Yahoo: analysts reset sector multiples.
+  **Why it matters:** this is multiple compression across the sector, not an estimate cut on the custom-ASIC leg. Tech futures are softer after the Micron print, so the opening and the analyst caution point the same way. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -191,3 +193,4 @@
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — BofA upgrade + raised guidance; Drift unchanged
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — Oracle $42B cloud haul lifts AI suppliers; Lumentum deal arb firming; Drift unchanged
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — MRVL +5.1% pre-market on unusual call activity; Lumentum up on pending merger; KeyBanc PT cut to $350. **Why it matters:** headline and tape agree on merger-arb support; no new primary fact. Drift unchanged.
+- **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Needham PT $215; BofA Q1-trough warning); rally recaps skipped; Drift unchanged

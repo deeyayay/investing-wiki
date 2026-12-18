@@ -139,6 +139,8 @@
   **Why it matters:** the complaint's subject is not in the headline, and a downgrade plus a suit in one session tests the 'rerate' in the Drift line. Legal and sentiment, not yet the EMIB/foundry legs. Drift unchanged; flag for /dig INTC if the claim concerns 18A/14A.
 - **2026-12-17 (end-of-day, run 3)** — **Nikkei reports a Toray chip-packaging partnership**; a Google partnership report also circulated (Timothy Sykes, 12-17). Stock up 6–9% with the chip rally even as **Wells Fargo cut its target to $50** (Globe and Mail, 12-17).
   **Why it matters:** a materials partner for advanced packaging is on the EMIB leg, but it is a press report, not a filing. Sell-side targets keep falling ($60 Cantor, $50 Wells) against the rerate. Drift unchanged.
+- **2026-12-18 (post-open)** — **Unverified: "Intel shares drop 23% after hours on weak Q4 revenue guidance"** (scanx.trade, 12-18). Livemint (12-18) has Intel down only up to 3% in sympathy with Micron, and EDGAR shows **no Intel 8-K 2.02** in the window.
+  **Why it matters:** if this were true it would break the rerate leg. The primary-source check argues it is a stale or misdated story (Intel does not report in December), so it is not acted on. Drift unchanged → /dig INTC to confirm.
 
 ## Social Mentions
 
@@ -235,3 +237,4 @@
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Cantor cuts PT $90→$60; AD HOC: packaging-capacity bet as targets trim and litigation widens. **Why it matters:** analyst caution against the rerate leg; packaging bet is on-thesis. Drift unchanged.
 - **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 5 items triaged, 1 logged (Toray packaging report; Wells PT $50); Cantor repeat and rally recaps skipped; Drift unchanged
+- **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (unverified −23% guidance headline, contradicted by EDGAR + Livemint); Toray/Wells repeats skipped; Drift unchanged → /dig INTC
