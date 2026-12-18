@@ -49,6 +49,7 @@
   **Why it matters:** stepping up capital return signals confidence in HAMR-era cash flow while the stock is ~54% below its high. Capital allocation, not the exabyte-demand leg. Drift unchanged.
 | 2026-12-14 | Seagate sells out 2027 data-center HDD capacity; price hikes continue | BigGo / Simply Wall St | Confirms exabyte-demand/pricing-power leg; WDC CEO: "no ceiling" on margins |
 | 2026-12-16 | WDC CEO: '60% of all nearline' bits will ship on UltraSMR (TIKR) | TIKR | Competitive claim against Seagate's HAMR areal-density lead; a rival's claim, unverified. Offsets the 12-14 sold-out/pricing-power signal only if UltraSMR shipments are real. |
+| 2026-12-17 | Weiss upgrades to Buy; Bernstein downturn stress test picks Seagate as most resilient (AD HOC NEWS) | AD HOC NEWS | Supports the pricing-power leg: the HDD duopoly holds up under a downside case. Analyst framing, not company data. |
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -118,3 +119,4 @@ _None yet — seeded on onboarding._
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — CFO promises 'much more' buyback from the March quarter; Form 4 from CCO. **Why it matters:** capital return supports cash-generation, adjacent to (not on) the HAMR leg. Drift unchanged.
 - **2026-12-14 (post-open)** — 📰 BRIEF | MATERIAL — 2027 capacity sold out, pricing power confirmed; Conviction ↑, Drift unchanged
 - **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL — WDC UltraSMR '60% of nearline' claim vs HAMR lead; Form 4s routine; Drift unchanged
+- **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 5 items triaged, 1 logged (Weiss upgrade; Bernstein stress test); rally recaps and UltraSMR repeat skipped; EDGAR timed out; Drift unchanged

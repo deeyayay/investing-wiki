@@ -137,6 +137,8 @@
   **Why it matters:** export controls bear on the foundry-customer leg, and Intel's own CEO flagging AI funding risk sits awkwardly with an AI-interconnect thesis. The rule and the products it covers are not in the headline. Drift unchanged → /dig INTC.
 - **2026-12-14 (end-of-day)** — **Securities lawsuit alleges Intel misrepresented** (Pluang, 12-14); stock −5.1% after an analyst downgrade (MarketBeat, 12-14).
   **Why it matters:** the complaint's subject is not in the headline, and a downgrade plus a suit in one session tests the 'rerate' in the Drift line. Legal and sentiment, not yet the EMIB/foundry legs. Drift unchanged; flag for /dig INTC if the claim concerns 18A/14A.
+- **2026-12-17 (end-of-day, run 3)** — **Nikkei reports a Toray chip-packaging partnership**; a Google partnership report also circulated (Timothy Sykes, 12-17). Stock up 6–9% with the chip rally even as **Wells Fargo cut its target to $50** (Globe and Mail, 12-17).
+  **Why it matters:** a materials partner for advanced packaging is on the EMIB leg, but it is a press report, not a filing. Sell-side targets keep falling ($60 Cantor, $50 Wells) against the rerate. Drift unchanged.
 
 ## Social Mentions
 
@@ -232,3 +234,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — −7.4% on analyst downgrade; Broadcom/Intel CEOs warn on AI funding; export-control pressure and weak PC demand pieces; class-action reminder. **Why it matters:** stacks several headline risks against the rerate leg; none is a primary-source fact. Drift unchanged; /dig INTC.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Cantor cuts PT $90→$60; AD HOC: packaging-capacity bet as targets trim and litigation widens. **Why it matters:** analyst caution against the rerate leg; packaging bet is on-thesis. Drift unchanged.
+- **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 5 items triaged, 1 logged (Toray packaging report; Wells PT $50); Cantor repeat and rally recaps skipped; Drift unchanged

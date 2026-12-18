@@ -97,6 +97,8 @@
   **Why it matters:** this is the fourth sell-side raise since the ZS deal, set against a public short thesis. Neither adds a company fact. The 425 consideration question is still open. Drift unchanged.
 - **2026-12-11 (post-open)** — **Jefferies raises its target to $300 from $240** (MarketScreener, 12-11), following BTIG's raise to $281. Barchart flags 18 Dec as the next test, with "the Zscaler deal" looming.
   **Why it matters:** two raises in two sessions support the platform-consolidator leg. The Zscaler deal is the bigger fact, and the 12-08 425 filing is its primary source. Drift unchanged.
+- **2026-12-17 (end-of-day, run 3)** — **Launched a Cyber Superintelligence Lab** for AI defense (scanx, 12-16) and **settled its trademark suit against AiStrike** (AD HOC NEWS, 12-17).
+  **Why it matters:** the lab is product positioning on the AI-native leg. The settlement closes a minor legal item. Neither moves the consolidator thesis. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -177,3 +179,4 @@
 - **2026-12-11 (post-open)** — 📰 BRIEF | 1 filing + 5 items triaged, 1 logged (Jefferies PT $240→$300); 425 and BTIG repeats skipped; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — Form 425 filings 12-08 and 12-11 (business-combination communications) plus Form 4s [SEC EDGAR]. **Why it matters:** a 425 means CrowdStrike is party to a pending combination — acquirer or target unknown from metadata; could change the consolidator leg. /dig CRWD --filings-only **[priority]**.
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — new Form 425 + StockTitan write-up on the Zscaler deal [SEC EDGAR]. **Why it matters:** repeat of the 11-23 signed acquisition; stock-consideration/integration offset already in the Conviction Log. Drift unchanged.
+- **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (AI lab; AiStrike settlement); 425 already logged post-open; Drift unchanged

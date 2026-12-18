@@ -14,6 +14,7 @@ _None yet — run `/dig VPG` to establish one._
 
 | Date | Item | Source | So what |
 |------|------|--------|---------|
+| 2026-12-17 | CFO exit looming; stock −1.15% (Kalkine, 12-16) | Kalkine | An officer departure; look for an 8-K Item 5.02 to confirm timing. No thesis is recorded yet, so the impact can't be judged. |
 
 ## Social Mentions
 
