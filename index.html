@@ -389,6 +389,48 @@ a.wl-ticker:hover{text-decoration:underline}
 .mc-heads{margin-top:10px;border-top:1px solid var(--border);padding-top:8px}
 .mc-head{font-size:12px;line-height:1.45;padding:3px 0}
 .mc-head-src{font-size:10px;color:var(--muted);margin-left:6px}
+/* Focus tab (step 3): attention list, catalyst timeline, layer ranking; pillar dots */
+#focus{padding:40px 32px;max-width:1100px;margin:0 auto}
+.pl-dots{display:inline-flex;gap:3px;vertical-align:middle}
+.pl-dot{width:9px;height:9px;border-radius:50%;background:var(--bg3);border:1px solid var(--border);cursor:help}
+.pl-dot.ok{background:oklch(64% .15 150);border-color:oklch(55% .15 150)}
+.pl-dot.behind{background:oklch(78% .15 75);border-color:oklch(66% .15 62)}
+.pl-dot.risk{background:oklch(60% .19 27);border-color:oklch(50% .19 27)}
+.fc-row{display:grid;grid-template-columns:34px 92px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)}
+.fc-score{font-family:monospace;font-weight:700;font-size:14px;text-align:center;border-radius:6px;padding:3px 0;background:var(--bg3);color:var(--muted)}
+.fc-score.hot{background:oklch(93% .05 27);color:oklch(42% .16 27)}
+.fc-score.warm{background:oklch(94% .07 75);color:oklch(43% .14 55)}
+.fc-tk{font-weight:700;font-size:14px;color:var(--text);text-decoration:none}
+.fc-tk:hover{text-decoration:underline}
+.fc-co{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fc-why{font-size:13px;line-height:1.45}
+.fc-sub{font-size:11px;color:var(--muted);margin-top:3px}
+.fc-sub a{color:var(--muted)}
+.fc-week{margin-top:18px}
+.fc-week-h{font-size:12px;font-weight:700;color:var(--text);margin-bottom:4px}
+.fc-ev{display:grid;grid-template-columns:86px 1fr auto;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--border);font-size:13px}
+.fc-ev-date{font-family:monospace;font-size:12px;color:var(--muted)}
+.fc-ev.today .fc-ev-date{color:var(--text);font-weight:700}
+.fc-imp{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:1px 6px;border-radius:4px;margin-left:6px}
+.fc-imp.high{background:oklch(93% .05 27);color:oklch(42% .16 27)}
+.fc-imp.medium{background:var(--bg3);color:var(--muted)}
+.fc-conf{font-size:10px;color:var(--muted);margin-left:6px;font-style:italic}
+.fc-tag{font-size:11px;color:var(--muted);white-space:nowrap;text-align:right}
+.fc-tag a{color:var(--muted)}
+.fc-layers{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.fc-layer{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:12px 14px}
+.fc-layer-h{font-size:13px;font-weight:700;margin-bottom:6px;display:flex;gap:8px;align-items:baseline}
+.fc-layer-h a{color:var(--text);text-decoration:none}
+.fc-layer-h a:hover{text-decoration:underline}
+.fc-layer-row{display:flex;gap:8px;align-items:center;font-size:13px;padding:3px 0}
+.fc-layer-row .fc-tk{font-size:13px;min-width:62px}
+.fc-layer-row .fc-next{margin-left:auto;font-size:11px;color:var(--muted)}
+.wl-pillars{margin-top:4px}
+.wl-pillar{display:grid;grid-template-columns:12px 1fr;gap:8px;font-size:12px;line-height:1.45;padding:3px 0}
+.wl-pillar .pl-dot{margin-top:4px}
+.wl-pillar-ev{color:var(--muted)}
+.chip .pl-dot{width:6px;height:6px;margin-left:4px;vertical-align:middle;display:inline-block}
+@media(max-width:600px){#focus{padding:16px}.fc-row{grid-template-columns:30px 1fr;}.fc-row>.fc-next-col{grid-column:2}.fc-ev{grid-template-columns:70px 1fr}.fc-tag{grid-column:2;text-align:left}}
 /* Layer pressure (step 2): macro tint on the stack map + "where it lands" list */
 .lp-pill{font-family:monospace;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-left:8px;white-space:nowrap;cursor:help}
 .lp-pill.pos{background:oklch(93% .06 150);color:oklch(38% .12 150)}
@@ -647,6 +689,7 @@ a.sc-box:hover{text-decoration:underline}
 </header>
 <div id="tab-nav">
   <button class="tab-btn" data-tab="macro" onclick="showTab('macro')">Macro</button>
+  <button class="tab-btn" data-tab="focus" onclick="showTab('focus')">Focus</button>
   <button class="tab-btn active" data-tab="news" onclick="showTab('news')">AI &amp; Robotics News</button>
   <button class="tab-btn" data-tab="watchlist" onclick="showTab('watchlist')">Watchlist</button>
   <button class="tab-btn" data-tab="tech-races" onclick="showTab('tech-races')">Tech Races</button>
@@ -662,6 +705,7 @@ a.sc-box:hover{text-decoration:underline}
 <div id="watchlist" hidden></div>
 <div id="news" hidden></div>
 <div id="macro" hidden></div>
+<div id="focus" hidden></div>
 </div>
 <script>
 const DATA = {
@@ -1329,7 +1373,7 @@ function rawGithubUrl(sName,ticker,legacy,folderPath){const folder=folderPath?fo
 
 // Every top-level view. Showing one hides the rest — one list, so a new view
 // can't be forgotten by some hand-written hide-list and render under another.
-const VIEWS=["stocks","l0","l1","l2","l3","tech-races","tech-race-detail","watchlist","news","macro"];
+const VIEWS=["stocks","l0","l1","l2","l3","tech-races","tech-race-detail","watchlist","news","macro","focus"];
 function showView(id,tab){
   VIEWS.forEach(v=>{document.getElementById(v).hidden=v!==id;});
   if(tab)document.querySelectorAll(".tab-btn").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));
@@ -1658,7 +1702,14 @@ function _chipHtml(tk,fallbackSector,ctxLabel,ctxFn){
   const info=TICKER_MAP[tk];
   const sName=(fallbackSector||(info&&info.sectorName)||"").replace(/'/g,"\\'");
   const args="'"+tk+"','"+sName+"'"+(ctxLabel?",'"+String(ctxLabel).replace(/'/g,"\\'")+"','"+String(ctxFn||"").replace(/'/g,"\\'")+"'":"");
-  return '<span class="chip" onclick="event.stopPropagation();openStackTicker('+args+')">'+esc(tk)+'</span>';
+  // Step 3: worst pillar state as a dot, when the digest has pillars for it.
+  const pl=_wlRefresh&&_wlRefresh.pillar_index&&_wlRefresh.pillar_index[tk];
+  let dot='';
+  if(pl&&pl.length){
+    const st=pl.some(p=>p.state==='risk')?'risk':pl.some(p=>p.state==='behind')?'behind':'ok';
+    dot='<span class="pl-dot '+st+'" title="'+_lpAttr(pl.map(p=>p.name+': '+p.status).join(' · '))+'"></span>';
+  }
+  return '<span class="chip" onclick="event.stopPropagation();openStackTicker('+args+')">'+esc(tk)+dot+'</span>';
 }
 function _railFlow(f){return f==="in"?"\u2193 power in":f==="out"?"\u2191 heat out":f==="wrap"?"\u21bb wraps every layer":f==="link"?"\u21c4 links the edge":"";}
 // One compact rail sub-box card — wired to its KB tier (clickable) or a muted gap.
@@ -2608,6 +2659,9 @@ function showTab(tab) {
   } else if(tab==="macro"){
     showView("macro",tab);
     initMacroTab();
+  } else if(tab==="focus"){
+    showView("focus",tab);
+    initFocusTab();
   } else {
     renderTechRaces();
     showView("tech-races",tab);
@@ -2967,6 +3021,10 @@ function renderWatchlistCard(e){
   } else if(!e.hasRichData){
     scoringHtml='<p class="wl-stub">Run <code>/dashboard --refresh-data</code> to populate scoring &amp; catalysts for this ticker.</p>';
   }
+  const pills=_wlRefresh&&_wlRefresh.pillar_index&&_wlRefresh.pillar_index[e.ticker];
+  const pillarsHtml=(pills&&pills.length)?'<div class="wl-block-hdr">Thesis Pillars</div><div class="wl-pillars">'
+    +pills.map(p=>'<div class="wl-pillar"><span class="pl-dot '+esc(p.state)+'"></span><span><strong>'+esc(p.name)+'</strong> — '+esc(p.status)
+      +(p.trend?' '+esc(p.trend):'')+(p.evidence?' <span class="wl-pillar-ev">· '+esc(p.evidence)+'</span>':'')+'</span></div>').join('')+'</div>':'';
   let catalystsHtml='';
   if(e.catalysts&&e.catalysts.length){
     catalystsHtml='<div class="wl-block-hdr">Upcoming Catalysts</div><ul class="wl-cat-list">'+e.catalysts.slice(0,3).map(c=>'<li class="wl-cat-item">'+esc(c)+'</li>').join('')+'</ul>';
@@ -2984,7 +3042,7 @@ function renderWatchlistCard(e){
     +driftFlagHtml(driftText)
     +digButtonHtml(e.ticker)
     +untrackBtn+'</div>'
-    +metaHtml+thesisHtml+newsHtml+scoringHtml+catalystsHtml+'</div>';
+    +metaHtml+thesisHtml+pillarsHtml+newsHtml+scoringHtml+catalystsHtml+'</div>';
 }
 
 // A card opens its stock page — unless the click was on one of its own
@@ -3513,6 +3571,139 @@ async function initMacroTab(){
   }
   _macroInitialized=true;
   renderMacroTab(_wlRefresh);
+}
+
+// ── Focus tab (step 3 of macro → sector → theme → tech → company) ───────────
+// Reads the digest's `attention`, `catalysts` and `pillar_index`
+// (scripts/watchlist_refresh_fetch.py). Changing those keys without updating
+// this tab makes it go blank, not error.
+function _plDots(pillars){
+  if(!pillars||!pillars.length)return '<span class="fc-sub">no pillars yet</span>';
+  return '<span class="pl-dots">'+pillars.map(p=>'<span class="pl-dot '+esc(p.state)+'" title="'
+    +_lpAttr(p.name+' — '+p.status+(p.trend?' '+p.trend:'')+(p.evidence?' · '+p.evidence:''))+'"></span>').join('')+'</span>';
+}
+function _fcLayerName(theme,key){
+  const st=STACKS[theme];
+  if(!st||!key)return '';
+  const L=st.stack.layers.find(x=>x.num===key);
+  if(L)return 'L'+L.num+' '+L.name;
+  const r=(st.stack.rails||[]).find(x=>x.id===key);
+  return r?r.title:'';
+}
+function _fcLayerGo(theme,key){
+  const st=STACKS[theme];
+  if(!st)return '';
+  const li=st.stack.layers.findIndex(x=>x.num===key);
+  return li>=0?"showTab('stocks');stockGoLayer('"+theme+"',"+li+")":"showTab('stocks');setDomain('"+theme+"')";
+}
+function _fcTk(tk){
+  return '<a class="fc-tk" href="#" onclick="openStockPage(\''+_q(tk)+'\',\''+_q(_stockSector(tk))+'\');return false">'+esc(tk)+'</a>';
+}
+function _fcDay(iso){
+  const d=new Date(iso+'T12:00:00');
+  return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+}
+function _fcConf(c){
+  return c==='estimated'?'est.':c==='announced'?'confirmed':c==='scheduled'?'':c==='manual'?'entered by hand':(c||'');
+}
+function renderFocusTab(digest){
+  const el=document.getElementById('focus');
+  const att=(digest&&digest.attention)||[];
+  const evs=(digest&&digest.catalysts)||[];
+  const pi=(digest&&digest.pillar_index)||{};
+  if(!digest||(!att.length&&!evs.length)){
+    el.innerHTML='<div class="nw-title">Focus</div><div class="nw-sub">No attention list yet — the next <code>/brief</code> run builds it.</div>';
+    return;
+  }
+  const today=new Date().toISOString().slice(0,10);
+  const hot=att.filter(r=>r.score>=2);
+  const atRisk=att.filter(r=>r.pillars&&r.pillars.risk).length;
+  let html='<div class="nw-title">Focus</div>'
+    +'<div class="nw-sub">Where to look this week: names whose thesis pillars are slipping or that have a big event close, '
+    +'what is dated ahead, and how each layer’s companies compare. Built from the brief at zero tokens — a prompt to look, not a forecast.</div>'
+    +'<div class="nw-stats">'
+    +'<div class="nw-stat"><div class="nw-stat-val">'+hot.length+'/'+att.length+'</div><div class="nw-stat-lbl">Names flagged</div></div>'
+    +'<div class="nw-stat"><div class="nw-stat-val">'+atRisk+'</div><div class="nw-stat-lbl">Pillar at risk</div></div>'
+    +'<div class="nw-stat"><div class="nw-stat-val">'+evs.length+'</div><div class="nw-stat-lbl">Events, '+((digest.catalyst_stats||{}).horizon_days||45)+' days</div></div>'
+    +'</div>';
+
+  // 1 — Needs a look
+  html+='<div class="mc-sec-h">Needs a look</div>';
+  if(!hot.length)html+='<div class="nw-sub">Nothing flagged — every pillar is holding and nothing big is close.</div>';
+  html+=hot.slice(0,12).map(r=>{
+    const cls=r.score>=4?'hot':r.score>=2?'warm':'';
+    const lname=_fcLayerName(r.theme,r.layer);
+    return '<div class="fc-row"><div class="fc-score '+cls+'" title="Attention points">'+r.score+'</div>'
+      +'<div>'+_fcTk(r.ticker)+'<div class="fc-co">'+esc(r.company||'')+'</div></div>'
+      +'<div><div class="fc-why">'+esc((r.reasons||[]).join(' · '))+'</div>'
+      +'<div class="fc-sub">'+_plDots(pi[r.ticker])
+      +(lname?' &nbsp;<a href="#" onclick="'+_fcLayerGo(r.theme,r.layer)+';return false">'+esc(lname)+'</a>':'')+'</div></div>'
+      +'<div class="fc-next-col">'+digButtonHtml(r.ticker)+'</div></div>';
+  }).join('');
+
+  // 2 — Coming up, grouped by week (Mon–Sun)
+  html+='<div class="mc-sec-h">Coming up</div>'
+    +'<div class="nw-sub">Earnings dates marked <em>est.</em> are projected from each company’s own filing rhythm and firm up when a headline announces them. '
+    +'Fed dates come from the Fed’s calendar; jobs reports are estimated from the BLS release rule.</div>';
+  const weeks={};
+  evs.forEach(e=>{
+    const d=new Date(e.date+'T12:00:00');const mon=new Date(d);mon.setDate(d.getDate()-((d.getDay()+6)%7));
+    const k=mon.toISOString().slice(0,10);(weeks[k]=weeks[k]||[]).push(e);
+  });
+  html+=Object.keys(weeks).sort().map(k=>{
+    const rows=weeks[k].map(e=>{
+      let tag='';
+      if(e.ticker){
+        const ln=_fcLayerName(e.theme,e.layer);
+        tag=ln?'<a href="#" onclick="'+_fcLayerGo(e.theme,e.layer)+';return false">'+esc(ln)+'</a>':'';
+      } else if(e.sectors&&e.sectors.length){
+        tag='hits '+esc(e.sectors.map(s=>s.replace(/^-/,'')).slice(0,3).join(', '))+(e.sectors.length>3?'…':'');
+      }
+      const label=e.ticker?_fcTk(e.ticker)+' '+esc(e.label.replace(e.ticker+' ','')):esc(e.label);
+      return '<div class="fc-ev'+(e.date===today?' today':'')+'"><span class="fc-ev-date">'+esc(_fcDay(e.date))+'</span>'
+        +'<span>'+label+'<span class="fc-imp '+esc(e.impact)+'">'+esc(e.impact)+'</span>'
+        +(_fcConf(e.confidence)?'<span class="fc-conf">'+esc(_fcConf(e.confidence))+'</span>':'')
+        +(e.ticker&&pi[e.ticker]?' '+_plDots(pi[e.ticker]):'')+'</span>'
+        +'<span class="fc-tag">'+tag+'</span></div>';
+    }).join('');
+    return '<div class="fc-week"><div class="fc-week-h">Week of '+esc(_fcDay(k))+'</div>'+rows+'</div>';
+  }).join('');
+  const later=att.filter(r=>!r.next_event&&r.next_earnings).sort((a,b)=>a.next_earnings.localeCompare(b.next_earnings));
+  const unknown=att.filter(r=>!r.next_event&&!r.next_earnings).map(r=>r.ticker);
+  if(later.length)html+='<div class="nw-sub" style="margin-top:10px"><strong>Later:</strong> '
+    +later.map(r=>esc(r.ticker)+' '+esc(_fcDay(r.next_earnings))).join(' · ')+'</div>';
+  if(unknown.length)html+='<div class="nw-sub" style="margin-top:6px"><strong>No date yet:</strong> '+esc(unknown.join(', '))
+    +' — foreign listings file nothing with the SEC to estimate from. Add a date by hand in <code>Earnings Calendar.json</code> with <code>"confidence": "manual"</code>.</div>';
+
+  // 3 — By layer: companies ranked by pillar health inside each layer
+  const groups={};
+  att.forEach(r=>{if(r.theme&&r.layer){const k=r.theme+'|'+r.layer;(groups[k]=groups[k]||[]).push(r);}});
+  const order=k=>{const [t,l]=k.split('|');const st=STACKS[t];const li=st?st.stack.layers.findIndex(x=>x.num===l):-1;return li>=0?li:100;};
+  const lp=(digest.layer_pressure||{});
+  html+='<div class="mc-sec-h">By layer</div><div class="nw-sub">Each layer’s names ranked by how many of their thesis pillars are holding. '
+    +'The macro score is the layer pressure from the Macro tab.</div><div class="fc-layers">'
+    +Object.keys(groups).sort((a,b)=>order(a)-order(b)).map(k=>{
+      const [t,l]=k.split('|');
+      const p=(lp[t]||{})[l];
+      const rows=groups[k].slice().sort((a,b)=>(b.health==null?-9:b.health)-(a.health==null?-9:a.health)).map(r=>
+        '<div class="fc-layer-row">'+_fcTk(r.ticker)+_plDots(pi[r.ticker])
+        +'<span class="fc-next">'+(r.next_event?esc(r.next_event.label.replace(r.ticker+' ',''))+' '+esc(r.next_event.date.slice(5))
+          :r.next_earnings?'earnings '+esc(r.next_earnings.slice(5)):'')+'</span></div>').join('');
+      return '<div class="fc-layer"><div class="fc-layer-h"><a href="#" onclick="'+_fcLayerGo(t,l)+';return false">'+esc(_fcLayerName(t,l))+'</a>'
+        +(p?_lpPill(p):'')+'</div>'+rows+'</div>';
+    }).join('')+'</div>';
+  el.innerHTML=html;
+}
+let _focusInitialized=false;
+async function initFocusTab(){
+  if(_focusInitialized)return;
+  const el=document.getElementById('focus');
+  if(!_wlRefresh){
+    el.innerHTML='<div class="nw-loading">Loading…</div>';
+    _wlRefresh=await fetchWatchlistRefresh();
+  }
+  _focusInitialized=true;
+  renderFocusTab(_wlRefresh);
 }
 
 // News is the landing tab — the daily check-in starts from headlines.
