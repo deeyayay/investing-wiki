@@ -41,11 +41,20 @@ class GuardTests(unittest.TestCase):
         # Keep each test's seen-cache isolated from the real one.
         self._state = w.STATE_PATH
         w.STATE_PATH = os.path.join(self.tmp, "state.json")
+        # Catalysts are on by default: give each test a fresh (today) cache so
+        # nothing reaches EDGAR or the Fed, and never touch the real calendar.
+        self._ccache, self._ecal = w.CATALYST_CACHE_PATH, w.EARNINGS_CAL
+        w.CATALYST_CACHE_PATH = os.path.join(self.tmp, "catalyst-cache.json")
+        w.EARNINGS_CAL = os.path.join(self.tmp, "earnings.json")
+        with open(w.CATALYST_CACHE_PATH, "w") as f:
+            json.dump({"fetched": __import__("datetime").date.today().isoformat(),
+                       "fomc": [], "earnings_history": {}}, f)
 
     def tearDown(self):
         w.PROVIDERS.clear()
         w.PROVIDERS.update(self._saved)
         w.STATE_PATH = self._state
+        w.CATALYST_CACHE_PATH, w.EARNINGS_CAL = self._ccache, self._ecal
 
     def write_good_digest(self):
         with open(self.digest, "w") as f:
@@ -406,6 +415,120 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(lp["12"]["score"], 1, "an inverted direct headwind must help")
         self.assertEqual(lp["12"]["drivers"], [{"id": "china-tech", "effect": 1}])
 
+    # ---- step 3: pillars, catalysts, attention ---------------------------
+
+    def test_parse_pillars_reads_the_table_and_classifies_status(self):
+        folder = os.path.join(self.tmp, "TICK")
+        os.makedirs(folder)
+        with open(os.path.join(folder, "analysis.md"), "w", encoding="utf-8") as f:
+            f.write("## One-Line Thesis\nx\n\n## Thesis Pillars\n_note_\n\n"
+                    "| Pillar | Status | Trend | Last evidence |\n|---|---|---|---|\n"
+                    "| Demand | On track | ↑ | sold out |\n| Pricing | At risk | ↓ | contracts −5% |\n"
+                    "| Share | Behind | → | lost a socket |\n\n---\n\n## Scoring Summary\n| a | b |\n")
+        ps = w.parse_pillars(folder)
+        self.assertEqual([p["name"] for p in ps], ["Demand", "Pricing", "Share"],
+                         "must stop at the section end, not read the next table")
+        self.assertEqual([p["state"] for p in ps], ["ok", "risk", "behind"])
+        self.assertEqual(w.parse_pillars(self.tmp), [])
+
+    def test_ticker_layer_follows_the_folder(self):
+        self.assertEqual(w.ticker_layer("Investing/Wiki/Sectors/L06 Memory/HBM/MU"), ("ai-buildout", "06"))
+        self.assertEqual(w.ticker_layer("Investing\\Wiki\\Sectors\\Security\\X\\CRWD"), ("ai-buildout", "security"))
+        self.assertEqual(w.ticker_layer("Investing/Wiki/Sectors/Other/Z.md"), (None, None))
+
+    def test_estimate_next_earnings(self):
+        from datetime import date
+        past = ["2025-03-20", "2025-06-25", "2025-09-23", "2025-12-17",
+                "2026-03-18", "2026-06-24", "2026-09-30", "2026-12-17"]
+        d, basis = w.estimate_next_earnings(past, date(2026, 12, 18))
+        self.assertEqual(d, "2027-03-17", "Dec 2026 is already reported; next is Mar 2026 + 52w")
+        self.assertIn("52 weeks", basis)
+        self.assertEqual(w.estimate_next_earnings(["2021-03-03"], date(2026, 12, 18)), (None, None),
+                         "a stale history means a wrong filer — say unknown, do not guess")
+        d, basis = w.estimate_next_earnings(["2026-10-01"], date(2026, 12, 18))
+        self.assertEqual(d, "2026-12-31")
+        self.assertIn("quarters", basis)
+
+    def test_announced_earnings_date(self):
+        from datetime import date
+        t = date(2026, 12, 18)
+        self.assertEqual(w.announced_earnings_date(
+            "Micron to Report Second Quarter Results on March 18", t), "2027-03-18")
+        self.assertEqual(w.announced_earnings_date(
+            "Intel will announce fourth-quarter 2026 earnings on Thursday, Jan. 22, 2027", t), "2027-01-22")
+        self.assertIsNone(w.announced_earnings_date("Micron results beat on March 18", t))
+        self.assertIsNone(w.announced_earnings_date("X to report results on Dec 1", t),
+                          "a date already past rolls to next year, beyond 120 days — a misread")
+
+    def test_parse_fomc_takes_the_decision_day_and_projection_flag(self):
+        page = ('<a id="1">2027 FOMC Meetings</a>'
+                '<div class="fomc-meeting__month x"><strong>January</strong></div>'
+                '<div class="fomc-meeting__date y">26-27</div>'
+                '<div class="fomc-meeting__month x"><strong>April/May</strong></div>'
+                '<div class="fomc-meeting__date y">30-1*</div>')
+        self.assertEqual(w.parse_fomc(page), [{"date": "2027-01-27", "sep": False},
+                                              {"date": "2027-05-01", "sep": True}])
+
+    def test_jobs_report_dates_follow_the_bls_rule(self):
+        from datetime import date
+        self.assertEqual(w.jobs_report_dates(date(2026, 12, 1), date(2027, 2, 28)),
+                         ["2026-12-04", "2027-01-08", "2027-02-05"],
+                         "Jan 1 2027 is a holiday, so that release moves a week")
+
+    def test_announced_date_beats_estimate_and_survives_a_rebuild(self):
+        from datetime import date
+        t = date(2026, 12, 18)
+        entries = [{"ticker": "MU", "company": "Micron", "sector": "Memory"}]
+        cache = {"earnings_history": {"MU": ["2026-03-18", "2026-12-17"]}}
+        cal = w.build_earnings_calendar(entries, cache, [], t)
+        self.assertEqual(cal[0]["confidence"], "estimated")
+        changed = w.apply_announcements(cal, [{"ticker": "MU", "headlines": [
+            {"t": "Micron to report fiscal Q2 results on March 19"}]}], t)
+        self.assertEqual((changed, cal[0]["next_earnings"], cal[0]["confidence"]),
+                         (["MU"], "2027-03-19", "announced"))
+        again = w.build_earnings_calendar(entries, cache, cal, t)
+        self.assertEqual(again[0]["next_earnings"], "2027-03-19")
+
+    def test_attention_ranks_risk_and_imminent_events_first(self):
+        from datetime import date
+        t = date(2026, 12, 18)
+        entries = [{"ticker": "A", "path": "Investing/Wiki/Sectors/L06 Memory/HBM/A"},
+                   {"ticker": "B", "path": "Investing/Wiki/Sectors/L06 Memory/HBM/B"}]
+        pillars = {"A": [{"state": "ok"}, {"state": "ok"}],
+                   "B": [{"state": "risk"}, {"state": "ok"}]}
+        events = [{"ticker": "A", "date": "2026-12-22", "label": "A earnings", "confidence": "estimated"}]
+        lp = {"ai-buildout": {"06": {"score": -4}}}
+        rows = w.attention_list(entries, pillars, {"B": "Drifting (12-01) — pricing"}, events, lp, t)
+        self.assertEqual([r["ticker"] for r in rows], ["B", "A"])
+        self.assertEqual(rows[0]["score"], 2 + 2 + 1)
+        self.assertIn("thesis drifting", rows[0]["reasons"])
+        self.assertEqual(rows[1]["score"], 2 + 1)
+        self.assertEqual(rows[1]["health"], 1.0)
+
+    def test_catalyst_failure_never_marks_a_ticker_failed(self):
+        """A dead Fed page or EDGAR timeout must not block or poison the digest."""
+        saved = w.fetch_url
+
+        def boom(url, **kw):
+            raise OSError("host down")
+        w.fetch_url = boom
+        try:
+            w.PROVIDERS.clear()
+            w.PROVIDERS["test"] = lambda entry, hours: [item("NVDA wins a new contract")]
+            rc = w.main(["--tickers", "NVDA", "--providers", "test", "--no-topics",
+                         "--no-macro", "--refresh-catalysts", "--output", self.digest])
+        finally:
+            w.fetch_url = saved
+        self.assertEqual(rc, 0)
+        with open(self.digest) as f:
+            digest = json.load(f)
+        self.assertEqual(digest["errors"], [])
+        self.assertTrue(digest["catalyst_stats"]["errors"])
+        for key in ("pillar_index", "catalysts", "attention"):
+            self.assertIn(key, digest)
+        self.assertFalse(os.path.exists(w.EARNINGS_CAL),
+                         "a test digest path must never rewrite the real calendar")
+
     def test_sync_macro_updates_ratings_and_keeps_headlines(self):
         yaml_path = os.path.join(self.tmp, "macro.yaml")
         with open(yaml_path, "w", encoding="utf-8") as f:
@@ -421,6 +544,19 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(digest["macro"][0]["status"], "tailwind")
         self.assertEqual(digest["macro"][0]["headlines"], [{"t": "Fed holds"}])
         self.assertEqual(digest["sector_pressure"]["Utilities"]["score"], 1)
+
+    def test_sync_rereads_pillars_and_rebuilds_attention(self):
+        """/brief edits pillar rows after the fetch; the sync must pick them up
+        (NVDA's real analysis.md carries a Thesis Pillars table)."""
+        with open(self.digest, "w") as f:
+            json.dump({"tickers": [], "scope": ["NVDA"], "macro": []}, f)
+        self.assertEqual(w.sync_macro(self.digest), 0)
+        with open(self.digest) as f:
+            digest = json.load(f)
+        self.assertIn("NVDA", digest["pillar_index"])
+        self.assertEqual([r["ticker"] for r in digest["attention"]], ["NVDA"])
+        self.assertTrue(all(e["kind"] == "macro" for e in digest["catalysts"]),
+                        "empty earnings history → only the computed macro dates")
 
 
 if __name__ == "__main__":

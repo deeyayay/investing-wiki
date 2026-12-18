@@ -23,6 +23,15 @@
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| {{claim the thesis needs to stay true}} | On track | → | {{MM-DD — evidence}} |
+
+---
+
 ## Scoring Summary
 _Last scored: — | [[Scoring Rubric]]_
 

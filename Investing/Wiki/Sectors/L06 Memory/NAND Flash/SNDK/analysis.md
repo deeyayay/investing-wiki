@@ -25,6 +25,18 @@ The structural thesis has two legs. **First, NAND as the agentic-AI storage work
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| NAND demand from the AI data wave | On track | → | Record revenue; fifth straight beat |
+| Pricing durability | At risk | ↓ | 'Muted pricing' guide; premarket plunge (10-02) |
+| HBF roadmap | On track | → | No contrary evidence |
+| Capital return | On track | ↑ | $14B buyback (10-02) |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-17 | [[Scoring Rubric]]_
 

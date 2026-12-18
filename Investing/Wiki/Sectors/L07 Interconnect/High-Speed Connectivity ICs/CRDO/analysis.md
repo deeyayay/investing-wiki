@@ -46,6 +46,17 @@ Triggered by `/brief`'s 09-01-evening escalation: an 8-K (items 2.02/9.01) showe
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| AEC de-facto standard | At risk | ↓ | Marvell launches rival AECs; CRDO −6% (12-08) |
+| Hyperscaler demand | Behind | → | Revenue >2x YoY (12-01), but guide read as soft; 'customer risk' (12-02) |
+| Optical expansion (DustPhotonics) | On track | → | Deal closed 05-28; contribution not yet read |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-07 | [[Scoring Rubric]]_
 

@@ -1,7 +1,7 @@
 ---
 ticker: VRT
 company: Vertiv Holdings Co
-cik: "0001793309"
+cik: "0001674101"
 exchange: NYSE
 sector: Cloud Infrastructure
 layer: L04

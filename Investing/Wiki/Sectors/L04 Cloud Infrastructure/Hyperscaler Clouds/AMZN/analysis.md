@@ -29,6 +29,17 @@ The primary risk is capex overshoot: Amazon is spending at a pace ($44B/quarter)
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| AWS growth | On track | ↑ | Earnings crushed expectations (09-07) |
+| Capex absorbed without pullback | On track | ↑ | Capex fears did not materialize (09-07) |
+| Trainium cost/margin moat | On track | → | No direct evidence since onboarding; GPU adds are third-party |
+
+---
+
 ## Scoring Summary
 _Last scored: — | [[Scoring Rubric]]_
 

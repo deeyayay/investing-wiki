@@ -25,6 +25,17 @@ HAMR is also a margin story: higher areal density means more TB per drive on a s
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| HAMR exabyte-tier demand | On track | ↑ | Nearline capacity locked through 2028 (09-14) |
+| Earnings delivery | On track | ↑ | Beat + above-consensus guide (10-27) |
+| $/TB advantage over flash | On track | → | No contrary evidence |
+
+---
+
 ## Scoring Summary
 _Not yet scored — run `/score-ticker STX`._
 

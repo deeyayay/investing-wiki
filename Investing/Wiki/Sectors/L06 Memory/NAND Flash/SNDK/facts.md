@@ -2,7 +2,7 @@
 # Layer 1 — Facts KB (machine-readable)
 ticker: SNDK
 company: "SanDisk Corporation"
-cik: "0001110803"
+cik: "0002023554"
 exchange: NASDAQ
 sector: Semiconductors
 

@@ -45,6 +45,17 @@ Trigger: `/brief` flagged a 09-07 report (TrendForce, relaying South Korea's Eco
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| AI storage demand | Behind | ↓ | 11-02 guide miss read as cooling against sold-out-into-2027 |
+| NAND pricing | At risk | ↓ | TrendForce 1Q27 contracts flat to −5%; Goldman cut (12-01) |
+| BiCS technology and fab scale | On track | → | BiCS10 in mass-production ramp |
+
+---
+
 ## Scoring Summary
 _Last scored: — | [[Scoring Rubric]]_
 

@@ -29,6 +29,18 @@ Key risks: (1) extreme valuation (~143x forward P/E) leaving no margin of safety
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| ARR growth | On track | → | ARR $5.25B (+24%); FY27 guide $5.94B |
+| Billings momentum | Behind | ↓ | Billings decelerated in Q1 FY2027 |
+| Platform cross-sell | On track | ↑ | HCL partnership expansion (09-15) |
+| SASE extension via Zscaler | On track | → | $43.9B deal signed (11-23); stock terms unread |
+
+---
+
 ## Scoring Summary
 _Last scored: — | [[Scoring Rubric]]_
 

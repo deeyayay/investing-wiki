@@ -7,7 +7,7 @@
 
 ticker: ANET
 company: "Arista Networks"
-cik: "0001313925"
+cik: "0001596532"
 exchange: NYSE
 sector: "Cloud Infrastructure"
 

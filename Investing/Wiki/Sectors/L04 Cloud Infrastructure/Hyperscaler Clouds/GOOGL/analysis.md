@@ -29,6 +29,17 @@ Risks: Competition is intense — AWS/Azure each hold larger cloud market share 
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Google Cloud growth | On track | → | Cloud $20B Q1 (+63%); $462B backlog |
+| Proprietary inference stack (TPU) | On track | ↑ | MediaTek chip + TPU-driven PT raise (09-28) |
+| Regulation stays non-structural | On track | → | Ad-tech remedy without breakup (09-17); €403M EU fine (09-28) |
+
+---
+
 ## Scoring Summary
 _Last scored: — | [[Scoring Rubric]]_
 

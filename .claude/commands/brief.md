@@ -33,7 +33,13 @@ stderr and stop; do not paper over it by triaging a stale digest.
 
 Read `Investing/Raw/Inbox/watchlist-refresh-digest.json`. It is the ONLY file
 you read unconditionally. Keys: `tickers`, `topics`, `discovered`, `macro`,
-`sector_pressure`, `errors`, `providers`, `not_in_registry`.
+`sector_pressure`, `layer_pressure`, `pillar_index`, `catalysts`, `attention`,
+`errors`, `providers`, `not_in_registry`.
+
+`pillar_index` gives each ticker's thesis pillars (name, status, trend) — use it
+to name *which* pillar an item hits without opening analysis.md. `catalysts` is
+what is dated in the next 45 days; `attention` ranks the names by pillars at
+risk, drift, imminent events and layer pressure.
 
 If `with_news` is 0, `topics` is empty and no `macro` driver has headlines:
 report "Quiet day — N scanned" plus any errors, and **stop**. Write nothing.
@@ -107,6 +113,21 @@ Never write to a quiet ticker's signals.md.
 - Drift status: update the `**Drift status:**` and `**Last validated:**` lines
   only when the direction actually changes (On track / Drifting / Broken).
   **Headline evidence alone never sets Broken** — flag for `/dig` instead.
+- Thesis Pillars: when a THESIS item hits a named pillar, edit **only that
+  row's** Status, Trend and Last evidence (`MM-DD — evidence ≤12 words`).
+  Status moves one step per headline at most (On track ↔ Behind ↔ At risk);
+  a pillar that would go further is a `/dig`. Never add or remove pillars here —
+  that is `/dig`'s job. No Thesis Pillars section → leave it for `/dig`.
+
+**Catalysts.yaml — dated events.** When a headline names a dated future event
+that bears on a macro driver or a watched ticker (a tariff deadline, a rule
+taking effect, an FDA date, a launch), append it under `events:` with `date`,
+`label`, `driver` or `ticker`, `impact`, `source`. Earnings dates need no entry:
+an "X to report results on <date>" headline already upgrades the calendar.
+
+After any pillar, drift or Catalysts.yaml edit, run
+`python3 scripts/watchlist_refresh_fetch.py --sync-macro` so the dashboard's
+Focus tab shows the post-triage state (no network; re-reads pillars and drift).
 
 ## Phase 6 — Social signals (only if Tweets.md has content)
 
@@ -146,6 +167,8 @@ Scanned N | with news M | material K | drift flags J | topics T | errors E
 **Macro:** driver — status (↑ changed today from X) · one line per driver that changed
 **Sector pressure:** most-helped and most-hurt sectors from `sector_pressure` (score, drivers)
 **Where it lands:** the 3 most-hurt and most-helped theme layers from `layer_pressure` (e.g. AI Buildout L10 −4)
+**Needs a look:** top 5 of `attention` with score ≥ 2 — TICK (score) reasons · pillar changes made today marked ↑/↓
+**Coming up (7 days):** each `catalysts` event in the next 7 days — date, label, est./confirmed
 
 | Ticker | Verdict | Item | Action |
 |--------|---------|------|--------|
@@ -164,7 +187,10 @@ Print the same summary in chat.
 ## Phase 8 — Publish (skip with --no-push)
 
 Commit everything touched (digest, Macro Drivers.yaml, signals.md / analysis.md
-edits, the summary, any archived sentiment) as `Brief YYYY-MM-DD` and push.
+edits, Catalysts.yaml, `Earnings Calendar.json`, `Investing/Raw/Inbox/.catalyst-cache.json`,
+the summary, any archived sentiment) as `Brief YYYY-MM-DD` and push. The
+catalyst cache must be committed: each scheduled run starts from a fresh
+checkout, and without it every run refetches the week's EDGAR history.
 
 ## Token discipline
 

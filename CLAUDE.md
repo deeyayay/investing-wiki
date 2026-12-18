@@ -20,6 +20,8 @@ Investing/
       Topics.yaml                  ← theme registry (news themes, not tickers)
       Macro Drivers.yaml           ← market-wide forces, rated by /brief (top of the funnel)
       Theme Map.yaml               ← each theme layer → sectors + direct drivers (funnel step 2)
+      Catalysts.yaml               ← hand-entered dated events (tariff deadlines, rules, launches)
+      Earnings Calendar.json       ← next earnings per ticker — written by the fetcher (funnel step 3)
       Sentiment Index.md           ← aggregated sentiment tracking
       Watchlist.md                 ← core holdings + speculative + compounders
       AI Buildout Stack.md         ← canonical 12-layer taxonomy + dashboard JSON
@@ -170,7 +172,7 @@ costs a research pass, and only names that survive both get three-layer files.
 ### Macro Drivers — the top of a top-down funnel
 
 The wiki is moving to a top-down read: **macro → sector → theme → technology → company**.
-Steps 1 (macro → sector) and 2 (sector → theme layer) are live; companies are linked in step 3.
+Steps 1 (macro → sector), 2 (sector → theme layer) and 3 (layer → company) are live.
 
 `Investing/Wiki/Reference/Macro Drivers.yaml` holds 8 market-wide forces (rates, inflation,
 growth, the dollar, oil, trade, US–China tech controls, Big Tech AI spending). They are **not**
@@ -200,6 +202,30 @@ theme or layer in the map is missing from the `STACKS` registry in `index.html`,
 **Pushing to `master` does not deploy the page.** GitHub Pages serves the `gh-pages` branch;
 the digest (ratings, pressure) updates live from `master`, but any `index.html` change goes
 live only after `/dashboard` copies it to `gh-pages`.
+
+**Step 3 — companies: pillars, catalysts, attention.** All zero model tokens except writing pillars.
+
+- **Thesis Pillars** — a `## Thesis Pillars` table in each `analysis.md` (above Scoring Summary):
+  3–5 load-bearing claims, each On track / Behind / At risk with a trend. `/dig` creates and
+  re-tests them; `/brief` only moves one row's status when news hits it. The fetcher reads them
+  into `pillar_index`. Seeded 2026-12-18 for the 24 watched names with an `analysis.md`.
+- **Catalysts** — refetched at most weekly (`.catalyst-cache.json` in Inbox, **committed** so
+  fresh cloud checkouts keep it): earnings estimated from each company's SEC 8-K **Item 2.02**
+  history (same quarter last year + 52 weeks, landing within days), upgraded to `announced` when
+  a headline says "X to report results on <date>"; FOMC decision days scraped from
+  federalreserve.gov; jobs reports from the BLS rule; plus `Catalysts.yaml`. Foreign listings have
+  no EDGAR history — enter their dates by hand in `Earnings Calendar.json` as `"confidence": "manual"`.
+- **Attention** — each name scored: pillar at risk 2, behind 1, drifting 2 / broken 3, earnings
+  ≤7d 2 (≤14d 1), +1 for layer macro ≤ −3 only if already flagged. The **Focus** tab shows the
+  ranked list (score ≥ 2), a week-by-week calendar, and each layer's names ranked by pillar health;
+  pillars also show on Watchlist cards and as a dot on stack-map chips.
+- `--sync-macro` also re-reads pillars and drift and rebuilds `catalysts` + `attention` from the
+  cache, so run it after any `/brief` or `/dig` edit. `--no-catalysts` skips the pass;
+  `--refresh-catalysts` forces the weekly refetch. Changing the `attention` / `catalysts` /
+  `pillar_index` schema without updating `renderFocusTab` blanks the tab.
+- **Registry CIKs are verified** against SEC's ticker list by `check_registry.py`. A wrong CIK is
+  silent: on 2026-12-18 twelve were wrong (ANET pointed at another company), so the brief showed
+  the wrong filings and earnings estimates came from the wrong history.
 
 ### Topics — theme coverage alongside tickers
 

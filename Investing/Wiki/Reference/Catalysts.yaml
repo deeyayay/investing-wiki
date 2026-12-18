@@ -1,0 +1,28 @@
+# Catalysts — hand-entered dated events (step 3 of the top-down funnel).
+#
+# Most of the calendar builds itself at zero model tokens:
+#   earnings    estimated from each company's SEC 8-K Item 2.02 history,
+#               upgraded to "announced" when a headline gives the date
+#               (written to Earnings Calendar.json)
+#   Fed         FOMC decision days, scraped weekly from federalreserve.gov
+#   jobs report estimated by BLS's release rule
+#
+# This file is for everything else with a date: a tariff deadline, an
+# export-control rule taking effect, a product launch, an FDA decision.
+# /brief adds one when a headline names a dated future event that bears on a
+# macro driver or a watched ticker. Past events can be deleted freely.
+#
+# Fields (one line each — regex-parsed, stdlib only)
+#   date     YYYY-MM-DD
+#   label    what happens, ≤10 words
+#   driver   a Macro Drivers.yaml id it hits (optional)
+#   ticker   a watched ticker it hits (optional)
+#   impact   high | medium | low
+#   source   where the date came from
+
+events:
+  # - date: 2027-01-15
+  #   label: "Section 232 semiconductor tariff decision due"
+  #   driver: trade
+  #   impact: high
+  #   source: "Reuters 2026-12-10"

@@ -25,6 +25,18 @@ The thesis is that hyperscaler custom silicon spend grows from ~$10B to $100B+ o
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Custom AI ASICs for hyperscalers | On track | → | Google relationship sized at $12B; some revenue beyond 2029 |
+| Interconnect (SerDes/DSP/optics) | On track | ↑ | Connectivity outlook $20B (10-08) |
+| Top-line delivery | Behind | → | FQ3 revenue miss/in-line; strong FQ4 guide (12-01) |
+| Lumentum deal dilution | Behind | ↓ | All-stock $80–115B deal; terms unverified (11-02) |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-17 | [[Scoring Rubric]]_
 

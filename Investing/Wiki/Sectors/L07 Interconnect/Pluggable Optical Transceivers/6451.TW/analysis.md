@@ -29,6 +29,17 @@ ShunSin's Foxconn/Hon Hai parentage is a double-edged strategic asset. It provid
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| CPO adoption at NVIDIA/TSMC | On track | ↑ | TSMC: CPO mass production from H2 2026 (08-31) |
+| Revenue ramp | At risk | ↓ | Revenue and profit reported falling sharply (11-13) |
+| Margin step-up to CPO economics | Behind | ↓ | Trough extended; bond issue planned (11-13) |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-18 | [[Scoring Rubric]]_
 _⚠️ Low-confidence: balance sheet and gross margin data absent from wiki; re-score after Q2 2026 earnings (est. 2026-07-31)._

@@ -29,6 +29,17 @@ The primary risks are valuation (~72x non-GAAP forward P/E), competition from Cr
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Platform consolidation | On track | ↑ | $4.5B Applied Compute acquisition (11-18) |
+| NGS ARR growth | On track | → | NGS ARR $8.1B (+60% YoY) |
+| AI-native product velocity | On track | ↑ | AI continuous security testing launch (09-22) |
+
+---
+
 ## Scoring Summary
 _Last scored: — | [[Scoring Rubric]]_
 

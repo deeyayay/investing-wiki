@@ -1,7 +1,7 @@
 ---
 ticker: MRVL
 company: "Marvell Technology"
-cik: "0001058057"
+cik: "0001835632"
 exchange: NASDAQ
 sector: "Compute Hardware"
 

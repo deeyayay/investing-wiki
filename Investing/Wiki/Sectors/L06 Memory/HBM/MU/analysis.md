@@ -25,6 +25,18 @@ The underappreciated secondary driver is NAND: agentic AI workloads require NVMe
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| HBM demand and contracted supply | On track | ↑ | $32B commitments; 2027 near sellout (11-23) |
+| Pricing from tight supply | On track | ↑ | Micron warns DRAM tighter in 2027–28 (11-30) |
+| Only US-domiciled HBM supplier | On track | → | SK hynix Indiana plant is a 2030 watch item |
+| Designed into every NVIDIA GPU | On track | ↓ | NVIDIA's alternative HBM technology is an escalated watch item |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-17 | [[Scoring Rubric]]_
 

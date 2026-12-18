@@ -16,6 +16,17 @@ The thesis is leveraged to a structural rearmament cycle: drone-centric warfare,
 **Key moat:** Programs of record + battlefield-proven incumbency + ITAR/classified barriers (made-in-USA defense supplier).
 **Key risks:** Budget/CR-driven lumpiness; BlueHalo integration; low-cost-drone competition; valuation sensitivity to conflict-demand expectations.
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Core drone and loitering-munition orders | On track | ↑ | FQ2 beat on EPS and revenue (12-08) |
+| Directed energy as a funded leg | On track | ↑ | $465M Army + $405M Middle East laser orders |
+| Top-line execution | On track | ↑ | FQ2 reversed the 09-09 revenue miss |
+
+---
+
 ## Scoring Summary
 _Not yet scored — run `/score-ticker AVAV`._
 

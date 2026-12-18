@@ -29,6 +29,18 @@ The critical risks are revenue concentration and governance. A single $471.7M co
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Contracted backlog | On track | → | TCV $2.7B (11-12) |
+| Backlog → revenue conversion | At risk | ↓ | Georgia build slips to 2027; 2026 exit revenue cut (12-11) |
+| Non-dilutive financing (Dell DFS) | On track | → | $1.44B DFS financing in place |
+| Platform quality (NVIDIA Exemplar) | On track | → | Exemplar Cloud certification |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-04 (revised) | [[Scoring Rubric]]_
 

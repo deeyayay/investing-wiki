@@ -69,7 +69,8 @@ nothing and costs tokens.
 ## Step 4 — Re-test the thesis leg by leg
 
 Take the One-Line Thesis and Investment Thesis from analysis.md and break them
-into their claims. Test each against what Steps 2–3 actually found:
+into their claims — start from the `## Thesis Pillars` table if it exists; those
+rows are the claims. Test each against what Steps 2–3 actually found:
 
 | Verdict | Meaning |
 |---|---|
@@ -93,6 +94,13 @@ no interpretation.
 - Conviction Log: `| date | event ≤15 words | ↑/↓/→ | why, 1–2 sentences |`
 - Drift status + `**Last validated:**` — this skill *may* set `Broken`
 - Thesis verdict table from Step 4, under a `### Deep Pass — YYYY-MM-DD` heading
+- `## Thesis Pillars` (above Scoring Summary): 3–5 rows, `| Pillar | Status |
+  Trend | Last evidence |`. Status from the verdicts: CONFIRMED/INTACT → On
+  track, WEAKENED → Behind (At risk if a second leg leans on it), BROKEN → At
+  risk. This is the one place pillars may be added, renamed or removed — the
+  daily brief only moves a row's status. Create the section if it is missing.
+- Then `python3 scripts/watchlist_refresh_fetch.py --sync-macro` so the
+  dashboard's Focus tab reflects the new pillars.
 
 **signals.md** — one Research Log line:
 `- **YYYY-MM-DD** — 🔬 DIG | [n] filings read, [m] claims tested, verdict: [X]`

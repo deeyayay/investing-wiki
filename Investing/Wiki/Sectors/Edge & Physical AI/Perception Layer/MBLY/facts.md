@@ -2,7 +2,7 @@
 # Layer 1 — Facts KB (machine-readable)
 ticker: MBLY
 company: "Mobileye Global Inc."
-cik: "0001800227"
+cik: "0001910139"
 exchange: NASDAQ
 sector: "Robotics & Edge AI"
 

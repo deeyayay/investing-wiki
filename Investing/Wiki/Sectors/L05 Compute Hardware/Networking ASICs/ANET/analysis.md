@@ -25,6 +25,17 @@ Arista's software moat (EOS) means customers don't just buy switches — they bu
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Ethernet wins AI clusters | On track | ↑ | AI orders surging, 2026 outlook raised (08-26) |
+| Hyperscaler capex cycle | On track | → | Cycle intact; no pullback on file |
+| Software-driven networking moat | On track | → | No contrary evidence |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-17 | [[Scoring Rubric]]_
 

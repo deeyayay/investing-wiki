@@ -2,7 +2,7 @@
 # Layer 1 — Facts KB (machine-readable)
 ticker: LIN
 company: "Linde plc"
-cik: "0001707092"
+cik: "0001707925"
 exchange: NASDAQ
 sector: "Semiconductors"
 

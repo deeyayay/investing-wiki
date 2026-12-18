@@ -29,6 +29,17 @@ Nvidia commands ~86% of AI accelerator market share and has an 18-year head star
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| AI GPU revenue ramp | On track | ↑ | Record Q2 revenue, ~+50% YoY (09-07) |
+| Credible alternative to NVIDIA | On track | ↑ | Meta partnership advances (10-27) |
+| Customer demand durability | On track | → | 10-12 'customer reset' headlines unconfirmed — watch |
+
+---
+
 ## Scoring Summary
 _Last scored: — | [[Scoring Rubric]]_
 

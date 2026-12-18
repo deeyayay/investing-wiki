@@ -31,6 +31,17 @@ The key overhang is SiC and automotive. EV demand weakness in 2024–2025 caused
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| photonixFAB silicon-photonics option | On track | ↑ | TSMC confirms CPO ramp from H2 2026 (08-31) |
+| Non-automotive growth | On track | ↑ | Q1 beat; wide-bandgap +152% YoY |
+| Automotive recovery | Behind | → | H2 recovery guided, not yet shown |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-19 (refresh — post photonixFAB signal ingestion) | [[Scoring Rubric]]_
 

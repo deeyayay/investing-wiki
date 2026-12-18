@@ -12,6 +12,10 @@ Checks:
        unpaged     -> registered but nothing on disk (reported, not an error)
   3. `sector:` matches the top-level sector folder, Lxx prefix stripped
   4. ticker pages on disk that no ticker in the registry claims
+  5. `cik:` matches SEC's own ticker list (offline: uses the fetcher's weekly
+     cache at Investing/Raw/Inbox/.sec-company-tickers.json; skipped if absent).
+     A wrong CIK is silent: the brief shows another company's filings and the
+     earnings calendar estimates from the wrong history.
 
 Exit 0 when clean, 1 on any error. Warnings (unpaged, orphans) do not fail
 unless --strict is passed.
@@ -27,6 +31,29 @@ REGISTRY = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Monitor Re
 SECTORS_DIR = os.path.join(REPO_ROOT, "Investing", "Wiki", "Sectors")
 LAYER_PREFIX_RE = re.compile(r"^L\d\d ")
 LAYER_FILES = ("facts.md", "analysis.md", "signals.md")
+SEC_TICKERS = os.path.join(REPO_ROOT, "Investing", "Raw", "Inbox", ".sec-company-tickers.json")
+# Not SEC registrants by choice (foreign filers kept off EDGAR on purpose).
+CIK_EXEMPT = {"POET", "SIVE"}
+
+
+def cik_errors(entries, sec_path=SEC_TICKERS):
+    """Registry CIKs that disagree with SEC's ticker → CIK list."""
+    import json
+    if not os.path.exists(sec_path):
+        return []
+    with open(sec_path, encoding="utf-8") as f:
+        raw = json.load(f)
+    by_ticker = {v["ticker"]: v for v in (raw.values() if isinstance(raw, dict) else raw)}
+    out = []
+    for ticker, e in sorted(entries.items()):
+        sec = by_ticker.get(ticker)
+        cik = e.get("cik")
+        if not sec or ticker in CIK_EXEMPT or not cik or cik == "null":
+            continue
+        if int(cik) != int(sec["cik_str"]):
+            out.append('%s: cik %s but SEC lists %010d (%s)'
+                       % (ticker, cik, int(sec["cik_str"]), sec.get("title", "")))
+    return out
 
 
 def parse_registry():
@@ -99,6 +126,8 @@ def main():
         if expected_sector and e.get("sector") != expected_sector:
             errors.append('%s: sector "%s" but folder says "%s"'
                           % (ticker, e.get("sector"), expected_sector))
+
+    errors.extend(cik_errors(entries))
 
     orphans = disk_tickers() - set(entries)
     for t in sorted(orphans):

@@ -16,6 +16,17 @@ The investment debate is about the ladder's slope versus the base's erosion. Ent
 **Key moat:** REM data flywheel + EyeQ SoC + RSS safety model, monetized across a large shipping ADAS base.
 **Key risks:** ADAS price/volume erosion; intense competition (NVIDIA/Qualcomm/Tesla/China); Intel-stake overhang; timing of eyes-off/robotaxi monetization.
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| High-volume production economics | On track | ↑ | New US automaker design win (09-07) |
+| Earnings estimates | Behind | ↓ | Estimate cut; −4% on the 08-26 print |
+| Robotaxi / full self-drive credibility | Behind | → | Robotaxi-skepticism coverage (08-25) |
+
+---
+
 ## Scoring Summary
 _Not yet scored — run `/score-ticker MBLY`._
 

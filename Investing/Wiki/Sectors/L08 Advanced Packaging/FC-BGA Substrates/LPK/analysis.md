@@ -29,6 +29,17 @@ Near-term financials are pressured: 2026 guidance is €105-120M revenue with a 
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Glass-substrate process selected | On track | ↑ | Purchase LOI from a major Asian packager (09-23) |
+| Order timing | At risk | ↓ | FY26 guidance cut on delayed orders (09-30) |
+| Funding without heavy dilution | Behind | ↓ | Shares −12% on dilution concerns (09-24) |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-19 | [[Scoring Rubric]]_
 

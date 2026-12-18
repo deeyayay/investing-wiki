@@ -25,6 +25,17 @@ This is, however, a **pre-revenue, pre-construction developer** — the thesis i
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| China export tightening | On track | ↑ | Chinese rare-earth shipments to the US halted (09-04) |
+| Project financing (EXIM) | Behind | ↑ | EXIM reauthorized to 2031 (12-17); loan commitment still pending |
+| Elk Creek economics | On track | ↑ | Economic assessment raised |
+
+---
+
 ## Scoring Summary
 _Not yet scored — run `/score-ticker NB`. (Expect a low composite: the thesis is binary optionality on financing, not current fundamentals.)_
 

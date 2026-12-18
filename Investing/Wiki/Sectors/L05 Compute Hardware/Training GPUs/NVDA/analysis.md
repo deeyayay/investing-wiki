@@ -25,6 +25,18 @@ NVIDIA is the picks-and-shovels king of the AI era. Every major hyperscaler (Mic
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| AI compute demand | On track | ↑ | Earnings beat; $150B buyback (10-12) |
+| CUDA software moat | On track | → | No contrary evidence |
+| Leadership continuity | At risk | ↓ | CEO resignation reported; 8-K item 5.02 (11-12/13) |
+| Circular-financing exposure | Behind | ↓ | $3B into Meta's share offering (10-27) |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 

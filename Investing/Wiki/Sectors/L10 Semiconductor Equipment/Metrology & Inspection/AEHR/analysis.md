@@ -25,6 +25,17 @@ Aehr Test Systems builds specialized test and burn-in systems for compound semic
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| AI burn-in demand | On track | ↑ | FQ1 FY27 beat, outlook raised (11-02) |
+| TAM beyond SiC | On track | ↑ | First OpenLight Photonics production order (12-01) |
+| SiC/EV recovery | Behind | → | SiC/EV softness still the near-term drag |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-17 | [[Scoring Rubric]]_
 

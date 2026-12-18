@@ -29,6 +29,18 @@ The primary financial risk is catastrophe exposure on the retained homeowners bo
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Growth | On track | ↑ | Revenue +79% YoY (Q2 2026) |
+| Loss-ratio compression | Behind | ↓ | Attritional GLR 54%→59% on Pet mix (09-23) |
+| AI cost moat | On track | ↑ | LAE 5% vs ~9% industry (09-23) |
+| Positive adj. EBITDA by Q4 2026 | On track | ↑ | FY guide implies +$8M Q4 adj. EBITDA |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-09-23 | /dig LMND --score_
 

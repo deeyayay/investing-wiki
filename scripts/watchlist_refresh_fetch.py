@@ -66,6 +66,8 @@ WATCHLIST = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Watchlist
 TOPICS = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Topics.yaml")
 MACRO = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Macro Drivers.yaml")
 THEME_MAP = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Theme Map.yaml")
+EARNINGS_CAL = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Earnings Calendar.json")
+CATALYSTS = os.path.join(REPO_ROOT, "Investing", "Wiki", "Reference", "Catalysts.yaml")
 # The 11 standard market sectors. Macro drivers push on these, not on the AI
 # stack's layers, so the top of the funnel works for any stock.
 SECTORS = [
@@ -93,6 +95,12 @@ USER_AGENT = "Mozilla/5.0 (investing-wiki watchlist-refresh)"
 SEC_UA_PLACEHOLDER = "investing-wiki set-SEC_USER_AGENT@example.com"
 SEC_USER_AGENT = os.environ.get("SEC_USER_AGENT", SEC_UA_PLACEHOLDER)
 SEEN_RETENTION_DAYS = 21
+# Step 3 — catalysts. Earnings dates move slowly, so the EDGAR history and the
+# Fed calendar are refetched weekly, not on every run (zero model tokens either way).
+CATALYST_CACHE_PATH = os.path.join(INBOX_DIR, ".catalyst-cache.json")
+CATALYST_MAX_AGE_DAYS = 6
+CATALYST_HORIZON_DAYS = 45
+FOMC_URL = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
 
 # Headline patterns that are never thesis-relevant — dropped before they cost tokens.
 NOISE_PATTERNS = [
@@ -434,16 +442,467 @@ def sync_macro(digest_path, macro_path=None):
     digest["sector_pressure"] = sector_pressure(drivers)
     digest["layer_pressure"] = layer_pressure(
         parse_theme_map(THEME_MAP), drivers, digest["sector_pressure"])
+    sync_focus(digest, drivers)
     with open(digest_path, "w", encoding="utf-8") as f:
         json.dump(digest, f, indent=1, ensure_ascii=False)
     rated = sum(1 for d in drivers if d["status"] != "unrated")
-    print("Synced %d macro drivers (%d rated) into %s"
-          % (len(drivers), rated, os.path.relpath(digest_path, REPO_ROOT)))
+    print("Synced %d macro drivers (%d rated), %d names' pillars, %d events into %s"
+          % (len(drivers), rated, len(digest.get("pillar_index", {})),
+             len(digest.get("catalysts", [])), os.path.relpath(digest_path, REPO_ROOT)))
     return 0
+
+
+def sync_focus(digest, drivers, today=None):
+    """Step 3 half of the sync: /brief edits pillar rows and drift lines AFTER
+    the fetch, so re-read them and rebuild the calendar (from the cache — no
+    network) and the attention list, or the page shows the pre-triage state."""
+    today = today or datetime.now(timezone.utc).date()
+    reg = {e["ticker"]: e for e in parse_registry(REGISTRY)}
+    scope = digest.get("scope") or sorted(parse_watchlist_tickers(WATCHLIST))
+    entries = [dict(reg[t]) for t in scope if t in reg]
+    for e in entries:
+        e["folder"] = resolve_folder(e["ticker"], e.get("path"))
+        e["thesis"], e["drift"] = extract_thesis(e["folder"])
+    pillars = {e["ticker"]: p for e in entries for p in [parse_pillars(e["folder"])] if p}
+    digest["pillar_index"] = pillars
+    digest["drift_index"] = {e["ticker"]: e["drift"] for e in entries if e.get("drift")}
+    events = digest.get("catalysts", [])
+    cache = load_catalyst_cache()
+    cal = None
+    if cache.get("fetched"):
+        existing = []
+        if os.path.exists(EARNINGS_CAL):
+            with open(EARNINGS_CAL, encoding="utf-8") as f:
+                existing = json.load(f)
+        cal = build_earnings_calendar(entries, cache, existing, today)
+        events = catalyst_events(cal, cache, parse_catalyst_events(CATALYSTS), entries, drivers, today)
+        digest["catalysts"] = events
+        stats = digest.setdefault("catalyst_stats", {})
+        stats.update(fetched=cache["fetched"], horizon_days=CATALYST_HORIZON_DAYS,
+                     earnings=sum(1 for e in events if e["kind"] == "earnings"),
+                     macro=sum(1 for e in events if e["kind"] == "macro"))
+    digest["attention"] = attention_list(
+        entries, pillars, digest["drift_index"], events, digest.get("layer_pressure", {}), today, cal)
 
 
 # Financial headlines sometimes tag a company with its exchange. Reliable when
 # present, but rare in RSS titles — which is why the name index below exists.
+# ---- Step 3: pillar scorecard, catalyst calendar, attention ranking --------
+#
+# Pillars are the thesis split into 3–5 load-bearing claims, kept as a table in
+# each analysis.md. Catalysts are dated events ahead: earnings (estimated from
+# EDGAR, confirmed by headlines), FOMC meetings, jobs reports and hand-entered
+# events from Catalysts.yaml. The attention list combines both with drift and
+# layer pressure so the dashboard can say which names to look at this week.
+# All of it is parsing and arithmetic — zero model tokens.
+
+PILLAR_STATUS = {"on track": 1, "behind": 0, "at risk": -1}
+
+
+def parse_pillars(folder):
+    """Rows of the `## Thesis Pillars` table in analysis.md, or [] if absent.
+
+    | Pillar | Status | Trend | Last evidence |  — Status is On track /
+    Behind / At risk; anything else is kept but scores as unknown.
+    """
+    if not folder:
+        return []
+    path = os.path.join(folder, "analysis.md")
+    if not os.path.isfile(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    m = re.search(r"^## Thesis Pillars\s*\n(.*?)(?=^## |^---\s*$|\Z)", text, re.M | re.S)
+    if not m:
+        return []
+    out = []
+    for line in m.group(1).splitlines():
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 2 or cells[0].lower() == "pillar" or set(cells[0]) <= set("-: "):
+            continue
+        status = cells[1]
+        out.append({
+            "name": cells[0],
+            "status": status,
+            "state": {1: "ok", 0: "behind", -1: "risk"}.get(
+                PILLAR_STATUS.get(status.lower().strip("* ")), "unknown"),
+            "trend": cells[2] if len(cells) > 2 else "",
+            "evidence": cells[3] if len(cells) > 3 else "",
+        })
+    return out
+
+
+def pillar_counts(pillars):
+    c = {"ok": 0, "behind": 0, "risk": 0, "unknown": 0}
+    for p in pillars:
+        c[p["state"]] += 1
+    return c
+
+
+# Sector folders outside the 12-layer stack map to AI Buildout rails.
+FOLDER_RAIL = {"Power": "power", "Security": "security", "Space & Comms": "space",
+               "Edge & Physical AI": "edge", "Thermal": "thermal"}
+
+
+def ticker_layer(path):
+    """(theme, layer) for a registry path — 'Sectors/L06 Memory/…' → ('ai-buildout', '06')."""
+    if not path:
+        return None, None
+    parts = re.split(r"[\\/]", path)
+    if "Sectors" in parts and parts.index("Sectors") + 1 < len(parts):
+        top = parts[parts.index("Sectors") + 1]
+        m = re.match(r"L(\d\d) ", top)
+        if m:
+            return "ai-buildout", m.group(1)
+        if top in FOLDER_RAIL:
+            return "ai-buildout", FOLDER_RAIL[top]
+    return None, None
+
+
+def _d(s):
+    return datetime.strptime(s, "%Y-%m-%d").date()
+
+
+def earnings_dates_from_atom(xml_text):
+    """Filing dates of 8-Ks carrying Item 2.02 (Results of Operations) — the
+    day a company actually released earnings. Oldest first."""
+    dates = set()
+    for chunk in re.findall(r"<entry>(.*?)</entry>", xml_text, re.S):
+        d = re.search(r"<filing-date>(\d{4}-\d{2}-\d{2})<", chunk)
+        items = re.search(r"<items-desc>(.*?)</items-desc>", chunk, re.S)
+        if d and items and re.search(r"\b2\.02\b", items.group(1)):
+            dates.add(d.group(1))
+    return sorted(dates)
+
+
+def estimate_next_earnings(past, today):
+    """Next report date from past Item 2.02 dates.
+
+    Companies report on a weekly rhythm, so the same quarter a year earlier plus
+    52 weeks lands within days (Micron: 2025-12-17 → 2026-12-17). Falls back to
+    the last report plus whole quarters. Returns (date_str, basis) or (None, None).
+    """
+    if not past:
+        return None, None
+    ds = [_d(p) for p in past]
+    # Nothing reported in ~7 months means the history is not this company's
+    # current filer (a re-domicile or a wrong CIK) — guessing from it is worse
+    # than admitting the date is unknown.
+    if (today - max(ds)).days > 200:
+        return None, None
+    # A +52w date with an actual report within 45 days of it is a quarter that
+    # has already been reported — skip it rather than predict it twice.
+    yearly = sorted(
+        y for y in (d + timedelta(days=364) for d in ds)
+        if y >= today and not any(abs((p - y).days) <= 45 for p in ds))
+    # The +52w date only answers "when is the NEXT report" if it is about one
+    # quarter out; a short history can make it skip quarters in between.
+    if yearly and (yearly[0] - today).days <= 100:
+        nxt = yearly[0]
+        src = nxt - timedelta(days=364)
+        return nxt.isoformat(), "same quarter last year (%s) + 52 weeks" % src.isoformat()
+    last = max(ds)
+    nxt = last
+    while nxt < today:
+        nxt += timedelta(days=91)
+    return nxt.isoformat(), "last report (%s) + whole quarters" % last.isoformat()
+
+
+MONTHS = {m: i + 1 for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+ANNOUNCE_RE = re.compile(
+    r"\b(?:to|will)\s+(?:report|announce|release|host|discuss|present)\b.{0,90}?"
+    r"\b(?:results|earnings)\b.{0,50}?\bon\s+(?:[A-Z][a-z]+day,?\s+)?"
+    r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?"
+    r"(?:,?\s*(20\d\d))?", re.I)
+
+
+def announced_earnings_date(headline, today):
+    """'Micron to Report Q2 Results on March 18' → '2027-03-18' (next occurrence).
+    Only dates up to 120 days out are trusted; anything else is a misread."""
+    m = ANNOUNCE_RE.search(headline or "")
+    if not m:
+        return None
+    month, day = MONTHS[m.group(1)[:3].lower()], int(m.group(2))
+    year = int(m.group(3)) if m.group(3) else today.year
+    try:
+        d = datetime(year, month, day).date()
+        if not m.group(3) and d < today - timedelta(days=1):
+            d = datetime(year + 1, month, day).date()
+    except ValueError:
+        return None
+    if not (today - timedelta(days=1) <= d <= today + timedelta(days=120)):
+        return None
+    return d.isoformat()
+
+
+MONTH_NAMES = {name: i + 1 for i, name in enumerate(
+    ["January", "February", "March", "April", "May", "June", "July", "August",
+     "September", "October", "November", "December"])}
+
+
+def parse_fomc(html_text):
+    """FOMC meetings from the Fed's calendar page → [{date, sep}] where date is the
+    decision day (the meeting's last day) and sep marks a meeting with new
+    economic projections (an asterisk on the page) — the bigger market events."""
+    out = []
+    parts = re.split(r"(\d{4}) FOMC Meetings", html_text)
+    for i in range(1, len(parts) - 1, 2):
+        year, chunk = int(parts[i]), parts[i + 1]
+        pairs = re.findall(
+            r"fomc-meeting__month[^>]*>\s*<strong>([A-Za-z/]+)</strong>.*?"
+            r"fomc-meeting__date[^>]*>\s*([0-9]+(?:-[0-9]+)?)(\*?)", chunk, re.S)
+        for month_s, days, star in pairs:
+            months = [MONTH_NAMES.get(x) for x in month_s.split("/")]
+            if not all(months):
+                continue
+            end_day = int(days.split("-")[-1])
+            end_month = months[-1]
+            try:
+                out.append({"date": datetime(year, end_month, end_day).date().isoformat(),
+                            "sep": bool(star)})
+            except ValueError:
+                continue
+    return sorted({o["date"]: o for o in out}.values(), key=lambda o: o["date"])
+
+
+def jobs_report_dates(start, end):
+    """Employment Situation release dates (estimated by BLS's rule): the third
+    Friday after the week (Sun–Sat) holding the 12th of the prior month,
+    pushed a week when it lands on New Year's Day or July 4th."""
+    out = []
+    y, m = start.year, start.month
+    for _ in range(4):
+        ry, rm = (y, m - 1) if m > 1 else (y - 1, 12)
+        twelfth = datetime(ry, rm, 12).date()
+        saturday = twelfth + timedelta(days=(5 - twelfth.weekday()) % 7)
+        rel = saturday + timedelta(days=6 + 14)        # third Friday after
+        if (rel.month, rel.day) in ((1, 1), (7, 4)):
+            rel += timedelta(days=7)
+        if start <= rel <= end:
+            out.append(rel.isoformat())
+        y, m = (y, m + 1) if m < 12 else (y + 1, 1)
+    return out
+
+
+def parse_catalyst_events(path):
+    """Hand-entered dated events in Catalysts.yaml (one line per field)."""
+    if not os.path.exists(path):
+        return []
+    rows, cur = [], None
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            m = re.match(r"^  - date:\s*(\S+)", line)
+            if m:
+                cur = {"date": unquote(m.group(1))}
+                rows.append(cur)
+                continue
+            m = re.match(r"^    (label|driver|ticker|impact|source):\s*(.*)$", line.rstrip("\n"))
+            if cur is not None and m:
+                cur[m.group(1)] = unquote(m.group(2).strip())
+    return [r for r in rows if re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["date"]) and r.get("label")]
+
+
+def load_catalyst_cache():
+    if os.path.exists(CATALYST_CACHE_PATH):
+        try:
+            with open(CATALYST_CACHE_PATH, encoding="utf-8") as f:
+                return json.load(f)
+        except (OSError, ValueError):
+            pass
+    return {"fetched": None, "fomc": [], "earnings_history": {}}
+
+
+def refresh_catalyst_cache(entries, cache, today, force=False):
+    """Weekly: each SEC filer's Item 2.02 history + the Fed calendar. A host that
+    fails keeps last week's values — stale dates beat a blank calendar."""
+    fetched = cache.get("fetched")
+    if not force and fetched and (today - _d(fetched)).days < CATALYST_MAX_AGE_DAYS:
+        return cache, []
+    errors = []
+    hist = cache.setdefault("earnings_history", {})
+    for e in entries:
+        if not e.get("cik"):
+            continue
+        url = edgar_atom_url(e["cik"], count=40).replace("&type=&", "&type=8-K&")
+        try:
+            dates = earnings_dates_from_atom(fetch_url(url, user_agent=SEC_USER_AGENT))
+            if dates:
+                hist[e["ticker"]] = sorted(set(hist.get(e["ticker"], [])) | set(dates))[-12:]
+        except Exception as exc:
+            errors.append({"ticker": e["ticker"], "provider": "catalysts", "error": str(exc)[:120]})
+        time.sleep(0.2)
+    try:
+        fomc = parse_fomc(fetch_url(FOMC_URL, user_agent=USER_AGENT))
+        if fomc:
+            cache["fomc"] = fomc
+    except Exception as exc:
+        errors.append({"ticker": "fomc", "provider": "catalysts", "error": str(exc)[:120]})
+    cache["fetched"] = today.isoformat()
+    with open(CATALYST_CACHE_PATH, "w", encoding="utf-8") as f:
+        json.dump(cache, f, indent=1)
+    return cache, errors
+
+
+def build_earnings_calendar(entries, cache, existing, today):
+    """Earnings Calendar.json rows for the scanned names.
+
+    A date already marked announced (or entered by hand as manual) and still
+    ahead wins over a fresh estimate; foreign listings with no EDGAR history keep
+    whatever was entered for them.
+    """
+    old = {r["ticker"]: r for r in existing or []}
+    rows = []
+    for e in entries:
+        t = e["ticker"]
+        prev = old.get(t, {})
+        prev_date = prev.get("next_earnings")
+        keep = (prev_date and prev.get("confidence") in ("announced", "manual")
+                and _d(prev_date) >= today)
+        if keep:
+            rows.append(dict(prev))
+            continue
+        nxt, basis = estimate_next_earnings(cache.get("earnings_history", {}).get(t, []), today)
+        if nxt:
+            rows.append({"ticker": t, "company": e.get("company"), "sector": e.get("sector"),
+                         "next_earnings": nxt, "confidence": "estimated", "basis": basis})
+        else:
+            rows.append({"ticker": t, "company": e.get("company"), "sector": e.get("sector"),
+                         "next_earnings": prev_date if prev_date and _d(prev_date) >= today else None,
+                         "confidence": (prev.get("confidence", "unknown")
+                                        if prev_date and _d(prev_date) >= today else "unknown"),
+                         "basis": prev.get("basis", "no SEC earnings filings — enter by hand")})
+    return sorted(rows, key=lambda r: (r["next_earnings"] or "9999", r["ticker"]))
+
+
+def apply_announcements(calendar, digest_tickers, today):
+    """A headline like 'X to report results on Jan 28' upgrades the estimate."""
+    by_t = {r["ticker"]: r for r in calendar}
+    changed = []
+    for dt in digest_tickers:
+        row = by_t.get(dt["ticker"])
+        if not row:
+            continue
+        for h in dt.get("headlines", []):
+            d = announced_earnings_date(h.get("t"), today)
+            if d:
+                if row.get("next_earnings") != d or row.get("confidence") != "announced":
+                    row.update(next_earnings=d, confidence="announced",
+                               basis="headline: " + h["t"][:120])
+                    changed.append(dt["ticker"])
+                break
+    calendar.sort(key=lambda r: (r["next_earnings"] or "9999", r["ticker"]))
+    return changed
+
+
+def catalyst_events(calendar, cache, manual, entries, drivers, today,
+                    horizon=CATALYST_HORIZON_DAYS):
+    """Every dated event in the window, soonest first, each tagged with where it
+    lands: a ticker's layer for earnings, a driver (and its sectors) for macro."""
+    end = today + timedelta(days=horizon)
+    by_t = {e["ticker"]: e for e in entries}
+    drv = {d["id"]: d for d in drivers}
+    out = []
+
+    def add(ev):
+        if today <= _d(ev["date"]) <= end:
+            out.append(ev)
+
+    for r in calendar:
+        if r.get("next_earnings"):
+            theme, layer = ticker_layer(by_t.get(r["ticker"], {}).get("path"))
+            add({"date": r["next_earnings"], "kind": "earnings", "ticker": r["ticker"],
+                 "label": "%s earnings" % r["ticker"], "impact": "high",
+                 "confidence": r.get("confidence", "estimated"),
+                 "theme": theme, "layer": layer})
+    for f in cache.get("fomc", []):
+        add({"date": f["date"], "kind": "macro", "driver": "rates",
+             "label": "Fed rate decision" + (" + projections" if f.get("sep") else ""),
+             "impact": "high" if f.get("sep") else "medium", "confidence": "scheduled",
+             "sectors": drv.get("rates", {}).get("sectors", [])})
+    for d in jobs_report_dates(today, end):
+        add({"date": d, "kind": "macro", "driver": "growth", "label": "US jobs report",
+             "impact": "medium", "confidence": "estimated",
+             "sectors": drv.get("growth", {}).get("sectors", [])})
+    for m in manual:
+        ev = {"date": m["date"], "kind": "ticker" if m.get("ticker") else "macro",
+              "label": m["label"], "impact": m.get("impact") or "medium",
+              "confidence": "manual", "source": m.get("source", "")}
+        if m.get("ticker"):
+            ev["ticker"] = m["ticker"]
+            ev["theme"], ev["layer"] = ticker_layer(by_t.get(m["ticker"], {}).get("path"))
+        if m.get("driver"):
+            ev["driver"] = m["driver"]
+            ev["sectors"] = drv.get(m["driver"], {}).get("sectors", [])
+        add(ev)
+    order = {"high": 0, "medium": 1, "low": 2}
+    out.sort(key=lambda e: (e["date"], order.get(e["impact"], 3), e["label"]))
+    return out
+
+
+DRIFT_POINTS = [(re.compile(r"\bbroken\b", re.I), 3, "thesis broken"),
+                (re.compile(r"drifting|material change|weaken", re.I), 2, "thesis drifting")]
+
+
+def attention_list(entries, pillars, drift, events, lpressure, today, calendar=None):
+    """Rank the scanned names by how much they need a look this week.
+
+    points: at-risk pillar 2, behind pillar 1, drifting 2 / broken 3,
+    earnings within 7 days 2 (within 14 days 1), and +1 when its layer is at
+    macro ≤ −3 — only for a name already flagged on its own evidence.
+    The reasons travel with the score so the page can say why.
+    """
+    cal = {r["ticker"]: r for r in calendar or []}
+    rows = []
+    for e in entries:
+        t = e["ticker"]
+        theme, layer = ticker_layer(e.get("path"))
+        ps = pillars.get(t, [])
+        c = pillar_counts(ps)
+        score, why = 0, []
+        if c["risk"]:
+            score += 2 * c["risk"]
+            why.append("%d pillar%s at risk" % (c["risk"], "s" if c["risk"] > 1 else ""))
+        if c["behind"]:
+            score += c["behind"]
+            why.append("%d behind" % c["behind"])
+        head = (drift.get(t) or "").split("\u2014")[0]
+        for rx, pts, label in DRIFT_POINTS:
+            if rx.search(head):
+                score += pts
+                why.append(label)
+                break
+        nxt = next((ev for ev in events if ev.get("ticker") == t), None)
+        if nxt:
+            days = (_d(nxt["date"]) - today).days
+            if days <= 7:
+                score += 2
+                why.append("%s in %dd" % (nxt["label"], days))
+            elif days <= 14:
+                score += 1
+                why.append("%s in %dd" % (nxt["label"], days))
+        lp = (lpressure.get(theme) or {}).get(layer) if theme else None
+        # Macro pressure sharpens a name that is already flagged; on its own it
+        # would flag the whole chip stack at once and the list would mean nothing.
+        if score and lp and lp["score"] <= -3:
+            score += 1
+            why.append("layer under macro pressure (%+g)" % lp["score"])
+        scored = c["ok"] + c["behind"] + c["risk"]
+        rows.append({
+            "ticker": t, "company": e.get("company"), "theme": theme, "layer": layer,
+            "health": round((c["ok"] - c["risk"]) / scored, 2) if scored else None,
+            "pillars": c, "score": score, "reasons": why,
+            "next_event": nxt and {"date": nxt["date"], "label": nxt["label"],
+                                   "confidence": nxt["confidence"]},
+            # However far out — the page separates "later" from "unknown".
+            "next_earnings": (cal.get(t) or {}).get("next_earnings"),
+        })
+    rows.sort(key=lambda r: (-r["score"], r["health"] if r["health"] is not None else 2, r["ticker"]))
+    return rows
+
+
 EXCHANGE_TICKER_RE = re.compile(
     r"\b(?:NASDAQ|NYSE|NYSEARCA|AMEX|OTC|TSX|LSE|ETR|EPA)\s*[:\-]\s*([A-Z]{1,5}(?:\.[A-Z]{1,2})?)\b")
 
@@ -806,6 +1265,13 @@ def main(argv=None):
                     help="also scan Macro Drivers.yaml (default on)")
     ap.add_argument("--no-macro", dest="macro", action="store_false",
                     help="skip the macro pass")
+    ap.add_argument("--catalysts", dest="catalysts", action="store_true", default=True,
+                    help="build the catalyst calendar + attention list (default on; "
+                         "EDGAR/Fed refetched at most weekly)")
+    ap.add_argument("--no-catalysts", dest="catalysts", action="store_false",
+                    help="skip the catalyst calendar")
+    ap.add_argument("--refresh-catalysts", action="store_true",
+                    help="refetch earnings history + Fed calendar even if under a week old")
     ap.add_argument("--sync-macro", action="store_true",
                     help="no fetch: copy driver ratings from Macro Drivers.yaml into "
                          "the existing digest, then exit")
@@ -989,10 +1455,38 @@ def main(argv=None):
                 macro_hits[d["id"]] = fresh
             time.sleep(0.5)
 
+    # ---- step 3: pillars, catalysts, attention ----------------------------
+    # Pillars come from analysis.md (local). Catalysts refetch EDGAR + the Fed
+    # calendar at most weekly; their errors go in their own list so a flaky
+    # Fed page can never mark a ticker as failed or block the digest.
+    today_d = now.date()
+    lp = layer_pressure(parse_theme_map(THEME_MAP), macro_drivers) if macro_drivers else {}
+    pillar_index = {e["ticker"]: p for e in selected for p in [parse_pillars(e["folder"])] if p}
+    events, calendar, catalyst_errors, announced, ccache = [], None, [], [], {}
+    if args.catalysts:
+        ccache, catalyst_errors = refresh_catalyst_cache(
+            selected, load_catalyst_cache(), today_d, args.refresh_catalysts)
+        existing_cal = []
+        if os.path.exists(EARNINGS_CAL):
+            try:
+                with open(EARNINGS_CAL, encoding="utf-8") as f:
+                    existing_cal = json.load(f)
+            except (OSError, ValueError):
+                existing_cal = []
+        calendar = build_earnings_calendar(selected, ccache, existing_cal, today_d)
+        announced = apply_announcements(calendar, digest_tickers, today_d)
+        events = catalyst_events(calendar, ccache, parse_catalyst_events(CATALYSTS), selected,
+                                 macro_drivers or parse_macro(MACRO), today_d)
+        # Names outside this run's scope keep their rows untouched.
+        scanned = {r["ticker"] for r in calendar}
+        calendar += [r for r in existing_cal if r.get("ticker") not in scanned]
+        calendar.sort(key=lambda r: (r.get("next_earnings") or "9999", r["ticker"]))
+
     digest = {
         "generated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "window_hours": args.hours,
         "scanned": len(selected),
+        "scope": sorted(e["ticker"] for e in selected),
         "with_news": len(digest_tickers),
         "quiet": sorted(e["ticker"] for e in selected
                         if e["ticker"] not in {d["ticker"] for d in digest_tickers}
@@ -1013,8 +1507,20 @@ def main(argv=None):
         "sector_pressure": sector_pressure(macro_drivers),
         # Step 2 of the funnel: the same pressure pushed down onto each layer
         # of each theme stack (Theme Map.yaml). Empty when --no-macro.
-        "layer_pressure": (layer_pressure(parse_theme_map(THEME_MAP), macro_drivers)
-                           if macro_drivers else {}),
+        "layer_pressure": lp,
+        # Step 3: the thesis as pillars, what is dated ahead, and who needs a look.
+        "pillar_index": pillar_index,
+        "catalysts": events,
+        "catalyst_stats": {
+            "fetched": ccache.get("fetched") if args.catalysts else None,
+            "horizon_days": CATALYST_HORIZON_DAYS,
+            "earnings": sum(1 for e in events if e["kind"] == "earnings"),
+            "macro": sum(1 for e in events if e["kind"] == "macro"),
+            "announced": announced,
+            "errors": catalyst_errors,
+        },
+        "attention": attention_list(selected, pillar_index, {e["ticker"]: e.get("drift") for e in selected},
+                                    events, lp, today_d, calendar),
     }
 
     # A broken run produces a well-formed digest with zero headlines, which is
@@ -1062,6 +1568,11 @@ def main(argv=None):
     with open(args.output, "w", encoding="utf-8") as f:
         json.dump(digest, f, indent=1, ensure_ascii=False)
     save_state(state)
+    if calendar is not None and args.output == DIGEST_PATH:
+        # The SessionStart hook and the dashboard both read this file.
+        with open(EARNINGS_CAL, "w", encoding="utf-8") as f:
+            json.dump(calendar, f, indent=2, ensure_ascii=False)
+            f.write("\n")
 
     summary = ", ".join("%s %d" % (n, v["items"]) for n, v in stats.items())
     if args.topics:
@@ -1073,6 +1584,14 @@ def main(argv=None):
           f"{len(errors)} fetch errors. "
           f"Items by provider: {summary}. "
           f"Digest: {os.path.relpath(args.output, REPO_ROOT)}")
+    if args.catalysts:
+        print("Catalysts: %d earnings + %d macro in the next %d days%s; %d names with pillars."
+              % (digest["catalyst_stats"]["earnings"], digest["catalyst_stats"]["macro"],
+                 CATALYST_HORIZON_DAYS,
+                 (", announced: " + ", ".join(announced)) if announced else "",
+                 len(pillar_index)))
+        for err in catalyst_errors[:3]:
+            print("  catalyst fetch %s: %s" % (err["ticker"], err["error"]), file=sys.stderr)
     if discovered:
         print("Discovered %d untracked ticker(s): %s"
               % (len(discovered), ", ".join(d["ticker"] for d in discovered)))

@@ -29,6 +29,18 @@ Intel is a classic turnaround bet with three compounding technology optionalitie
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| Foundry (18A) external customers | On track | ↑ | First 18A customer reported, Azure (11-19) |
+| Financial execution and rerate | Behind | ↓ | Q4 outlook miss, −28.6% (11-02) |
+| EMIB + silicon photonics lead | On track | → | No contrary evidence |
+| US-sovereignty backing | On track | → | CHIPS awards; NVIDIA $5B and SoftBank $2B anchors |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-06-07 | [[Scoring Rubric]]_
 

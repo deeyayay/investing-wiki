@@ -2,7 +2,7 @@
 # Layer 1 — Facts KB (machine-readable)
 ticker: AVAV
 company: "AeroVironment, Inc."
-cik: "0000817093"
+cik: "0001368622"
 exchange: NASDAQ
 sector: "Robotics & Edge AI"
 

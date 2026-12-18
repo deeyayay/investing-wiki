@@ -27,6 +27,18 @@ The bull case is the Financial Services Productivity Loop (FSPL): 75% of new SoF
 
 ---
 
+## Thesis Pillars
+_The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend ↑ ↓ →. /brief edits one row when news hits a pillar; /dig re-tests them all. Seeded 2026-12-18 from the evidence on file._
+
+| Pillar | Status | Trend | Last evidence |
+|--------|--------|-------|---------------|
+| GAAP profitability streak | On track | ↑ | Q3 record $1.4B revenue, $241M net income (10-27) |
+| Member-growth flywheel | On track | ↑ | FY26 guide raised; first 2027 outlook (10-27) |
+| Galileo and payment rails | On track | ↑ | Stablecoin settlement live on Mastercard (09-22) |
+| Tech Platform segment | Behind | → | Known weakness, already priced |
+
+---
+
 ## Scoring Summary
 _Last scored: 2026-05-18 | [[Scoring Rubric]]_
 
