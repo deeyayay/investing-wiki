@@ -389,6 +389,23 @@ a.wl-ticker:hover{text-decoration:underline}
 .mc-heads{margin-top:10px;border-top:1px solid var(--border);padding-top:8px}
 .mc-head{font-size:12px;line-height:1.45;padding:3px 0}
 .mc-head-src{font-size:10px;color:var(--muted);margin-left:6px}
+/* Layer pressure (step 2): macro tint on the stack map + "where it lands" list */
+.lp-pill{font-family:monospace;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-left:8px;white-space:nowrap;cursor:help}
+.lp-pill.pos{background:oklch(93% .06 150);color:oklch(38% .12 150)}
+.lp-pill.neg{background:oklch(93% .05 27);color:oklch(42% .16 27)}
+.lp-pill.zero{background:var(--bg3);color:var(--muted)}
+.lp-why{font-size:11px;color:var(--muted);padding:4px 14px 0;line-height:1.5}
+.lp-why .lp-flag{color:var(--amber)}
+.layer.lp-neg{box-shadow:inset 4px 0 0 oklch(60% .17 27)}
+.layer.lp-pos{box-shadow:inset 4px 0 0 oklch(62% .14 150)}
+.lp-legend{font-size:12px;color:var(--muted);margin:-6px 0 14px}
+.mc-lands{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:4px 18px}
+.mc-land{display:flex;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px solid var(--border);cursor:pointer}
+.mc-land:hover .mc-land-name{text-decoration:underline}
+.mc-land-val{font-family:monospace;font-weight:700;font-size:13px;width:38px;text-align:right;flex-shrink:0}
+.mc-land-val.pos{color:oklch(45% .13 150)}.mc-land-val.neg{color:oklch(48% .17 27)}
+.mc-land-name{font-size:13px}
+.mc-land-theme{font-size:10px;color:var(--muted);margin-left:auto;white-space:nowrap}
 @media(max-width:600px){#macro{padding:16px}.mc-press{grid-template-columns:120px 1fr 34px}.mc-press-name{font-size:12px}}
 /* ── Stocks tab ── */
 #stocks{padding:40px 32px;max-width:1100px;margin:0 auto}
@@ -1661,15 +1678,61 @@ function _railBoxCard(b,railTitle){
     +'<div class="rail-box-label">'+(choke?'<span class="choke-mark">⧫</span>':'')+esc(b.label)+'</div>'
     +'<div class="chip-row">'+chips+'</div></div>';
 }
+// ── Layer pressure (step 2 of macro → sector → theme → tech → company) ──────
+// The digest's `layer_pressure[theme][layer]` (scripts/watchlist_refresh_fetch.py,
+// mapped in Theme Map.yaml) tints each layer and rail by how the rated macro
+// drivers are pushing on it. No digest yet → no tint, the map renders as before.
+function _lpData(key,theme){
+  const lp=_wlRefresh&&_wlRefresh.layer_pressure;
+  return lp&&lp[theme||currentDomain]?lp[theme||currentDomain][key]||null:null;
+}
+function _lpAttr(s){return esc(s).replace(/"/g,'&quot;');}
+function _lpFmt(n){return (n>0?'+':n<0?'−':'')+Math.abs(n);}
+function _lpCls(n){return n>=1?'pos':(n<=-1?'neg':'zero');}
+function _lpDriverLabel(id){
+  const m=(_wlRefresh&&_wlRefresh.macro||[]).find(d=>d.id===id);
+  return m?m.label:id;
+}
+function _lpWhy(p){
+  const secs=(p.sectors||[]).map(s=>s.name+' '+_lpFmt(s.score)).join(', ');
+  const parts=[];
+  if(secs)parts.push('Sectors: '+secs+((p.sectors||[]).length>1?' (avg '+_lpFmt(p.sector_part)+')':''));
+  if((p.drivers||[]).length)parts.push('Direct: '+p.drivers.map(d=>_lpDriverLabel(d.id)+' '+_lpFmt(d.effect)).join(', '));
+  return parts.join(' · ');
+}
+function _lpPill(p){
+  if(!p)return '';
+  const tip=_lpWhy(p)+(p.note?' — Debatable mapping: '+p.note:'');
+  return '<span class="lp-pill '+_lpCls(p.score)+'" title="'+_lpAttr(tip)+'">macro '+_lpFmt(p.score)+'</span>';
+}
+function _lpWhyLine(p){
+  if(!p)return '';
+  return '<div class="lp-why">'+esc(_lpWhy(p)||'No rated driver touches this layer yet.')
+    +(p.note?' <span class="lp-flag" title="'+_lpAttr(p.note)+'">⚑ debatable mapping</span>':'')+'</div>';
+}
+// The stack map renders synchronously; fetch the digest once in the background
+// and re-render if the map is still on screen when it lands.
+let _lpFetching=false;
+function _lpEnsure(){
+  if(_wlRefresh||_lpFetching)return;
+  _lpFetching=true;
+  // Deferred: the first renderL0() runs mid-script, before the digest URL
+  // constant further down exists.
+  setTimeout(()=>fetchWatchlistRefresh().then(d=>{
+    if(d&&!_wlRefresh)_wlRefresh=d;
+    if(_wlRefresh&&!document.getElementById('l0').hidden)renderL0();
+  }),0);
+}
+
 function _railHtml(rail){
-  const flow=rail.flow?'<span class="rail-flow '+rail.flow+'">'+esc(_railFlow(rail.flow))+'</span>':'';
+  const flow=(rail.flow?'<span class="rail-flow '+rail.flow+'">'+esc(_railFlow(rail.flow))+'</span>':'')+_lpPill(_lpData(rail.id));
   const groups=rail.groups.map(g=>{
     const boxes=(g.boxes&&g.boxes.length)?g.boxes.map(b=>_railBoxCard(b,rail.title)).join(""):'';
     return '<div class="rail-group"><div class="rail-group-label">'+esc(g.label)+'</div>'
       +'<div class="rail-box-col">'+boxes+'</div></div>';
   }).join("");
   return '<div class="rail-card '+rail.id+(rail.kind==="surface"?' surface':'')+'"><div class="rail-title">'+esc(rail.title)+flow+'</div>'
-    +'<div class="rail-cap">'+esc(rail.cap)+'</div>'+groups+'</div>';
+    +'<div class="rail-cap">'+esc(rail.cap)+'</div>'+_lpWhyLine(_lpData(rail.id))+groups+'</div>';
 }
 
 // Cluster a layer's boxes by their optional "group" tag, preserving order.
@@ -1711,10 +1774,13 @@ function renderL0(){
         ? '<div class="subgroup"><div class="subgroup-band">'+esc(g.group)+'</div><div class="subbox-row">'+cards+'</div></div>'
         : '<div class="subbox-row">'+cards+'</div>';
     }).join("");
-    let html='<div class="layer" style="--lh:'+L.hue+';--lbg:oklch(96.5% .03 '+L.hue+')">'
+    const lp=_lpData(L.num);
+    const lpCls=lp&&lp.score>=1?' lp-pos':(lp&&lp.score<=-1?' lp-neg':'');
+    let html='<div class="layer'+lpCls+'" style="--lh:'+L.hue+';--lbg:oklch(96.5% .03 '+L.hue+')">'
       +'<div class="layer-head" onclick="openLayer('+i+')" title="View this layer"><span class="layer-num">L'+L.num+'</span>'
-      +'<span class="layer-name">'+esc(L.name)+'</span>'
+      +'<span class="layer-name">'+esc(L.name)+'</span>'+_lpPill(lp)
       +'<span class="layer-tag">'+esc(L.tag)+'</span><span class="layer-go">View ›</span></div>'
+      +_lpWhyLine(lp)
       +'<div class="subbox-area">'+inner+'</div></div>';
     if(i<STACK.connectors.length){
       const c=STACK.connectors[i];
@@ -1728,7 +1794,13 @@ function renderL0(){
     : '<div class="stack-grid solo"><div class="stack">'+stack+'</div></div>';
   document.getElementById("l0").innerHTML=crumbTrail([{label:"Stocks",fn:"showTab('stocks')"},{label:_rootLabel()}])
     +_domainSwitcher()
-    +'<div class="stack-intro">'+(STACK.intro||defaultIntro)+'</div>'+grid;
+    +'<div class="stack-intro">'+(STACK.intro||defaultIntro)+'</div>'
+    +(_wlRefresh&&_wlRefresh.layer_pressure&&_wlRefresh.layer_pressure[currentDomain]
+      ?'<div class="lp-legend"><strong>Macro tint:</strong> green edge = the macro backdrop is helping this layer, red = hurting it. '
+        +'The score is the average of its sectors on the <a href="#" onclick="showTab(\'macro\');return false">Macro tab</a> plus any driver that hits it directly. Direction, not a forecast.</div>'
+      :'')
+    +grid;
+  _lpEnsure();
 }
 function _rootLabel(){return (STACKS[currentDomain]?STACKS[currentDomain].label:"AI Buildout")+" Stack";}
 function _domainSwitcher(){
@@ -2700,7 +2772,9 @@ const GH_REPO='deeyayay/investing-wiki';
 const WL_PATH='Investing/Wiki/Reference/Watchlist.md';
 const WL_API='https://api.github.com/repos/'+GH_REPO+'/contents/'+WL_PATH;
 const WL_REFRESH_URL='https://raw.githubusercontent.com/'+GH_REPO+'/master/Investing/Raw/Inbox/watchlist-refresh-digest.json';
-let _wlRefresh=null;
+// var, not let: the stack map (renderL0, run at load further up) reads this for
+// its macro tint before this line executes, and a `let` would throw there.
+var _wlRefresh=null;
 // Latest /watchlist-refresh digest (headlines per ticker). Missing file = feature not run yet; render nothing.
 async function fetchWatchlistRefresh(){
   try{
@@ -3381,6 +3455,31 @@ function renderMacroTab(digest){
         +(why?'<div class="mc-press-why">'+esc(why)+'</div>':'');
     }).join('')
     +'</div>';
+  // Where it lands — step 2: the same pressure pushed down onto theme layers.
+  const lands=[];
+  Object.entries(digest.layer_pressure||{}).forEach(([theme,layers])=>{
+    if(!STACKS[theme])return;
+    Object.entries(layers).forEach(([key,p])=>{
+      const li=STACKS[theme].stack.layers.findIndex(L=>L.num===key);
+      lands.push({theme,key,li,p,label:(li>=0?'L'+key+' ':'')+p.name});
+    });
+  });
+  if(lands.length&&rated.length){
+    const hurt=lands.filter(x=>x.p.score<=-1).sort((a,b)=>a.p.score-b.p.score).slice(0,8);
+    const helped=lands.filter(x=>x.p.score>=1).sort((a,b)=>b.p.score-a.p.score).slice(0,8);
+    const row=x=>{
+      const go=x.li>=0?"showTab('stocks');stockGoLayer('"+x.theme+"',"+x.li+")":"showTab('stocks');setDomain('"+x.theme+"')";
+      return '<div class="mc-land" onclick="'+go+'" title="'+_lpAttr(_lpWhy(x.p))+'">'
+        +'<span class="mc-land-val '+_lpCls(x.p.score)+'">'+_lpFmt(x.p.score)+'</span>'
+        +'<span class="mc-land-name">'+esc(x.label)+'</span>'
+        +'<span class="mc-land-theme">'+esc(STACKS[x.theme].label)+'</span></div>';
+    };
+    html+='<div class="mc-sec-h">Where it lands — theme layers</div>'
+      +'<div class="nw-sub" style="margin-bottom:10px">The sector pressure above, pushed down onto the layers of each theme map. '
+      +'A layer scores its sectors’ average plus any driver that hits it directly. Click one to open it on the map.</div>'
+      +(hurt.length?'<div class="mc-sec-h" style="margin-top:10px;border:none">Most hurt</div><div class="mc-lands">'+hurt.map(row).join('')+'</div>':'')
+      +(helped.length?'<div class="mc-sec-h" style="margin-top:16px;border:none">Most helped</div><div class="mc-lands">'+helped.map(row).join('')+'</div>':'');
+  }
   // Driver cards — headwinds and tailwinds first, unrated last.
   const order={headwind:0,tailwind:1,neutral:2,unrated:3};
   const sorted=drivers.slice().sort((a,b)=>(order[a.status]??3)-(order[b.status]??3));
