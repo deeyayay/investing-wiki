@@ -94,6 +94,7 @@
   **Why it matters:** a valuation trim with no stated reason after a −4% session; the resignation is reputational, not Cloud/TPU. Drift unchanged.
 - **2026-12-17 (end-of-day)** — **Alphabet rebounds as a Gemini launch offsets AI-spending-slowdown worries** (Invezz, 12-17).
   **Why it matters:** product momentum on the proprietary-model leg; the spending-slowdown worry is macro-level (see Macro: Big Tech AI Spending). Drift unchanged.
+- **2026-12-18 (end-of-day)** — **SemiAnalysis: Google's TPU delivers up to 3.24x the tokens per dollar of Nvidia's GB300** (TIKR, 12-17); Musk praises Google's "model production line" as Alphabet ships cheaper models fast (TIKR, 12-18).
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -176,3 +177,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — Piper cuts PT to $342 on AI-search disruption; stock −4% on YouTube Checkout launch day; engineer resigns over AI-weapons pledge. **Why it matters:** search-disruption framing hits the franchise, not the Cloud leg that anchors the thesis. Drift unchanged.
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — reported $1B FTC penalty over children's AI privacy (Benzinga); securities-suit solicitations repeat. **Why it matters:** regulatory/legal cost on the franchise, not the Cloud leg. Headline-level. Drift unchanged.
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Gemini launch); dividend-unit Form 4s skipped; Drift unchanged
+- **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (SemiAnalysis TPU cost lead — THESIS ↑, TPU pillar evidence updated); $1B privacy settlement repeat skipped; Drift unchanged

@@ -107,6 +107,7 @@
   **Why it matters:** Take-or-pay style penalties support the pricing-floor argument against the Drift items, but this is a commentary piece, not a company disclosure. Micron's print tonight sets the tone for tomorrow. Drift stays Drifting.
 - **2026-12-17 (end-of-day)** — **Cantor Fitzgerald cuts its SNDK PT to $170 from $200**, while a Bernstein target revision sends shares +10% (TipRanks, 재경일보, 12-16).
   **Why it matters:** split analyst read on NAND pricing; neither headline gives new contract or spot-price data. Stays Drifting.
+- **2026-12-18 (end-of-day)** — **TIKR (12-18): NAND prices are "cracking extremely quickly"** — contract floors now the margin backstop; SNDK sinks with Micron's post-print selloff but holds its range (TalkMarkets, 12-18).
 
 ## Social Mentions
 
@@ -212,3 +213,4 @@
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — contract penalties argued as a margin floor; sympathy rebound ahead of MU print; Stays Drifting
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — AD HOC: contract floors are only half the story as spot NAND prices slide; Josh Brown 'negative PE' debate. **Why it matters:** spot weakness vs contract protection restates the pricing-leg tension; headline-level. Stays Drifting → /dig SNDK.
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Cantor PT cut, Bernstein revision); Stays Drifting
+- **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (NAND price cracking — pricing pillar already At risk); MU-comparison pieces skipped; Stays Drifting → /dig SNDK

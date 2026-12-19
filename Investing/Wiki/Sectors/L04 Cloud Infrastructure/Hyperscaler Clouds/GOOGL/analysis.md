@@ -35,7 +35,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | Google Cloud growth | On track | → | Cloud $20B Q1 (+63%); $462B backlog |
-| Proprietary inference stack (TPU) | On track | ↑ | MediaTek chip + TPU-driven PT raise (09-28) |
+| Proprietary inference stack (TPU) | On track | ↑ | 12-17 — SemiAnalysis: TPU up to 3.24x tokens/$ vs GB300 |
 | Regulation stays non-structural | On track | → | Ad-tech remedy without breakup (09-17); €403M EU fine (09-28) |
 
 ---
@@ -72,6 +72,7 @@ _Last scored: — | [[Scoring Rubric]]_
 ---
 
 | 2026-11-17 | Anthropic IPO filing shows a $121.3B Google commitment; joint ~28% stake | ↑ | A single customer accounts for roughly a quarter of the $462B backlog: that confirms the backlog leg and makes concentration on Anthropic a new watch item. |
+| 2026-12-18 | SemiAnalysis: TPU up to 3.24x tokens per dollar vs Nvidia GB300 | ↑ Strengthened | Third-party cost benchmark backs the proprietary TPU-to-inference leg; headline-level, figures are a best case ("up to").|
 ## Cross-Ticker Signals
 
 | Date | Direction | Other Ticker | Signal | Implication |

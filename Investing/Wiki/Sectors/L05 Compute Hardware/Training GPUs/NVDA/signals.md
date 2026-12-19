@@ -201,6 +201,7 @@
   **Why it matters:** extended terms to its largest customer are further evidence of vendor financing, after Anthropic's $17B chip-purchase raise earlier today, and bear on demand quality and DSO. Headline-level, so stays Drifting → /dig NVDA.
 - **2026-12-18 (post-open)** — **Nvidia plans greater control of server assembly, which shifts the dynamics of its Taiwan supply chain** (topic feed, 12-18). Huawei asks customers to bring their own HBM **as Nvidia pauses shipments** to China (12-18). A long-form piece on documents behind "the Nvidia scandal" (secretive supply chain) runs the same day. Tech futures are down on the Micron print (IBD, 12-18).
   **Why it matters:** more server control lifts Nvidia's value capture but squeezes ODMs (Foxconn/Quanta). The China pause and the scandal reporting both bear on the export and China-demand leg. All of this is headline-level. The opening and the news point the same way (down). Stays Drifting → /dig NVDA.
+- **2026-12-18 (end-of-day)** — **Lutnick's Senate hearing read as "a win for Jensen and NVIDIA"** (Dan Ives via Yahoo, 12-18) while critics say Lutnick misled on export controls; **Nvidia reportedly asks customers to help it comply with export controls** (china-tech macro hits, 12-18).
 
 ## Social Mentions
 
@@ -345,3 +346,4 @@
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — chip stocks gain ahead of Lutnick hearing and MU print; Anthropic seeks $17B to buy Nvidia chips (vendor-financing test); Foxconn dragged into China chip-sale scandal; Burry swaps puts for calls. **Why it matters:** demand intact, but financing and export risk persist. Stays Drifting → /dig NVDA.
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items + macro hit triaged, 1 logged (Amazon payment window, BofA PT cut); history/recap pieces skipped; Stays Drifting → /dig NVDA
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items + 3 topic hits triaged, 1 logged (server-control plan; China shipment pause; scandal docs); BofA PT repeat skipped; Stays Drifting → /dig NVDA
+- **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items + macro hits triaged, 1 logged (Lutnick hearing read-through; customer export-compliance ask); MU-guide drag and outlook pieces skipped; Stays Drifting → /dig NVDA

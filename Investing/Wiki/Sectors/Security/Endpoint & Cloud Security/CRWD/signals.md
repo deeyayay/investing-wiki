@@ -99,6 +99,7 @@
   **Why it matters:** two raises in two sessions support the platform-consolidator leg. The Zscaler deal is the bigger fact, and the 12-08 425 filing is its primary source. Drift unchanged.
 - **2026-12-17 (end-of-day, run 3)** — **Launched a Cyber Superintelligence Lab** for AI defense (scanx, 12-16) and **settled its trademark suit against AiStrike** (AD HOC NEWS, 12-17).
   **Why it matters:** the lab is product positioning on the AI-native leg. The settlement closes a minor legal item. Neither moves the consolidator thesis. Drift unchanged.
+- **2026-12-18 (end-of-day)** — **Wells Fargo names CrowdStrike its top software pick, PT $280** (Yahoo Finance, 12-18); Zscaler +8–9% tracking the pending CrowdStrike takeover after a Wells target hike (TradingView/IBT, 12-18).
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -180,3 +181,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — Form 425 filings 12-08 and 12-11 (business-combination communications) plus Form 4s [SEC EDGAR]. **Why it matters:** a 425 means CrowdStrike is party to a pending combination — acquirer or target unknown from metadata; could change the consolidator leg. /dig CRWD --filings-only **[priority]**.
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — new Form 425 + StockTitan write-up on the Zscaler deal [SEC EDGAR]. **Why it matters:** repeat of the 11-23 signed acquisition; stock-consideration/integration offset already in the Conviction Log. Drift unchanged.
 - **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (AI lab; AiStrike settlement); 425 already logged post-open; Drift unchanged
+- **2026-12-18 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Wells top pick; ZS tracking deal); 425 and AiStrike settlement already logged; Drift unchanged

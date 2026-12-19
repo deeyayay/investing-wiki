@@ -83,6 +83,7 @@
   **Why it matters:** the first upgrades after a run of $16 Holds (Redburn, Goldman) and 52-week lows. BofA's is an upgrade from Underperform with a lower target, so it reads as "the selling is done" rather than a re-rating. No reasoning in the headlines. Drift unchanged.
 - **2026-12-17 (end-of-day)** — **Mizuho keeps Buy but cuts its SoFi PT to $20** (Moomoo, 12-17); shares sit ~56% below their high (Simply Wall St).
   **Why it matters:** a Buy with a lower target reads as valuation reset, not a broken thesis. No fundamental news. Drift unchanged.
+- **2026-12-18 (end-of-day)** — **EDX Markets partners with SoFi to list SoFiUSD, support tokenized deposits and deepen crypto-trading liquidity** (PR Newswire, 12-18). Extends the bank-charter-backed stablecoin into an institutional venue.
 
 ## Social Mentions
 
@@ -150,3 +151,4 @@
 - **2026-12-07 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (FICO preferred program; price weakness); Euronet/Upgrade and valuation pieces skipped; Drift unchanged
 - **2026-12-10 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (BofA → Hold, MS upgrade); comparison pieces skipped; Drift unchanged
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho PT $20, Buy kept); opinion pieces skipped; Drift unchanged
+- **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (EDX SoFiUSD partnership); stale Q2 recap and Mizuho repeat skipped; Drift unchanged
