@@ -202,6 +202,7 @@
 - **2026-12-18 (post-open)** — **Nvidia plans greater control of server assembly, which shifts the dynamics of its Taiwan supply chain** (topic feed, 12-18). Huawei asks customers to bring their own HBM **as Nvidia pauses shipments** to China (12-18). A long-form piece on documents behind "the Nvidia scandal" (secretive supply chain) runs the same day. Tech futures are down on the Micron print (IBD, 12-18).
   **Why it matters:** more server control lifts Nvidia's value capture but squeezes ODMs (Foxconn/Quanta). The China pause and the scandal reporting both bear on the export and China-demand leg. All of this is headline-level. The opening and the news point the same way (down). Stays Drifting → /dig NVDA.
 - **2026-12-18 (end-of-day)** — **Lutnick's Senate hearing read as "a win for Jensen and NVIDIA"** (Dan Ives via Yahoo, 12-18) while critics say Lutnick misled on export controls; **Nvidia reportedly asks customers to help it comply with export controls** (china-tech macro hits, 12-18).
+- **2026-12-21 (post-open)** — **Senate passes the chip export-control bill and sends it to the House** (china-tech macro hits, Livemint, 12-20/21). A BigGo item also reports a **leaked Huang reinstatement letter** weighing on AI hardware, and Nvidia pushes export-compliance review down to compute-rental providers. Futures are up on tech this morning, so the open does not trade the bill as a shock. **Why it matters:** export risk to the China leg moves from hearings to legislation. The leadership pillar stays At risk until the letter is checked against the filings.
 
 ## Social Mentions
 
@@ -347,3 +348,4 @@
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items + macro hit triaged, 1 logged (Amazon payment window, BofA PT cut); history/recap pieces skipped; Stays Drifting → /dig NVDA
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items + 3 topic hits triaged, 1 logged (server-control plan; China shipment pause; scandal docs); BofA PT repeat skipped; Stays Drifting → /dig NVDA
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items + macro hits triaged, 1 logged (Lutnick hearing read-through; customer export-compliance ask); MU-guide drag and outlook pieces skipped; Stays Drifting → /dig NVDA
+- **2026-12-21 (post-open)** — 📰 BRIEF | 5 items + macro hits triaged, 1 logged (Senate export bill; leaked reinstatement letter); Wells PT reset and valuation pieces skipped; Stays Drifting → /dig NVDA

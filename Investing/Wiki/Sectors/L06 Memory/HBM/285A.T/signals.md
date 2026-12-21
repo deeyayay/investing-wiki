@@ -113,6 +113,7 @@
   **Why it matters:** the 9th-gen QLC launch is a product fact for the high-capacity, AI-storage leg, which is the BiCS roadmap the thesis rests on. The price action is noise against a buyback this large. The pricing leg remains the drift question. Drift stays Drifting → /dig 285A.T.
 - **2026-12-18 (post-open)** — **Kioxia to buy Toshiba's Philippine plant for over ¥30B, bringing SSD assembly fully in-house** (BigGo Finance, 12-18). In Tokyo, Kioxia and SK Hynix fall after Micron's print (TradingKey, 12-18). Topic feed: Micron says memory prices will keep rising.
   **Why it matters:** in-house SSD assembly is a scale and margin fact for the AI-storage leg. Micron's price call cuts against the TrendForce/Goldman pricing-negative read behind the drift, but it speaks mainly to DRAM and HBM, not NAND. In Tokyo the headline (supportive) and the tape (down with memory) diverge. Stays Drifting → /dig 285A.T.
+- **2026-12-21 (post-open)** — **Kioxia wins Japan Space Strategy Fund funding to develop a self-recovering SSD** that withstands cosmic rays and temperature swings (Yahoo Finance, 12-21). Its overnight contract fell even as the Nikkei rose 956 yen, so the tape diverges from the market. **Why it matters:** this is small, non-core R&D. It does not touch the NAND pricing leg that has the name Drifting.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -206,3 +207,4 @@
 - **2026-12-16 (end-of-day)** — 📰 BRIEF | MATERIAL — JPMorgan cuts PT to ¥21,000; weekly recap restates profit growth + ¥2.2T buyback. **Why it matters:** analyst caution adds to the standing pricing-leg drift; buyback already logged. Drift stays Drifting → /dig 285A.T.
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — Citi cuts PT; AD HOC: ¥2.2T buyback lands beside two halved targets. **Why it matters:** more analyst caution stacked on the standing pricing-leg drift; buyback already logged. Stays Drifting → /dig 285A.T.
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Philippine plant buy; Micron price read-through); Citi/buyback repeats skipped; Stays Drifting → /dig 285A.T
+- **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Space Strategy Fund award; overnight contract down vs Nikkei up); valuation and roundup items skipped; Stays Drifting → /dig 285A.T

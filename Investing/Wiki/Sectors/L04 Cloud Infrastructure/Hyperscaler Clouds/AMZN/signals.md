@@ -112,6 +112,7 @@
   **Why it matters:** the Bernstein read is an early, indirect check on the AWS-growth leg; supplier financing lowers AMZN's near-term capex cash burden. Neither moves the thesis yet. Drift unchanged.
 - **2026-12-18 (post-open)** — **New York City approves a first-of-its-kind bill regulating Amazon's delivery practices** (Seeking Alpha, 12-17). The Amazon Pay India CEO resigns (AD HOC, 12-17).
   **Why it matters:** this is a retail and logistics regulatory cost that sits off the AWS thesis. Drift unchanged.
+- **2026-12-21 (post-open)** — **Vistra and Amazon-backed X-energy sign an agreement on a proposed US nuclear project** (marketscreener, 12-21). **Why it matters:** this adds to AWS's long-dated power supply and supports the "capex absorbed" pillar's power dependency. It is a proposal, not capacity.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -194,3 +195,4 @@
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — STMicro expands AWS partnership to supply AI data-center lasers (Nasdaq). **Why it matters:** supply-chain datapoint on AWS optical build-out; $13B convert already logged. Drift unchanged.
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Bernstein AWS metrics, NVDA payment terms); FCF opinion and ETF pieces skipped; Drift unchanged
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (NYC delivery bill); quote pages and comparisons skipped; Drift unchanged
+- **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Vistra/X-energy nuclear agreement); Mamdani-bill repeat and commentary skipped; Drift unchanged

@@ -108,6 +108,7 @@
 - **2026-12-17 (end-of-day)** — **Cantor Fitzgerald cuts its SNDK PT to $170 from $200**, while a Bernstein target revision sends shares +10% (TipRanks, 재경일보, 12-16).
   **Why it matters:** split analyst read on NAND pricing; neither headline gives new contract or spot-price data. Stays Drifting.
 - **2026-12-18 (end-of-day)** — **TIKR (12-18): NAND prices are "cracking extremely quickly"** — contract floors now the margin backstop; SNDK sinks with Micron's post-print selloff but holds its range (TalkMarkets, 12-18).
+- **2026-12-21 (post-open)** — **Citi: Micron's print confirms NAND tightness through 2028** (TechFlow, 12-21). On the other side, BofA warns AI-semi prices could fall further and a 5-star analyst resets the PT with a "blunt warning" (TheStreet, 12-20). SNDK fell on the weak-NAND-outlook read (Yahoo, 12-20). **Why it matters:** this is the first sell-side counterpoint to the pricing pillar being At risk. It is not enough on its own to move the pillar, so it stays a /dig question.
 
 ## Social Mentions
 
@@ -214,3 +215,4 @@
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — AD HOC: contract floors are only half the story as spot NAND prices slide; Josh Brown 'negative PE' debate. **Why it matters:** spot weakness vs contract protection restates the pricing-leg tension; headline-level. Stays Drifting → /dig SNDK.
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Cantor PT cut, Bernstein revision); Stays Drifting
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (NAND price cracking — pricing pillar already At risk); MU-comparison pieces skipped; Stays Drifting → /dig SNDK
+- **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Citi NAND-tight-through-2028 vs BofA/PT warnings); transcript page skipped; stays Drifting → /dig SNDK
