@@ -86,6 +86,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-12-07 | Citi cuts target on stricter export controls; DOJ probe of Alice Huang; down pre-market | ↓ | The first sell-side cut tied to demand (export-blocked shipments) rather than governance. It lands with a widening legal overhang and an unread NT 10-Q. The tape agrees. Drift stays Drifting; Broken needs filings → /dig. |
 | 2026-12-07 (end-of-day) | "Secret" China agreement surfaces; shareholders sue board over Huang's return | ↓ | Lands on both the export-control demand leg and the legal track the same day as the DOJ and Citi items. Counterparty and terms unknown; headline-level, drift stays Drifting → /dig. |
 | 2026-12-17 (end-of-day) | Year-long payment window offered to Amazon; BofA PT cut | ↓ | Extended terms to the largest customer add to the vendor-financing pattern (Anthropic $17B, H3C guarantees), a pressure on demand quality. Headline-level; /dig queued. |
+| 2026-12-21 (end-of-day) | Congress passes AI chip export-control bill; NY AG investigation reported | ↓ | Export limits on the China demand route are one signature from law. The AG headline gives no subject. Headline-level, so drift stays Drifting → /dig. |
 
 ## Cross-Ticker Signals
 

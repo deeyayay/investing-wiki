@@ -52,6 +52,7 @@
   **Why it matters:** the backlog figure is the first hard number behind the raised guide, and it gives revenue visibility for the guide's out-quarters. The laser award is small but in a directed-energy line the thesis does not count on yet. Drift unchanged (On track, strengthening) → /dig AVAV for the guide figures.
 - **2026-12-17 (end-of-day, run 3)** — **US drone tariffs and a new Pentagon drone task force** framed as a major defense shift (scanx, 12-16). The stock slipped as the post-earnings rally cooled (Quiver, 12-16).
   **Why it matters:** protection from imported drones plus a Pentagon buying push both favor a domestic small-UAS incumbent. That backs the core-order-flow leg, but it is policy framing with no award attached. Drift unchanged.
+- **2026-12-21 (end-of-day)** — **Rival Ondas's DZYNE unit wins an Army counter-drone contract worth up to $500M** (24/7 Wall St, 12-21); Oppenheimer calls it a "massive win" (Globe and Mail). AVAV's own **P550 gets Army verification** (Simply Wall St, 12-21). **Why it matters:** the award shows a funded competitor in counter-drone, next to AVAV's laser leg, while P550 supports the core drone pillar. Mixed, so no pillar change.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -121,3 +122,4 @@ _None yet — seeded on onboarding._
 - **2026-12-09 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (record ~$2B backlog; +13% held; $12.93M laser award); pre-market and earnings repeats collapsed; Drift unchanged
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — FQ2 print reaction: raised outlook and backlog, stock +34% (biggest gain since 2007 IPO), +29% on the week on 'greater visibility into the second half'. **Why it matters:** confirms the core-order-flow leg; the reset narrative is now priced, so valuation is the open question. Drift unchanged.
 - **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 5 items triaged, 1 logged (drone tariffs + Pentagon task force); AEye, forecast and chart pieces skipped; Drift unchanged
+- **2026-12-21 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (DZYNE $500M rival award; P550 verification); stock-pick pieces skipped; Drift unchanged
