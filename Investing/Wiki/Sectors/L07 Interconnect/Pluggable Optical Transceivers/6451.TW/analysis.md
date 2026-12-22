@@ -34,7 +34,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| CPO adoption at NVIDIA/TSMC | On track | ↑ | TSMC: CPO mass production from H2 2026 (08-31) |
+| CPO adoption at NVIDIA/TSMC | On track | ↑ | 12-22 — Huang letter: Nvidia CPO products shipping |
 | Revenue ramp | At risk | ↓ | Revenue and profit reported falling sharply (11-13) |
 | Margin step-up to CPO economics | Behind | ↓ | Trough extended; bond issue planned (11-13) |
 
@@ -79,6 +79,7 @@ _Evaluated: 2026-06-18_
 | 2026-02-28 | Goldman Sachs CPO TAM: $164M (2026) → $91B (2028); TSMC COUPE enters mass production | ↑ | 55× TAM expansion in 2 years with foundry enablement confirmed; ShunSin is directly upstream of COUPE integration layer |
 | 2026-08-31 | TSMC exec confirms silicon photonics >50% of transceiver market by 2027, CPO mass production starts H2 2026 | ↑ | Foundry-level public timeline is a harder confirmation than the prior TAM projection — ShunSin sits directly upstream of TSMC's CPO ramp |
 | 2026-11-13 | TradingView: revenue and profit fell sharply; margin pressure; new bond issuance planned | ↓ | Contradicts the revenue-ramp evidence the thesis leaned on and extends the margin trough it called temporary. Single secondary headline, no figures — /dig to size. |
+| 2026-12-22 | Nvidia year-end letter reported to say CPO products are shipping | ↑ | Supports the CPO-adoption pillar at the key customer. ShunSin is not named and its losses are unresolved, so drift stays Drifting → /dig. |
 
 ---
 

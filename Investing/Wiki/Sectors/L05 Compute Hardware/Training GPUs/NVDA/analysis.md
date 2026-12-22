@@ -30,7 +30,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| AI compute demand | On track | ↑ | Earnings beat; $150B buyback (10-12) |
+| AI compute demand | On track | ↑ | 12-22 — Huang letter: Vera Rubin in full production; Ibiden booked through 2035 |
 | CUDA software moat | On track | → | No contrary evidence |
 | Leadership continuity | At risk | ↓ | CEO resignation reported; 8-K item 5.02 (11-12/13) |
 | Circular-financing exposure | Behind | ↓ | $3B into Meta's share offering (10-27) |
@@ -75,6 +75,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-10-12 | Earnings beat; $150B buyback reported; Reflection AI talks | ↑ Strengthened | Headline-level confirmation of Blackwell demand and capital return; circular-financing and tariff risks persist. Buyback figure from GuruFocus, unverified against 8-K. |
 | 2026-10-27 | NVDA commits $3B to Meta share offering; Muse partnership expands | → Mixed | Confirms hyperscaler demand and ecosystem pull, but vendor-funded customer capex deepens the circular-financing watch. Drift unchanged. |
 | 2026-11-13 | CEO Jensen Huang resigns (headlines); 8-K item 5.02 filed 11-12, unread | ↓ | Founder-CEO exit amid a board investigation, DOJ probe and shareholder suit. Demand and CUDA legs are untouched by any fact, but leadership and the relationship-driven ecosystem strategy are now open questions ahead of the 17 Nov print. Headline-level on who and why — /dig to read the 8-K. |
+| 2026-12-22 (post-open) | Vera Rubin reported in full production; China threatens countermeasures over export bill | → | Production and supplier bookings support demand outside China; the China route gets worse on both sides. The two offset at headline level, so drift stays Drifting → /dig. |
 
 ---
 

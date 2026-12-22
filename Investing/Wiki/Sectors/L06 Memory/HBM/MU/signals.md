@@ -219,6 +219,7 @@
   **Why it matters:** the headline and the tape point opposite ways. The order-book leg strengthens again (2027 HBM sold out), while the market sells guidance and cycle timing. The 10-Q is the primary source for the HBM-obligations figure. Drift unchanged (On track).
 - **2026-12-21 (post-open)** — **Wells Fargo downgrades MU and warns on exports alongside the $68B guide** (AD HOC NEWS, 12-20). The CEO says the memory shortage lasts through 2028, but the shares slid and a "death cross / −40%" call followed (Benzinga, 12-21). The headline and the tape agree, and both are soft. **Why it matters:** the demand and pricing pillars are re-confirmed by management. The pressure is on valuation and export risk, not on the thesis legs.
 - **2026-12-21 (end-of-day)** — **Samsung is forecast to overtake SK hynix in HBM shipments in 2027** (Maeil Business, 12-22), while SK hynix has HBM supply booked through 2029 (TradingView, 12-21). **Why it matters:** long bookings support the demand pillar; a faster Samsung ramp is the supply-side risk to HBM pricing. A forecast, not a reported share change.
+- **2026-12-22 (post-open)** — **The US is targeting exports of HBM bonding equipment to China** (THE ELEC, 12-22). Separately, Micron filed an **automatic shelf registration (S-3ASR)** on 12-18 (SEC EDGAR). **Why it matters:** bonding-tool curbs would slow Chinese HBM entrants, which helps the tight-supply pillar. The shelf lets Micron sell securities quickly but is not itself an offering.
 
 ## Social Mentions
 
@@ -352,3 +353,4 @@
 - **2026-12-18 (post-open)** — 📰 BRIEF | 2 filings + 3 items + HBM-topic hits triaged, 1 logged (10-Q; 2027 HBM sold out; stock dips on guide); 8-K/buyback repeats skipped; Drift unchanged
 - **2026-12-21 (post-open)** — 📰 BRIEF | 3 items triaged, 1 logged (Wells downgrade + export warning); 8-K/10-Q repeats skipped; Drift On track
 - **2026-12-21 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items + HBM-topic hits triaged, 1 logged (Samsung HBM forecast; hynix booked through 2029); 10-Q, Apple, buyback and death-cross repeats skipped; Drift On track
+- **2026-12-22 (post-open)** — 📰 BRIEF | 2 filings + 3 items + HBM-topic hits triaged, 1 logged (HBM bonding-tool curbs; S-3ASR shelf); 10-Q, buyback, Apple and death-cross repeats skipped; Drift On track

@@ -99,6 +99,7 @@
 - **2026-12-18 (post-open)** — **Needham keeps Buy, cuts PT to $215** (scanx, 12-18). **BofA names its top-5 chip stocks for 2027 but warns of a Q1 trough** (TipRanks, 12-17). Yahoo: analysts reset sector multiples.
   **Why it matters:** this is multiple compression across the sector, not an estimate cut on the custom-ASIC leg. Tech futures are softer after the Micron print, so the opening and the analyst caution point the same way. Drift unchanged.
 - **2026-12-18 (end-of-day)** — **Marvell and Lumentum expect the FTC to seek more information on their deal** (TokenPost, 12-18) — a second request, which lengthens the review; **S-4/A amendment filed** 12-17 ([SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm)). Close timing slips; deal-arb spread is the thing to watch.
+- **2026-12-22 (post-open)** — **Marvell's LiquidSecurity 2 hardware security module receives NIST certification for post-quantum algorithms** (Business Wire, 12-22). **Why it matters:** a real product credential in cloud security, but outside the custom-ASIC and interconnect legs that carry the thesis.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -196,3 +197,4 @@
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — MRVL +5.1% pre-market on unusual call activity; Lumentum up on pending merger; KeyBanc PT cut to $350. **Why it matters:** headline and tape agree on merger-arb support; no new primary fact. Drift unchanged.
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Needham PT $215; BofA Q1-trough warning); rally recaps skipped; Drift unchanged
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (FTC second request expected; S-4/A); KeyBanc/Needham repeats and rally recap skipped; Drift unchanged — drift_vs_pillars flag → /dig MRVL
+- **2026-12-22 (post-open)** — 📰 BRIEF | 2 filings + news (fetched on retry after a 429) triaged, 1 logged (NIST post-quantum certification); CFO sale, valuation and Lumentum commentary skipped; Drift unchanged — drift_vs_pillars flag → /dig MRVL

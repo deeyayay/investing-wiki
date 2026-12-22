@@ -24,6 +24,7 @@
   **Why it matters:** The foundry directly enabling the CPO transition putting a public timeline on mass production (H2 2026) and market penetration (>50% by 2027) is harder confirmation than the Goldman Sachs TAM projection already logged — ShunSin's CPO assembly layer sits directly upstream of this ramp.
 - **2026-12-11 (post-open)** — Q3 earnings call: **November revenue NT$970M, +43.6% YoY** (finance.biggo.com, 12-11). TradingView's read: "sales grew, but losses persisted" as optical and AI data-center work shapes the roadmap.
   **Why it matters:** the revenue leg re-accelerates against the 11-13 "fell sharply" headline that set Drifting, but continuing losses leave the margin step-up to CPO economics unproven. Mixed, so the drift stays as it is → /dig 6451.TW to size the losses.
+- **2026-12-22 (post-open)** — **Huang's year-end letter says Nvidia's co-packaged-optics silicon-photonics products are shipping** (BigGo, 12-22, co-packaged-optics topic). **Why it matters:** this moves the CPO-adoption leg from timeline to shipments at the key customer. It does not name ShunSin or address its losses.
 
 ---
 
@@ -47,3 +48,4 @@
 - **2026-11-13 (end-of-day)** — 📰 BRIEF | THESIS ↓ — TradingView (11-11): ShunSin's revenue and profit 'fell sharply, with margin pressure', and a new bond issuance is planned. **Why it matters:** the Drift line rested on a +45% revenue ramp with the margin trough as a temporary step before CPO economics; a sharp revenue decline plus continued margin pressure contradicts both, and new debt adds a funding question. One secondary headline with no figures or period, so this is headline-level only. 1 item triaged, 1 logged, drift flagged: On track, accelerating → Drifting. /dig 6451.TW to size it (no EDGAR — foreign filer).
 - **2026-12-11 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Q3 call: Nov revenue +43.6% YoY, losses persist); off-ticker SVOL/TMI matches skipped; Drift unchanged (Drifting) → /dig 6451.TW
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — ShunSin Q3 call: November revenue NT$970M (+43.6% YoY) but losses persisted; optical/AI data-center roadmap emphasized. **Why it matters:** revenue re-acceleration with continued losses fits the expected-trough framing, but doesn't resolve the 11-13 drift. Drift unchanged.
+- **2026-12-22 (post-open)** — 📰 BRIEF | 1 topic hit triaged, 1 logged (Nvidia CPO products shipping); Drift unchanged (Drifting) → /dig 6451.TW
