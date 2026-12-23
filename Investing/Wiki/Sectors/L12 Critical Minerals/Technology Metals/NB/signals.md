@@ -43,6 +43,7 @@
 - **2026-12-17 (end-of-day)** — **Congress passes legislation reauthorizing the U.S. Export-Import Bank through 2031** (NioCorp release, 12-17).
   **Why it matters:** EXIM is the lender behind the financing gate on Elk Creek. Reauthorization removes the risk of the agency lapsing before a loan commitment; it is not the commitment itself. Drift unchanged.
 - **2026-12-22 (end-of-day)** — **NioCorp rises as rare-earth peers rally on a "China magnet ban"** (GuruFocus, 12-22), and TradingView says China could retaliate on rare earths over the US chip bill (12-22). **Why it matters:** scarcer Chinese supply is the premise of the reshoring thesis. The headline does not say who is banning what, and no NioCorp filing or financing news came with it. Drift unchanged.
+- **2026-12-23 (morning)** — **China is weighing broader rare-earth export curbs in response to the US chip bill** (Reuters exclusive citing sources, 12-23; also The Information), and rare-earth stocks jumped on the reports (Breakingthenews.net, 12-23). **Why it matters:** this explains yesterday's vague "China magnet ban" headline: curbs are under consideration, not enacted. It supports the reshoring premise, but a Trump veto of the chip bill could remove the trigger. No NioCorp filing or financing news. Drift unchanged.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -96,3 +97,4 @@ _None yet — seeded on onboarding._
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (EXIM reauthorized through 2031); quote/holder pages skipped; Drift unchanged
 - **2026-12-22 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (China magnet ban; retaliation risk); quote, options and movers pages skipped; Drift unchanged
+- **2026-12-23 (morning)** — 📰 BRIEF | 5 items + macro hits triaged, 1 logged (China weighing wider rare-earth curbs); quote, options and unrelated insider pages skipped; Drift unchanged

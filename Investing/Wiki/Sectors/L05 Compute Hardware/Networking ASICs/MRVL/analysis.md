@@ -33,7 +33,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Custom AI ASICs for hyperscalers | On track | → | Google relationship sized at $12B; some revenue beyond 2029 |
 | Interconnect (SerDes/DSP/optics) | On track | ↑ | Connectivity outlook $20B (10-08) |
 | Top-line delivery | Behind | → | FQ3 revenue miss/in-line; strong FQ4 guide (12-01) |
-| Lumentum deal dilution | Behind | ↓ | All-stock $80–115B deal; terms unverified (11-02) |
+| Lumentum deal dilution | Behind | ↓ | 12-23 — FTC second request confirmed; Lumentum 13% below offer |
 
 ---
 
@@ -85,6 +85,7 @@ _Evaluated: 2026-06-17_
 | 2026-10-08 | Investor Day detail: connectivity outlook $20B; MS cites FY31 EPS >$30 | ↑ Strengthened | Names the interconnect leg inside the 10-07 raise, supporting the SerDes/DSP half of the thesis alongside custom ASICs. Headline-level; deck basis unverified (/dig MRVL). |
 | 2026-11-02 | Definitive all-stock Lumentum deal ($80–115B); MRVL -3% | → | Extends interconnect leg into optics but at heavy dilution; terms unverified, /dig MRVL. |
 | 2026-12-01 | FQ3: EPS beat 1c, revenue miss/in-line (conflicting), strong FQ4 guide; shares slide | → | The guide supports the growth leg but the top line did not clear the bar. The Lumentum two-step structure is new; read the 8-K and DC segment before moving conviction. /dig MRVL. |
+| 2026-12-23 (morning) | FTC second request confirmed; Lumentum trades 13% below offer; proxy filed | → | Longer review and a wide deal spread raise closing risk, but the custom-ASIC and interconnect legs are untouched. /dig MRVL. |
 
 ## Cross-Ticker Signals
 <!-- Log signals this ticker emits to or receives from other monitored names. -->

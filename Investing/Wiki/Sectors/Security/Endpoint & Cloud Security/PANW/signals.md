@@ -108,6 +108,7 @@
   **Why it matters:** a primary-source governance event landing in the same week as three tuck-ins and the open whistleblower claim. It is routine if the 5.02 is a board or pay item and not routine if it is a senior executive. Read the filing. Drift unchanged → /dig PANW --filings-only.
 - **2026-12-16 (post-open)** — Stifel raises PT to $510 from $415 post-Q1 FY27 (TipRanks); Palo Alto warns of exploit attempts against PAN-OS (Digg). **Why it matters:** a large PT lift after the print offsets the margin-contraction read; the PAN-OS exploit warning is a product-security watch item for a security vendor, not yet a thesis fact.
 - **2026-12-22 (post-open)** — **Cognizant expands its partnership with Palo Alto Networks and adds Prisma AIRS to its AI security services** (BigGo, 12-22). **Why it matters:** a large integrator reselling the AI-security product supports the platform-consolidation pillar; no contract value is given.
+- **2026-12-23 (morning)** — **Palo Alto Networks is to acquire Terra Security** (Seeking Alpha, 12-23), days after the Clutch Security deal. No price in the headline. **Why it matters:** a second small acquisition in quick succession fits the platform-consolidation pillar; integration load is the thing to watch.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -190,3 +191,4 @@
 - **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL — Stifel PT $415→$510; PAN-OS exploit warning; Drift unchanged
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — PANW to acquire Clutch Security (AI-agent identity security) [PR Newswire]; JPM PT $415→$493. **Why it matters:** another tuck-in on the platform-consolidation leg, adding to the acquisition-mix margin watch. Drift unchanged.
 - **2026-12-22 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Cognizant/Prisma AIRS); four Clutch Security repeats skipped; Drift unchanged
+- **2026-12-23 (morning)** — 📰 BRIEF | 5 items triaged, 1 logged (Terra Security acquisition); Cognizant and Clutch repeats skipped; Drift unchanged

@@ -33,7 +33,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | AI compute demand | On track | ↑ | 12-22 — Huang letter: Vera Rubin in full production; Ibiden booked through 2035 |
 | CUDA software moat | On track | → | No contrary evidence |
 | Leadership continuity | At risk | ↓ | CEO resignation reported; 8-K item 5.02 (11-12/13) |
-| Circular-financing exposure | Behind | ↓ | $3B into Meta's share offering (10-27) |
+| Circular-financing exposure | Behind | ↓ | 12-23 — CNBC: about $70B invested in AI companies in 2026 |
 
 ---
 
@@ -89,6 +89,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-12-17 (end-of-day) | Year-long payment window offered to Amazon; BofA PT cut | ↓ | Extended terms to the largest customer add to the vendor-financing pattern (Anthropic $17B, H3C guarantees), a pressure on demand quality. Headline-level; /dig queued. |
 | 2026-12-21 (end-of-day) | Congress passes AI chip export-control bill; NY AG investigation reported | ↓ | Export limits on the China demand route are one signature from law. The AG headline gives no subject. Headline-level, so drift stays Drifting → /dig. |
 | 2026-12-22 (end-of-day) | Trump undecided on signing export bill; downgrade; shares −4% | → | The China route is no longer one expected signature from closing, but it is not safe either. No new demand fact, so drift stays Drifting → /dig. |
+| 2026-12-23 (morning) | Trump hints at export-bill veto; $70B of 2026 investments tallied | → | A veto would help the China route, but the investment total adds weight to the circular-financing concern. The two offset at headline level, so drift stays Drifting → /dig. |
 
 ## Cross-Ticker Signals
 
