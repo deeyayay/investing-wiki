@@ -30,7 +30,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| China export tightening | On track | ↑ | Chinese rare-earth shipments to the US halted (09-04) |
+| China export tightening | On track | ↑ | 12-22 — Peers rally on "China magnet ban"; terms not stated in headline |
 | Project financing (EXIM) | Behind | ↑ | EXIM reauthorized to 2031 (12-17); loan commitment still pending |
 | Elk Creek economics | On track | ↑ | Economic assessment raised |
 
@@ -53,6 +53,7 @@ _Not yet scored — run `/score-ticker NB`. (Expect a low composite: the thesis 
 | 2026-09-04 | Chinese rare-earth suppliers reportedly halt shipments to the US | ↑ Strengthened | First concrete supply-halt action confirming the China-export-tightening premise the reshoring thesis is built on, beyond the 06-01 op-ed framing. |
 | 2026-09-25 | FY2026 10-K: revenue $0, net loss $(48.6)M, EPS $(0.41) | → | First actual annual burn-rate figure on file — informational for now (pre-revenue development-stage company), but the direct input to the EXIM-financing gate the whole thesis is optioned on; EDGAR timed out, filing unread, flagged for /dig to check against cash-runway assumptions. |
 | 2026-12-17 (end-of-day) | Congress reauthorizes EXIM Bank through 2031 | ↑ | Removes the risk that the lender gating Elk Creek lapses; the loan commitment itself is still the leg to watch. |
+| 2026-12-22 (end-of-day) | Rare-earth peers rally on "China magnet ban"; retaliation risk cited | ↑ | Fits the China-tightening premise. Headline-level with the ban's terms unstated; EXIM financing is still the gating leg. |
 
 ---
 

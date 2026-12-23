@@ -100,6 +100,7 @@
   **Why it matters:** this is multiple compression across the sector, not an estimate cut on the custom-ASIC leg. Tech futures are softer after the Micron print, so the opening and the analyst caution point the same way. Drift unchanged.
 - **2026-12-18 (end-of-day)** — **Marvell and Lumentum expect the FTC to seek more information on their deal** (TokenPost, 12-18) — a second request, which lengthens the review; **S-4/A amendment filed** 12-17 ([SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm)). Close timing slips; deal-arb spread is the thing to watch.
 - **2026-12-22 (post-open)** — **Marvell's LiquidSecurity 2 hardware security module receives NIST certification for post-quantum algorithms** (Business Wire, 12-22). **Why it matters:** a real product credential in cloud security, but outside the custom-ASIC and interconnect legs that carry the thesis.
+- **2026-12-22 (end-of-day)** — **Marvell files a 424B3 prospectus** ([SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/0001104659-26-140110-index.htm), 12-22; contents unread) as AD HOC NEWS says the **Lumentum deal has entered its second FTC request window** (12-22). **Why it matters:** the expected second request now reads as under way, which lengthens the review. The prospectus follows the 12-17 S-4/A, so it may be the merger document; that is an inference until it is read. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -198,3 +199,4 @@
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Needham PT $215; BofA Q1-trough warning); rally recaps skipped; Drift unchanged
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (FTC second request expected; S-4/A); KeyBanc/Needham repeats and rally recap skipped; Drift unchanged — drift_vs_pillars flag → /dig MRVL
 - **2026-12-22 (post-open)** — 📰 BRIEF | 2 filings + news (fetched on retry after a 429) triaged, 1 logged (NIST post-quantum certification); CFO sale, valuation and Lumentum commentary skipped; Drift unchanged — drift_vs_pillars flag → /dig MRVL
+- **2026-12-22 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (424B3; second FTC request); NIST repeat, CFO sale and valuation pieces skipped; Drift unchanged — drift_vs_pillars flag → /dig MRVL

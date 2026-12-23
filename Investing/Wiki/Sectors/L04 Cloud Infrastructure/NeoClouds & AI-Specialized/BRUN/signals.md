@@ -67,6 +67,7 @@
   **Why it matters:** the first hard conversion datapoint since the 12-11 Georgia build slip — partly offsets the 2026 exit-revenue worry, but company PR only; whether it includes Georgia capacity is unstated. Drift unchanged → check at next filing.
 - **2026-12-17 (end-of-day)** — **Kalkine references a "Georgia project setback" while shares rose 17.7%** on the AI-cloud rally (Kalkine, GuruFocus, 12-17). The headline gives no detail.
   **Why it matters:** if a contracted site is delayed, it bears on the backlog-to-revenue conversion logged 12-15. Unverified, so → /dig BRUN. Drift unchanged.
+- **2026-12-22 (end-of-day)** — **Boost Run adds two directors: Kathryn Benesh (CME Group director, former Deloitte partner) and CFO Erik Guckel** (8-K items 5.02 and 9.01, [SEC EDGAR](https://www.sec.gov/Archives/edgar/data/2090646/000149315226057896/0001493152-26-057896-index.htm); marketscreener, 12-22). **Why it matters:** an outside director from CME and Deloitte helps governance at a young issuer, while the CFO's seat adds an insider. It says nothing about the backlog-to-revenue conversion that is At risk. Drift unchanged.
 
 ## Social Mentions
 
@@ -129,3 +130,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | THESIS ↓ — Kalkine (3 pieces): Georgia build slipped into 2027, cutting the 2026 exit-revenue outlook; stock fell Thursday with AI-infra peers. **Why it matters:** second datapoint after the 11-13 delay report — backlog is contracted but conversion to revenue keeps slipping, directly on the backlog-conversion leg. Headline-level; /dig BRUN --filings-only for the 8-K/guide.
 - **2026-12-15 (post-open)** — 📰 BRIEF | MATERIAL — $469M backlog→production, >$760M in operation (partial offset to 12-11 slip); Drift unchanged
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (unverified Georgia project setback); rally/peer stories skipped; Drift unchanged → /dig BRUN
+- **2026-12-22 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (8-K 5.02: two directors added); duplicate coverage merged; Drift unchanged — drift_vs_pillars flag → /dig BRUN
