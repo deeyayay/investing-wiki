@@ -96,6 +96,7 @@
   **Why it matters:** product momentum on the proprietary-model leg; the spending-slowdown worry is macro-level (see Macro: Big Tech AI Spending). Drift unchanged.
 - **2026-12-18 (end-of-day)** — **SemiAnalysis: Google's TPU delivers up to 3.24x the tokens per dollar of Nvidia's GB300** (TIKR, 12-17); Musk praises Google's "model production line" as Alphabet ships cheaper models fast (TIKR, 12-18).
 - **2026-12-21 (post-open)** — **Alphabet launches Gemini Titanium, and the EU opens a probe into Google's use of AI content** (TradingView weekly recap, 12-21). Alphabet's overnight contract is up 3.8% over the weekend (FinancialContent), so the headline and the early tape agree. **Why it matters:** the model cadence supports the inference-stack leg. The EU probe is the next regulatory thread to watch, still non-structural.
+- **2026-12-24 (morning)** — **Alphabet faces an Italian AI probe** (TradingView weekly recap, 12-23), beside the $1B FTC settlement already covered. **Why it matters:** it follows the EU probe into AI content use logged on 12-21. The headline gives no remedy or scope, so the regulation pillar stays On track.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -180,3 +181,4 @@
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Gemini launch); dividend-unit Form 4s skipped; Drift unchanged
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (SemiAnalysis TPU cost lead — THESIS ↑, TPU pillar evidence updated); $1B privacy settlement repeat skipped; Drift unchanged
 - **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Gemini Titanium; EU AI-content probe; overnight +3.8%); transcript and ETF items skipped; Drift unchanged
+- **2026-12-24** — 📰 BRIEF | 5 items triaged, 1 logged (Italian AI probe); FTC settlement repeat, Seeking Alpha upgrades and a maintained target skipped; Drift unchanged

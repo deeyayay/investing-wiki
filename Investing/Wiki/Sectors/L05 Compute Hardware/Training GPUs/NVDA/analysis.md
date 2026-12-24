@@ -30,7 +30,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| AI compute demand | On track | ↑ | 12-22 — Huang letter: Vera Rubin in full production; Ibiden booked through 2035 |
+| AI compute demand | On track | → | 12-24 — Reuters: Nvidia falters in China as Intel wins commitments |
 | CUDA software moat | On track | → | No contrary evidence |
 | Leadership continuity | At risk | ↓ | CEO resignation reported; 8-K item 5.02 (11-12/13) |
 | Circular-financing exposure | Behind | ↓ | 12-23 — CNBC: about $70B invested in AI companies in 2026 |
@@ -91,6 +91,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-12-22 (end-of-day) | Trump undecided on signing export bill; downgrade; shares −4% | → | The China route is no longer one expected signature from closing, but it is not safe either. No new demand fact, so drift stays Drifting → /dig. |
 | 2026-12-23 (morning) | Trump hints at export-bill veto; $70B of 2026 investments tallied | → | A veto would help the China route, but the investment total adds weight to the circular-financing concern. The two offset at headline level, so drift stays Drifting → /dig. |
 | 2026-12-23 (end-of-day) | US-China truce extended; veto more likely; S&P warns of another downgrade | → | Lower odds of losing the China route are offset by a credit warning. The S&P headline gives no reason, so drift stays Drifting → /dig. |
+| 2026-12-24 (morning) | Intel wins China AI chip commitments; ex-partner Megaspeed charged in Singapore | ↓ | A US rival gaining in China tests the GPU-monopoly leg there, and the export-diversion case widens. Headline-level, no size given, so drift stays Drifting. /dig NVDA. |
 
 ## Cross-Ticker Signals
 

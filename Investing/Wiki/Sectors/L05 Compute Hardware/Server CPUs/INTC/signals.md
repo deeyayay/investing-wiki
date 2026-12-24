@@ -142,6 +142,7 @@
 - **2026-12-18 (post-open)** — **Unverified: "Intel shares drop 23% after hours on weak Q4 revenue guidance"** (scanx.trade, 12-18). Livemint (12-18) has Intel down only up to 3% in sympathy with Micron, and EDGAR shows **no Intel 8-K 2.02** in the window.
   **Why it matters:** if this were true it would break the rerate leg. The primary-source check argues it is a stale or misdated story (Intel does not report in December), so it is not acted on. Drift unchanged → /dig INTC to confirm.
 - **2026-12-21 (end-of-day)** — **Yahoo Finance refers to an Intel lawsuit and a "Fab 28 disruption"** (12-21). The cause, length and output effect are not in the headline, and no Intel 8-K appeared in the window. **Why it matters:** Fab 28 is Intel's Israel fab, so a real outage would hit the execution pillar, already Behind. Unverified, so no pillar change.
+- **2026-12-24 (morning)** — **Intel wins major China AI chip commitments as Nvidia falters there** (Reuters exclusive, 12-23). The headline names no customers, sizes or products. **Why it matters:** new demand would help the execution pillar, which is Behind after the Q4 outlook miss. The orders may depend on export rules: the chip bill passed by Congress still awaits Trump. Packaging and foundry legs untouched. Drift unchanged → /dig.
 
 ## Social Mentions
 
@@ -240,3 +241,4 @@
 - **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 5 items triaged, 1 logged (Toray packaging report; Wells PT $50); Cantor repeat and rally recaps skipped; Drift unchanged
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (unverified −23% guidance headline, contradicted by EDGAR + Livemint); Toray/Wells repeats skipped; Drift unchanged → /dig INTC
 - **2026-12-21 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Fab 28 disruption, unverified); tokenized-stock and 13F pieces skipped; Drift unchanged → /dig INTC
+- **2026-12-24** — 📰 BRIEF | 5 items triaged, 1 logged (China AI chip commitments); Erste estimate, target cuts and valuation pieces skipped; Drift unchanged → /dig INTC

@@ -36,7 +36,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| photonixFAB silicon-photonics option | On track | ↑ | TSMC confirms CPO ramp from H2 2026 (08-31) |
+| photonixFAB silicon-photonics option | On track | → | 12-24 — Tower bets $4B on silicon photonics; demand up, rival bigger |
 | Non-automotive growth | On track | ↑ | Q1 beat; wide-bandgap +152% YoY |
 | Automotive recovery | Behind | → | H2 recovery guided, not yet shown |
 
@@ -79,6 +79,7 @@ _Evaluated: 2026-06-19_
 | 2026-06-19 | Q1 2026: revenue beat, microsystems ATH, wide-bandgap +152% YoY | ↑ Strengthened | Revenue above guidance despite automotive softness; non-auto segments (industrial, medical, microsystems, wide-bandgap) all accelerating — broadens the base beyond SiC/auto dependency; H2 2026 automotive recovery anticipated |
 | 2026-06-19 | photonixFAB confirmed: XFAB leads EU silicon photonics consortium with NVIDIA + Nokia; US/EU CHIPS Act backstop (~€225M+) | ↑ Strengthened | Major thesis upgrade — silicon photonics CPO optionality priced at zero; NVIDIA consortium partner (not just evaluation vendor); EU Chips Act 2.0 (Jun 3 2026) explicitly targets photonics; US NIST confirms XFAB as "critical infrastructure" for SiC. Raises Future Potential and Macro Environment scores — consider re-scoring. |
 | 2026-08-31 | TSMC exec confirms silicon photonics >50% of transceiver market by 2027, CPO mass production starts H2 2026 | ↑ Strengthened | Independent, foundry-level confirmation of the CPO adoption curve corroborates the photonixFAB consortium timeline with a concrete industry-wide data point |
+| 2026-12-24 (morning) | Tower bets $4B on silicon photonics | → | Confirms photonics demand while raising the competitive bar. X-FAB keeps its EU sovereignty angle, but scale is not on its side. |
 
 ---
 

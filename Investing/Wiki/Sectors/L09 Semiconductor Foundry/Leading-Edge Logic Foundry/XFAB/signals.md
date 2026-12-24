@@ -40,6 +40,7 @@
 ---
 - **2026-12-15** — X-FAB and Navitas announce a long-term partnership with up to $100M co-investment to expand US SiC manufacturing capacity (MarketScreener, Quiver, Electronics Media).
   **Why it matters:** new capital and a named anchor customer for X-FAB's SiC line — but SiC is power, not the photonixFAB/CPO leg the thesis rests on. Supportive of the foundry's utilisation, not a thesis event. Drift unchanged.
+- **2026-12-24 (morning)** — **Tower Semiconductor bets $4B on silicon photonics as AI data-center demand reshapes the foundry race** (BigGo Finance, 12-24; co-packaged-optics topic, fetched on retry). **Why it matters:** it supports the demand case for photonics foundry capacity, but a direct specialty-foundry peer is committing far more capital than X-FAB has announced. Drift unchanged.
 
 ## Social Mentions
 
@@ -84,3 +85,4 @@
 - **2026-09-29 (end-of-day)** — 📰 BRIEF | 1 item triaged, 0 logged — Invezz "European chip stocks rise on Anthropic's $518B IPO spending plan" is a sector-sentiment piece with no X-FAB fact; photonixFAB/CPO leg untouched
 - **2026-10-30 (post-open)** — 📰 BRIEF | MATERIAL (low) — Q3 2026 results and call published 10-29/30 (headline-level; figures unread); photonixFAB leg not addressed in headlines; Drift unchanged — /dig XFAB if photonics commentary matters
 - **2026-12-15 (post-open)** — 📰 BRIEF | MATERIAL — Navitas up-to-$100M SiC co-investment (SiC, not photonics); Drift unchanged
+- **2026-12-24** — 📰 BRIEF | 1 item + 1 topic hit triaged, 1 logged (Tower $4B photonics spend); Soitec quote page skipped; Drift unchanged
