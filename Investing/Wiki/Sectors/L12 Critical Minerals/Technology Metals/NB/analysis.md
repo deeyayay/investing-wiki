@@ -55,6 +55,7 @@ _Not yet scored — run `/score-ticker NB`. (Expect a low composite: the thesis 
 | 2026-12-17 (end-of-day) | Congress reauthorizes EXIM Bank through 2031 | ↑ | Removes the risk that the lender gating Elk Creek lapses; the loan commitment itself is still the leg to watch. |
 | 2026-12-22 (end-of-day) | Rare-earth peers rally on "China magnet ban"; retaliation risk cited | ↑ | Fits the China-tightening premise. Headline-level with the ban's terms unstated; EXIM financing is still the gating leg. |
 | 2026-12-23 (morning) | Reuters: China weighs broader rare-earth curbs over US chip bill | ↑ | Better-sourced support for the China-tightening premise, though still a threat and tied to whether the bill is signed. EXIM financing is still the gating leg. |
+| 2026-12-23 (end-of-day) | US-China trade truce extended six months, to July | → | Cuts against the escalation story behind this week's rally, though rare-earth coverage is not stated. EXIM financing is still the gating leg. |
 
 ---
 

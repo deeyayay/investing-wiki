@@ -220,6 +220,7 @@
 - **2026-12-21 (post-open)** — **Wells Fargo downgrades MU and warns on exports alongside the $68B guide** (AD HOC NEWS, 12-20). The CEO says the memory shortage lasts through 2028, but the shares slid and a "death cross / −40%" call followed (Benzinga, 12-21). The headline and the tape agree, and both are soft. **Why it matters:** the demand and pricing pillars are re-confirmed by management. The pressure is on valuation and export risk, not on the thesis legs.
 - **2026-12-21 (end-of-day)** — **Samsung is forecast to overtake SK hynix in HBM shipments in 2027** (Maeil Business, 12-22), while SK hynix has HBM supply booked through 2029 (TradingView, 12-21). **Why it matters:** long bookings support the demand pillar; a faster Samsung ramp is the supply-side risk to HBM pricing. A forecast, not a reported share change.
 - **2026-12-22 (post-open)** — **The US is targeting exports of HBM bonding equipment to China** (THE ELEC, 12-22). Separately, Micron filed an **automatic shelf registration (S-3ASR)** on 12-18 (SEC EDGAR). **Why it matters:** bonding-tool curbs would slow Chinese HBM entrants, which helps the tight-supply pillar. The shelf lets Micron sell securities quickly but is not itself an offering.
+- **2026-12-23 (end-of-day)** — **BofA's Vivek Arya sees "absolutely no slowdown" in Micron's HBM pricing**, and the coverage says NAND weakness has not reached Micron's core (TIKR, 12-23). Separately, **Micron completed a $200M equity investment in Wolfspeed for 9.6% of its shares** (Seeking Alpha, 12-23). **Why it matters:** the call supports the pricing pillar, but it is an analyst view, not a contract price. The Wolfspeed stake is small for Micron, and its purpose is not in the headline. Drift unchanged.
 
 ## Social Mentions
 
@@ -354,3 +355,4 @@
 - **2026-12-21 (post-open)** — 📰 BRIEF | 3 items triaged, 1 logged (Wells downgrade + export warning); 8-K/10-Q repeats skipped; Drift On track
 - **2026-12-21 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items + HBM-topic hits triaged, 1 logged (Samsung HBM forecast; hynix booked through 2029); 10-Q, Apple, buyback and death-cross repeats skipped; Drift On track
 - **2026-12-22 (post-open)** — 📰 BRIEF | 2 filings + 3 items + HBM-topic hits triaged, 1 logged (HBM bonding-tool curbs; S-3ASR shelf); 10-Q, buyback, Apple and death-cross repeats skipped; Drift On track
+- **2026-12-23 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items + HBM-topic hits triaged, 1 logged (BofA HBM pricing; Wolfspeed stake); DEFA14A proxy material, buyback and hynix-2029 repeats skipped; Drift On track

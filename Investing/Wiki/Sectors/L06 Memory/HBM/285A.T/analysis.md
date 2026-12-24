@@ -50,7 +50,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| AI storage demand | Behind | ↓ | 11-02 guide miss read as cooling against sold-out-into-2027 |
+| AI storage demand | Behind | → | 12-23 — reported 2030 supply talks; factory plan may slow (unconfirmed) |
 | NAND pricing | At risk | ↓ | TrendForce 1Q27 contracts flat to −5%; Goldman cut (12-01) |
 | BiCS technology and fab scale | On track | → | BiCS10 in mass-production ramp |
 
@@ -90,6 +90,7 @@ _Last scored: — | [[Scoring Rubric]]_
 | 2026-11-02 | Morningstar: guide miss makes long-term outlook "soften" | ↓ | Second independent source, after the -17% tape, reading the guide as a demand-cooling signal against the sold-out-into-2027 leg; headline-only, so Drift unchanged pending /dig. |
 | 2026-12-01 | Goldman cuts target; NAND prices seen falling, earnings at risk | ↓ | Fourth pricing-negative item in eleven days, aimed squarely at the 'ASPs spiking' leg. The NVIDIA SSD-as-HBM channel (11-26) is the only offset. Drift → Drifting; /dig to test whether volume offsets price. |
 | 2026-12-18 | Buys Toshiba Philippine SSD plant (¥30B+); Micron sees memory prices still rising | → | The in-house assembly supports scale and margin. Micron's price call offsets the pricing-negative stack, but it is DRAM/HBM-led and the stock fell in Tokyo, so the NAND pricing leg is still unresolved. Stays Drifting → /dig. |
+| 2026-12-23 (end-of-day) | Reported talks to sell 2030 memory; factory plan may slow | → | Long-dated supply talks help the demand leg, while a slower build cuts the other way. Single secondary source, so it stays Drifting → /dig. |
 
 ---
 

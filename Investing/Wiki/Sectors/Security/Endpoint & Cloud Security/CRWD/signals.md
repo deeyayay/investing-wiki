@@ -100,6 +100,7 @@
 - **2026-12-17 (end-of-day, run 3)** — **Launched a Cyber Superintelligence Lab** for AI defense (scanx, 12-16) and **settled its trademark suit against AiStrike** (AD HOC NEWS, 12-17).
   **Why it matters:** the lab is product positioning on the AI-native leg. The settlement closes a minor legal item. Neither moves the consolidator thesis. Drift unchanged.
 - **2026-12-18 (end-of-day)** — **Wells Fargo names CrowdStrike its top software pick, PT $280** (Yahoo Finance, 12-18); Zscaler +8–9% tracking the pending CrowdStrike takeover after a Wells target hike (TradingView/IBT, 12-18).
+- **2026-12-23 (end-of-day)** — **CrowdStrike files an [8-K with item 5.02](https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/0001104659-26-140602-index.htm)** (SEC EDGAR, 12-23), which covers director or officer changes and pay arrangements. The document is unread and no headline explains it. **Why it matters:** a leadership change while the $43.9B Zscaler deal is pending would matter; a routine pay item would not. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -182,3 +183,4 @@
 - **2026-12-17 (post-open)** — 📰 BRIEF | MATERIAL — new Form 425 + StockTitan write-up on the Zscaler deal [SEC EDGAR]. **Why it matters:** repeat of the 11-23 signed acquisition; stock-consideration/integration offset already in the Conviction Log. Drift unchanged.
 - **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (AI lab; AiStrike settlement); 425 already logged post-open; Drift unchanged
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Wells top pick; ZS tracking deal); 425 and AiStrike settlement already logged; Drift unchanged
+- **2026-12-23 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (8-K 5.02, unread); Zscaler deal repeats and law-firm notices skipped; Drift unchanged → /dig CRWD --filings-only

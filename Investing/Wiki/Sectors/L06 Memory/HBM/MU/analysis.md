@@ -31,7 +31,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | HBM demand and contracted supply | On track | ↑ | $32B commitments; 2027 near sellout (11-23) |
-| Pricing from tight supply | On track | ↑ | Micron warns DRAM tighter in 2027–28 (11-30) |
+| Pricing from tight supply | On track | ↑ | 12-23 — BofA: "absolutely no slowdown" in Micron HBM pricing |
 | Only US-domiciled HBM supplier | On track | → | SK hynix Indiana plant is a 2030 watch item |
 | Designed into every NVIDIA GPU | On track | ↓ | NVIDIA's alternative HBM technology is an escalated watch item |
 
@@ -99,6 +99,7 @@ _Evaluated: 2026-06-17_
 | 2026-10-12 | 10-K filed; buyback ceiling to $35.16B; Maia 300 uses 288GB HBM4 | ↑ Strengthened | HBM4 content on a hyperscaler accelerator plus capital return confirm the demand leg; Netlist-related Munich ban remains the offset. 10-K unread — /dig MU --filings-only. |
 | 2026-10-28 | SK Hynix Q3: DRAM/HBM sold out through 2029; MU +3% in sympathy | ↑ Strengthened | Peer primary-source claim of multi-year sold-out supply backs the contracted-supply leg; Samsung share and Rubin 8-Hi questions remain open for /dig. |
 | 2026-12-17 (end-of-day) | FQ1 beat/raise, $36B buyback, $25B NY HBM packaging plant | ↑ | The 8-K confirms the AI-demand leg on primary-source numbers, and a New York packaging site extends the US-domiciled moat into HBM packaging. |
+| 2026-12-23 (end-of-day) | BofA: "absolutely no slowdown" in Micron HBM pricing | ↑ | Supports the tight-supply pricing leg after the Wells downgrade. It is one analyst's view, seen at headline level. |
 
 ## Cross-Ticker Signals
 

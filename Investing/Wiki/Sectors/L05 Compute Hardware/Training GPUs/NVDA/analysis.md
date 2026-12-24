@@ -90,6 +90,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-12-21 (end-of-day) | Congress passes AI chip export-control bill; NY AG investigation reported | ↓ | Export limits on the China demand route are one signature from law. The AG headline gives no subject. Headline-level, so drift stays Drifting → /dig. |
 | 2026-12-22 (end-of-day) | Trump undecided on signing export bill; downgrade; shares −4% | → | The China route is no longer one expected signature from closing, but it is not safe either. No new demand fact, so drift stays Drifting → /dig. |
 | 2026-12-23 (morning) | Trump hints at export-bill veto; $70B of 2026 investments tallied | → | A veto would help the China route, but the investment total adds weight to the circular-financing concern. The two offset at headline level, so drift stays Drifting → /dig. |
+| 2026-12-23 (end-of-day) | US-China truce extended; veto more likely; S&P warns of another downgrade | → | Lower odds of losing the China route are offset by a credit warning. The S&P headline gives no reason, so drift stays Drifting → /dig. |
 
 ## Cross-Ticker Signals
 

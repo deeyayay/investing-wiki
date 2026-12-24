@@ -68,6 +68,7 @@
 - **2026-12-14 (end-of-day)** — **Credo sinks to a yearly low as rivals close in** (Kalkine, 12-14).
   **Why it matters:** price confirms the open 12-08 AEC-competition drift, adds no new fact. /dig CRDO is still the answer. Drift stays Drifting.
 - **2026-12-15** — Piper Sandler initiates CRDO at Overweight, $115 PT (TradingView), as the stock sits near a yearly low (~$84) with 'rivals closing in' (Kalkine, GuruFocus).
+- **2026-12-23 (end-of-day)** — **Credo announces board changes and appoints Jeff Richardson as an independent director** ([8-K item 5.02](https://www.sec.gov/Archives/edgar/data/1807794/000162828026081123/0001628280-26-081123-index.htm), Credo IR, 12-23). **Why it matters:** this is governance, not evidence on the AEC leg. The headline does not say who is leaving the board. Drift stays Drifting.
   **Why it matters:** a new Buy with ~35% upside against a tape that is pricing the AEC-standard erosion flagged 12-08. Sentiment support, not evidence the leg holds. Stays Drifting.
 
 ## Social Mentions
@@ -132,3 +133,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — stock hits 52-week low (~$86.41); sell-side bull pieces. **Why it matters:** price confirms the 12-08 AEC-competition drift (Marvell AECs); no new company fact. Drift unchanged; /dig CRDO.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-15 (post-open)** — 📰 BRIEF | MATERIAL — Piper Sandler initiates OW $115 into yearly-low tape; Stays Drifting
+- **2026-12-23 (end-of-day)** — 📰 BRIEF | 2 filings (EDGAR fetched on retry after a timeout) + 5 items triaged, 1 logged (8-K 5.02 board changes); Form 3 and sell-off opinion pieces skipped; Stays Drifting → /dig CRDO
