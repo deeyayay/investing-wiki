@@ -95,6 +95,7 @@
   **Why it matters:** a services channel into enterprise AI deployments supports the "credible alternative" leg. Small, not a design win. Drift unchanged.
 - **2026-12-21 (end-of-day)** — **Congress sends the AI chip export-control bill to Trump's desk** (NBC News, 12-21); AMD trades down as the vote cools a three-day surge (Kalkine, 12-21). AMD also **forms an enterprise AI and hybrid-cloud alliance** (Yahoo Finance, 12-21; partner not named in the headline). **Why it matters:** the export limits apply to AMD's accelerators as well as Nvidia's, so this is a sector constraint, not a share shift. The alliance extends the enterprise push begun with Deloitte.
 - **2026-12-22 (end-of-day)** — **AMD sinks 8% as the chip export bill clears the House 331-0** (TIKR, 12-22); Trump has not said whether he will sign (CNBC, 12-22). **Why it matters:** the fall is larger than Nvidia's roughly 4% on the same news. It is a sector constraint on China sales, not evidence against the MI-series ramp. Drift unchanged.
+- **2026-12-24 (end-of-day)** — **Trump says he will sign the chip export-control bill** (NBC News, WSJ, 12-24), reversing the veto hints of 12-23. **Why it matters:** AMD fell 8% when the bill cleared the House on 12-22, more than Nvidia, so it is exposed when trading resumes. This is a sector limit on China sales, not evidence against the MI-series ramp. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -182,3 +183,4 @@
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Deloitte relationship); Form 144 and price recaps skipped; Drift unchanged
 - **2026-12-21 (end-of-day)** — 📰 BRIEF | 5 items + macro hits triaged, 1 logged (export bill clears Congress; enterprise alliance); valuation and price pieces skipped; Drift unchanged
 - **2026-12-22 (end-of-day)** — 📰 BRIEF | 5 items (fetched on retry after a 429) triaged, 1 logged (−8% on export bill); Mizuho $620 target and valuation pieces skipped; Drift unchanged
+- **2026-12-24 (end-of-day)** — 📰 BRIEF | 5 items + macro hits triaged, 1 logged (Trump to sign the export bill); upgrade recap, comparison and holdings pieces skipped; Drift unchanged
