@@ -115,6 +115,7 @@
   **Why it matters:** in-house SSD assembly is a scale and margin fact for the AI-storage leg. Micron's price call cuts against the TrendForce/Goldman pricing-negative read behind the drift, but it speaks mainly to DRAM and HBM, not NAND. In Tokyo the headline (supportive) and the tape (down with memory) diverge. Stays Drifting → /dig 285A.T.
 - **2026-12-21 (post-open)** — **Kioxia wins Japan Space Strategy Fund funding to develop a self-recovering SSD** that withstands cosmic rays and temperature swings (Yahoo Finance, 12-21). Its overnight contract fell even as the Nikkei rose 956 yen, so the tape diverges from the market. **Why it matters:** this is small, non-core R&D. It does not touch the NAND pricing leg that has the name Drifting.
 - **2026-12-23 (end-of-day)** — **Kioxia is reported to be in talks to sell its 2030 memory output, and may slow its factory plan** (FourWeekMBA, 12-23; secondary source, counterparties not named). **Why it matters:** customers negotiating supply four years out would support the demand leg. A slower build would ease oversupply, but it also suggests caution about demand. Neither point is confirmed by the company. Drift stays Drifting.
+- **2026-12-25 (morning)** — **Kioxia may reuse its bought-back shares to back US depositary receipts** (AD HOC NEWS, 12-24; single secondary source, worded as a possibility). **Why it matters:** reissued shares would not permanently reduce the share count, which would weaken the per-share benefit of the ¥2.2tn buyback in exchange for a US listing. It does not touch the NAND demand or pricing pillars. Drift stays Drifting.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -210,3 +211,4 @@
 - **2026-12-18 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Philippine plant buy; Micron price read-through); Citi/buyback repeats skipped; Stays Drifting → /dig 285A.T
 - **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Space Strategy Fund award; overnight contract down vs Nikkei up); valuation and roundup items skipped; Stays Drifting → /dig 285A.T
 - **2026-12-23 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (2030 supply talks; possible factory slowdown); Philippine SSD line repeat and opinion pieces skipped; Stays Drifting → /dig 285A.T
+- **2026-12-25 (morning)** — 📰 BRIEF | 5 items triaged, 1 logged (buyback shares may back US depositary receipts); opinion and roundup pieces skipped; Stays Drifting → /dig 285A.T
