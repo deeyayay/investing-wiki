@@ -115,6 +115,7 @@
 - **2026-12-21 (post-open)** — **Vistra and Amazon-backed X-energy sign an agreement on a proposed US nuclear project** (marketscreener, 12-21). **Why it matters:** this adds to AWS's long-dated power supply and supports the "capex absorbed" pillar's power dependency. It is a proposal, not capacity.
 - **2026-12-21 (end-of-day)** — **Amazon ends its ban on outside AI shopping agents through a partnership with startup Instinct** (Seeking Alpha, TradingView, 12-21). **Why it matters:** a retail-platform policy reversal on agentic commerce; it does not touch the AWS/Trainium legs.
 - **2026-12-22 (end-of-day)** — **Texas approves the Amazon-Vistra nuclear co-location deal** (Utility Dive, 12-22). Separately, **Amazon is sued over Bezos stock sales and the $2.5B FTC settlement** (Bloomberg Law, 12-22). **Why it matters:** the approval clears a regulatory step for AWS power supply, which supports the capex-absorption leg. The suit is a legal cost risk outside the AWS/Trainium legs. Drift unchanged.
+- **2026-12-25 (end-of-day)** — **Amazon asks a judge to cut the Prime claims from the FTC trial set for March** (Techi, 12-25; one outlet, no exact trial date). **Why it matters:** a ruling would narrow or keep a legal risk on the retail side, outside the AWS/Trainium legs. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -200,3 +201,4 @@
 - **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Vistra/X-energy nuclear agreement); Mamdani-bill repeat and commentary skipped; Drift unchanged
 - **2026-12-21 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (outside AI agents allowed via Instinct); Vistra and delivery-bill repeats skipped; Drift unchanged
 - **2026-12-22 (end-of-day)** — 📰 BRIEF | 5 items + power-topic hit triaged, 1 logged (Texas co-location approval; Bezos stock-sale suit); Instinct and X-energy repeats skipped; Drift unchanged
+- **2026-12-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (motion to cut Prime claims from the FTC trial); quote pages, stock lists and the Anthropic opinion piece skipped; Drift unchanged
