@@ -31,7 +31,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | HBM demand and contracted supply | On track | ↑ | $32B commitments; 2027 near sellout (11-23) |
-| Pricing from tight supply | On track | → | 12-28 — Citi, UBS: DRAM steady, NAND weakening |
+| Pricing from tight supply | On track | ↓ | 12-29 — CXMT off Pentagon list; TrendForce sees NAND −8%, DRAM up |
 | Only US-domiciled HBM supplier | On track | → | SK hynix Indiana plant is a 2030 watch item |
 | Designed into every NVIDIA GPU | On track | ↓ | NVIDIA's alternative HBM technology is an escalated watch item |
 
@@ -101,6 +101,7 @@ _Evaluated: 2026-06-17_
 | 2026-12-17 (end-of-day) | FQ1 beat/raise, $36B buyback, $25B NY HBM packaging plant | ↑ | The 8-K confirms the AI-demand leg on primary-source numbers, and a New York packaging site extends the US-domiciled moat into HBM packaging. |
 | 2026-12-23 (end-of-day) | BofA: "absolutely no slowdown" in Micron HBM pricing | ↑ | Supports the tight-supply pricing leg after the Wells downgrade. It is one analyst's view, seen at headline level. |
 | 2026-12-28 (end-of-day) | Citi, UBS: NAND weakening, DRAM steady; BofA target $1,100 on HBM | → | The HBM and DRAM legs are backed by three houses, while the NAND-upside leg weakens. SK hynix starting HBM4E is a competitive watch item. Drift unchanged. |
+| 2026-12-29 (morning) | Pentagon delists CXMT; TrendForce warns of 8% NAND price drop | ↓ | A fourth DRAM supplier becomes easier for Western buyers to use, which bears on the pricing leg. TrendForce still sees DRAM prices rising and CXMT trails in HBM, so drift is unchanged. /dig MU. |
 
 ## Cross-Ticker Signals
 

@@ -30,10 +30,10 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| AI compute demand | On track | ↓ | 12-28 — Export bill to become law unsigned; China about 10% of sales |
+| AI compute demand | On track | ↓ | 12-29 — Broadcom CEO: custom chips taking GPU share; export law starts 01-01 |
 | CUDA software moat | On track | → | No contrary evidence |
-| Leadership continuity | At risk | ↓ | CEO resignation reported; 8-K item 5.02 (11-12/13) |
-| Circular-financing exposure | Behind | ↓ | 12-23 — CNBC: about $70B invested in AI companies in 2026 |
+| Leadership continuity | At risk | ↓ | 12-29 — Verge: investigations deepen around Nvidia and Huang |
+| Circular-financing exposure | Behind | ↓ | 12-29 — Purported $80B Amazon chip-loan deal (Investing.com); unconfirmed |
 
 ---
 
@@ -94,6 +94,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-12-24 (morning) | Intel wins China AI chip commitments; ex-partner Megaspeed charged in Singapore | ↓ | A US rival gaining in China tests the GPU-monopoly leg there, and the export-diversion case widens. Headline-level, no size given, so drift stays Drifting. /dig NVDA. |
 | 2026-12-24 (end-of-day) | Trump says he will sign the chip export-control bill | ↓ | Reverses the veto hopes logged 12-23 and puts the China route back at risk. Terms and date are unknown, so drift stays Drifting → /dig. |
 | 2026-12-28 (end-of-day) | Trump to let chip export bill become law; HBM-demand share seen below 50% | ↓ | Closes off the veto path for China sales, which Trefis puts at 10% of revenue. The HBM forecast hints at share loss to custom chips. Headline-level, so drift stays Drifting → /dig. |
+| 2026-12-29 (morning) | Broadcom CEO: custom chips taking share; BofA target cut 36%; probes deepen | ↓ | Presses the GPU-monopoly leg and the leadership leg at once. The share claim is a rival's and the probe details are unread, so drift stays Drifting → /dig. |
 
 ## Cross-Ticker Signals
 

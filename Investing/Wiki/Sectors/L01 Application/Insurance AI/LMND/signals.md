@@ -59,6 +59,7 @@
   **Why it matters:** fills in the 12-11 upgrade: the rating and target are now known. It leans against the growth worry, but Q4'26 EBITDA remains the open leg. Drift unchanged.
 - **2026-12-17 (end-of-day)** — **Lemonade launches car insurance in Missouri with a Tesla FSD discount** (scanx.trade, 12-17).
   **Why it matters:** state-by-state expansion of Lemonade Car, priced off telematics data, is the flywheel leg in action. Drift unchanged.
+- **2026-12-29 (morning)** — **Co-founder Shai Wininger is reported to have bought shares at $36.08** (Quantisnow, 12-29), and **KBW trims its target to $45 from $48** (scanx.trade, 12-29). Secondary reports also say Lemonade **filed a shelf prospectus of undisclosed size** and refer to a **"raise" priced off $36** (scanx, Quantisnow, 12-28). EDGAR showed no Lemonade filing in the last four days. **Why it matters:** an insider purchase supports confidence, but an equity raise just before the Q4 profitability test would dilute holders. The raise is unconfirmed. Drift unchanged → /dig LMND --filings-only.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -121,3 +122,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — KBW upgrade to Outperform, PT $48; shares gapped up. **Why it matters:** analyst validation of the loss-ratio/EBITDA path; no new company data. Drift unchanged.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 4 items triaged, 1 logged (Missouri car launch); Form 4 and Russell recap skipped; Drift unchanged
+- **2026-12-29 (morning)** — 📰 BRIEF | 4 items + follow-up headlines triaged, 1 logged (insider buy; KBW $45; reported shelf and raise); Cybercab mismatch skipped; Drift unchanged → /dig LMND --filings-only

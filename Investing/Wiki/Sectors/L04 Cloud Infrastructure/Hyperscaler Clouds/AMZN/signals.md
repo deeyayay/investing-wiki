@@ -116,6 +116,7 @@
 - **2026-12-21 (end-of-day)** — **Amazon ends its ban on outside AI shopping agents through a partnership with startup Instinct** (Seeking Alpha, TradingView, 12-21). **Why it matters:** a retail-platform policy reversal on agentic commerce; it does not touch the AWS/Trainium legs.
 - **2026-12-22 (end-of-day)** — **Texas approves the Amazon-Vistra nuclear co-location deal** (Utility Dive, 12-22). Separately, **Amazon is sued over Bezos stock sales and the $2.5B FTC settlement** (Bloomberg Law, 12-22). **Why it matters:** the approval clears a regulatory step for AWS power supply, which supports the capex-absorption leg. The suit is a legal cost risk outside the AWS/Trainium legs. Drift unchanged.
 - **2026-12-25 (end-of-day)** — **Amazon asks a judge to cut the Prime claims from the FTC trial set for March** (Techi, 12-25; one outlet, no exact trial date). **Why it matters:** a ruling would narrow or keep a legal risk on the retail side, outside the AWS/Trainium legs. Drift unchanged.
+- **2026-12-29 (morning)** — **A purported $80B chip-loan deal between Amazon and Nvidia is set to open** (Investing.com, 12-28); a Turkish outlet describes it as an $80B credit line for Amazon (Borsatek, 12-29). **Why it matters:** borrowing at that scale to buy Nvidia chips would raise the funding risk behind AWS growth and sit awkwardly with the Trainium cost-advantage leg. Neither headline gives terms, and no company source appears. Drift unchanged → /dig AMZN.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -202,3 +203,4 @@
 - **2026-12-21 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (outside AI agents allowed via Instinct); Vistra and delivery-bill repeats skipped; Drift unchanged
 - **2026-12-22 (end-of-day)** — 📰 BRIEF | 5 items + power-topic hit triaged, 1 logged (Texas co-location approval; Bezos stock-sale suit); Instinct and X-energy repeats skipped; Drift unchanged
 - **2026-12-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (motion to cut Prime claims from the FTC trial); quote pages, stock lists and the Anthropic opinion piece skipped; Drift unchanged
+- **2026-12-29 (morning)** — 📰 BRIEF | 5 items + follow-up headlines triaged, 1 logged (purported $80B chip loan); satellite-launch repeat, routine Form 4 and valuation pieces skipped; Drift unchanged → /dig AMZN
