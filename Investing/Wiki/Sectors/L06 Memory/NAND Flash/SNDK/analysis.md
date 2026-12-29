@@ -31,7 +31,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | NAND demand from the AI data wave | On track | → | Record revenue; fifth straight beat |
-| Pricing durability | At risk | ↓ | 'Muted pricing' guide; premarket plunge (10-02) |
+| Pricing durability | At risk | ↓ | 12-28 — Wells target $100; Citi and UBS see NAND weakening |
 | HBF roadmap | On track | → | No contrary evidence |
 | Capital return | On track | ↑ | $14B buyback (10-02) |
 
@@ -92,6 +92,7 @@ _Evaluated: 2026-06-17_
 | 2026-11-20 (end-of-day) | TrendForce: 1Q27 NAND contract flat to −5% | ↓ | Second named pricing downgrade in four days (after GF 11-17), from the reference tracker; pricing leg weakening, drift stays Drifting. |
 | 2026-11-25 (end-of-day) | TrendForce escalates to a NAND oversupply warning; MU −10% | ↓ | The reference tracker went from "flat to −5%" to oversupply in five days, the third pricing downgrade since 11-17. The pricing leg is weakening further. Headline-only, so drift stays Drifting. |
 | 2026-12-07 (end-of-day) | Bernstein memory-peak call; SNDK −11.9% | ↓ | Second major house (after Goldman 12-04) calling the cycle on the pricing leg, with the tape confirming. MFlashKV SSD KV-cache is a demand-side counterpoint; headline-only, drift stays Drifting. |
+| 2026-12-28 (end-of-day) | Wells cuts target to $100; Citi and UBS see NAND weakening | ↓ | Reinforces the pricing leg, reversing the 12-21 Citi read of tight NAND through 2028. The $88.9B backlog is unread and could offset it. Drift stays Drifting → /dig. |
 ## Cross-Ticker Signals
 
 | Date | Direction | Other Ticker | Signal | Implication |

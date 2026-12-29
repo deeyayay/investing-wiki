@@ -110,6 +110,7 @@
 - **2026-12-18 (end-of-day)** — **TIKR (12-18): NAND prices are "cracking extremely quickly"** — contract floors now the margin backstop; SNDK sinks with Micron's post-print selloff but holds its range (TalkMarkets, 12-18).
 - **2026-12-21 (post-open)** — **Citi: Micron's print confirms NAND tightness through 2028** (TechFlow, 12-21). On the other side, BofA warns AI-semi prices could fall further and a 5-star analyst resets the PT with a "blunt warning" (TheStreet, 12-20). SNDK fell on the weak-NAND-outlook read (Yahoo, 12-20). **Why it matters:** this is the first sell-side counterpoint to the pricing pillar being At risk. It is not enough on its own to move the pillar, so it stays a /dig question.
 - **2026-12-22 (end-of-day)** — **A $100 target is set against 80% contract margins and a 5% price cut** (AD HOC NEWS, 12-22; the headline does not say whose price cut or target). **Why it matters:** this is well below Cantor's $170 of 12-17 and bears on the NAND-pricing pillar, already At risk. Analyst framing, not company data. Stays Drifting.
+- **2026-12-28 (end-of-day)** — **Wells Fargo cuts its Sandisk target to $100 despite an $88.9B backlog** (Yahoo Finance, 12-28), and shares slide on trade fears and the NAND outlook (StreetInsider, 12-28). FinanceFeeds counts four target cuts in December. **Citi and UBS both see NAND weakening** in their Micron notes (AASTOCKS, 12-28). **Why it matters:** three houses now agree on the pricing pillar's direction, already At risk. The backlog figure is the counterweight, and whether its prices are fixed is what matters. Stays Drifting → /dig SNDK.
 
 ## Social Mentions
 
@@ -218,3 +219,4 @@
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (NAND price cracking — pricing pillar already At risk); MU-comparison pieces skipped; Stays Drifting → /dig SNDK
 - **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Citi NAND-tight-through-2028 vs BofA/PT warnings); transcript page skipped; stays Drifting → /dig SNDK
 - **2026-12-22 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged ($100 target; 5% price cut); target-cut repeat, QLC and valuation pieces skipped; Stays Drifting → /dig SNDK
+- **2026-12-28 (end-of-day)** — 📰 BRIEF | 19 items triaged (wider retry fetch), 1 logged (Wells target cut; Citi and UBS on NAND); price-move, valuation and SD-card deal pieces skipped; Stays Drifting → /dig SNDK

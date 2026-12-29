@@ -30,7 +30,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| China export tightening | On track | ↑ | 12-24 — Trump to sign chip bill; China had weighed curbs in response |
+| China export tightening | On track | ↑ | 12-28 — Chip bill to become law unsigned; January 10 China date cited |
 | Project financing (EXIM) | Behind | ↑ | EXIM reauthorized to 2031 (12-17); loan commitment still pending |
 | Elk Creek economics | On track | ↑ | Economic assessment raised |
 
@@ -57,6 +57,7 @@ _Not yet scored — run `/score-ticker NB`. (Expect a low composite: the thesis 
 | 2026-12-23 (morning) | Reuters: China weighs broader rare-earth curbs over US chip bill | ↑ | Better-sourced support for the China-tightening premise, though still a threat and tied to whether the bill is signed. EXIM financing is still the gating leg. |
 | 2026-12-23 (end-of-day) | US-China trade truce extended six months, to July | → | Cuts against the escalation story behind this week's rally, though rare-earth coverage is not stated. EXIM financing is still the gating leg. |
 | 2026-12-24 (end-of-day) | Trump says he will sign chip bill that China threatened to answer | ↑ | Restores the trigger for wider rare-earth curbs, partly offset by the truce. A threat, not a rule; EXIM financing is still the gating leg. |
+| 2026-12-28 (end-of-day) | Chip bill to become law; rare-earth peers jump overnight; January 10 China date | ↑ | The event China threatened to answer is now set to happen. Still a threat, partly offset by the truce, and EXIM financing remains the gating leg. |
 
 ---
 

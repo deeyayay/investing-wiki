@@ -35,7 +35,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | Foundry (18A) external customers | On track | ↑ | First 18A customer reported, Azure (11-19) |
-| Financial execution and rerate | Behind | → | 12-24 — China commitments reported, but export bill set to be signed |
+| Financial execution and rerate | Behind | → | 12-28 — 2M China chip orders reported; export bill to become law |
 | EMIB + silicon photonics lead | On track | → | No contrary evidence |
 | US-sovereignty backing | On track | → | CHIPS awards; NVIDIA $5B and SoftBank $2B anchors |
 
@@ -82,6 +82,7 @@ _Last scored: 2026-06-07 | [[Scoring Rubric]]_
 | 2026-11-19 (end-of-day) | First 18A customer reported (Azure partnership); stock +7% | ↑ | This is the first external-customer confirmation on 18A since the 11-02 miss. It backs the foundry leg, but the customer and terms are unconfirmed at headline level, so it goes to /dig INTC. |
 | 2026-12-24 (morning) | Reuters: Intel wins major China AI chip commitments as Nvidia falters | ↑ | A possible new revenue source for the lagging execution leg. Size and customers are not in the headline, and the pending export bill could block shipments. /dig INTC. |
 | 2026-12-24 (end-of-day) | Trump says he will sign the chip export-control bill | ↓ | Puts this morning's China commitments in doubt before size or customers are known. Coverage of Intel's products is unstated. /dig INTC. |
+| 2026-12-28 (end-of-day) | 2 million China AI chip orders reported as export bill heads into law | → | Gives the China commitments a first size, but the same day makes the restriction near-certain. Whether the chip is covered is the open question. /dig INTC. |
 
 ---
 
