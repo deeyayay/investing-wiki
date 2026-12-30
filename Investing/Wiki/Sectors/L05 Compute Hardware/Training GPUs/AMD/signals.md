@@ -97,6 +97,7 @@
 - **2026-12-22 (end-of-day)** — **AMD sinks 8% as the chip export bill clears the House 331-0** (TIKR, 12-22); Trump has not said whether he will sign (CNBC, 12-22). **Why it matters:** the fall is larger than Nvidia's roughly 4% on the same news. It is a sector constraint on China sales, not evidence against the MI-series ramp. Drift unchanged.
 - **2026-12-24 (end-of-day)** — **Trump says he will sign the chip export-control bill** (NBC News, WSJ, 12-24), reversing the veto hints of 12-23. **Why it matters:** AMD fell 8% when the bill cleared the House on 12-22, more than Nvidia, so it is exposed when trading resumes. This is a sector limit on China sales, not evidence against the MI-series ramp. Drift unchanged.
 - **2026-12-28 (end-of-day)** — **AMD slips again as Trump lets the chip export-control bill become law** (TIKR, kalkine, 12-28), after falling 6.2% last week on the curbs (TIKR, 12-27). Coverage also cites Taiwan jitters. **Why it matters:** it confirms the risk logged 12-24. This is a sector limit on China sales, not evidence against the MI-series ramp; AMD's China exposure is not sized in the headlines. Drift unchanged.
+- **2026-12-29 (end-of-day)** — **AMD faces class-action scrutiny over its China disclosures** (Simply Wall St, 12-29), with a law firm soliciting investors (Rosen, PR Newswire). **OpenAI's warrant on AMD stock is valued at $77B** (TradingView, 24/7 Wall St., 12-29). **Why it matters:** the suit ties the export law to what AMD told investors, though law-firm solicitations are routine. The warrant shows how much equity AMD gave to win OpenAI, a cost to the credible-alternative leg. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -186,3 +187,4 @@
 - **2026-12-22 (end-of-day)** — 📰 BRIEF | 5 items (fetched on retry after a 429) triaged, 1 logged (−8% on export bill); Mizuho $620 target and valuation pieces skipped; Drift unchanged
 - **2026-12-24 (end-of-day)** — 📰 BRIEF | 5 items + macro hits triaged, 1 logged (Trump to sign the export bill); upgrade recap, comparison and holdings pieces skipped; Drift unchanged
 - **2026-12-28 (end-of-day)** — 📰 BRIEF | 17 items + macro hits triaged (wider retry fetch), 1 logged (export bill to become law); valuation, holdings and quote pages skipped; Drift unchanged
+- **2026-12-29 (end-of-day)** — 📰 BRIEF | ticker headlines triaged, 1 logged (China-disclosure suit; $77B OpenAI warrant); price-target, export-law and valuation repeats skipped; Drift unchanged

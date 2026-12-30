@@ -73,6 +73,7 @@ _Last scored: — | [[Scoring Rubric]]_
 
 | 2026-11-17 | Anthropic IPO filing shows a $121.3B Google commitment; joint ~28% stake | ↑ | A single customer accounts for roughly a quarter of the $462B backlog: that confirms the backlog leg and makes concentration on Anthropic a new watch item. |
 | 2026-12-18 | SemiAnalysis: TPU up to 3.24x tokens per dollar vs Nvidia GB300 | ↑ Strengthened | Third-party cost benchmark backs the proprietary TPU-to-inference leg; headline-level, figures are a best case ("up to").|
+| 2026-12-29 (end-of-day) | 8-K item 1.05: code of two Gemini models stolen | ↓ | Weakens the proprietary-stack claim if the code is usable. Cloud and TPU are not named in the headlines, and the filing is unread, so drift and pillars are unchanged. /dig GOOGL --filings-only. |
 ## Cross-Ticker Signals
 
 | Date | Direction | Other Ticker | Signal | Implication |

@@ -110,6 +110,7 @@
 - **2026-12-22 (post-open)** — **Cognizant expands its partnership with Palo Alto Networks and adds Prisma AIRS to its AI security services** (BigGo, 12-22). **Why it matters:** a large integrator reselling the AI-security product supports the platform-consolidation pillar; no contract value is given.
 - **2026-12-23 (morning)** — **Palo Alto Networks is to acquire Terra Security** (Seeking Alpha, 12-23), days after the Clutch Security deal. No price in the headline. **Why it matters:** a second small acquisition in quick succession fits the platform-consolidation pillar; integration load is the thing to watch.
 - **2026-12-24 (morning)** — **The Terra Security deal is reported at $550M** (CTech, 12-23). **Why it matters:** it supplies the price missing from the 12-23 entry, in line with the November report of over $500M. Small beside the $4.5B Applied Compute deal. Drift unchanged.
+- **2026-12-29 (end-of-day)** — **Security stocks rally after Alphabet discloses the theft of Gemini model code** (CNBC, Benzinga, 12-29) **and Wyoming declares an emergency over cyberattacks** (Seeking Alpha, 12-29). Palo Alto hit an all-time high of $508 (Investing.com). The CFO sold 7,500 shares, about $3.72M (Investing.com; Form 4s on EDGAR). **Why it matters:** the attacks support security demand in general, but no headline names an order or a customer win. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -194,3 +195,4 @@
 - **2026-12-22 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Cognizant/Prisma AIRS); four Clutch Security repeats skipped; Drift unchanged
 - **2026-12-23 (morning)** — 📰 BRIEF | 5 items triaged, 1 logged (Terra Security acquisition); Cognizant and Clutch repeats skipped; Drift unchanged
 - **2026-12-24** — 📰 BRIEF | 5 items triaged, 1 logged (Terra price); deal-announcement repeats skipped; Drift unchanged
+- **2026-12-29 (end-of-day)** — 📰 BRIEF | ticker headlines triaged, 1 logged (Gemini breach and Wyoming emergency lift the sector); Terra, Koi and valuation repeats skipped; Drift unchanged
