@@ -30,7 +30,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| AI compute demand | On track | ↓ | 12-29 — Jefferies: $44B at risk; OpenAI may sell own chip; law 01-01 |
+| AI compute demand | On track | ↓ | 12-30 — Distributor cancellations and Google TPU volume parity reported; AWS raises rates |
 | CUDA software moat | On track | → | No contrary evidence |
 | Leadership continuity | At risk | ↓ | 12-29 — Verge: investigations deepen around Nvidia and Huang |
 | Circular-financing exposure | Behind | ↓ | 12-29 — Burry: Nvidia guarantees reach $118B (short seller; unverified) |
@@ -76,6 +76,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-10-27 | NVDA commits $3B to Meta share offering; Muse partnership expands | → Mixed | Confirms hyperscaler demand and ecosystem pull, but vendor-funded customer capex deepens the circular-financing watch. Drift unchanged. |
 | 2026-11-13 | CEO Jensen Huang resigns (headlines); 8-K item 5.02 filed 11-12, unread | ↓ | Founder-CEO exit amid a board investigation, DOJ probe and shareholder suit. Demand and CUDA legs are untouched by any fact, but leadership and the relationship-driven ecosystem strategy are now open questions ahead of the 17 Nov print. Headline-level on who and why — /dig to read the 8-K. |
 | 2026-12-22 (post-open) | Vera Rubin reported in full production; China threatens countermeasures over export bill | → | Production and supplier bookings support demand outside China; the China route gets worse on both sides. The two offset at headline level, so drift stays Drifting → /dig. |
+| 2026-12-30 (morning) | Distributor cancellations reported; Google TPU output may match Nvidia's in 2027 | ↓ | Presses the demand pillar from two sides, but AWS raising B200 rental rates says GPUs are still scarce. One outlet each and no quantities, so the pillar stays On track with a down trend and drift stays Drifting → /dig. |
 
 ---
 

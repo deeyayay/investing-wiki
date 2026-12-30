@@ -35,7 +35,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | AWS growth | On track | ↑ | Earnings crushed expectations (09-07) |
-| Capex absorbed without pullback | On track | ↑ | Capex fears did not materialize (09-07) |
+| Capex absorbed without pullback | On track | ↑ | 12-30 — AWS reported raising Nvidia B200 rental rates 10% |
 | Trainium cost/margin moat | On track | → | No direct evidence since onboarding; GPU adds are third-party |
 
 ---
@@ -66,6 +66,7 @@ _Last scored: — | [[Scoring Rubric]]_
 | 2026-08-29 | Amazon adds 2M GPUs, expands Nvidia partnership | → Neutral | Confirms continued infrastructure buildout at scale, but third-party GPU capacity doesn't add direct evidence to the Trainium moat leg specifically. |
 | 2026-08-31 | Amazon announces multibillion-dollar Missouri data center expansion | ↑ | Direct capacity-buildout confirmation, own-account facility rather than third-party GPU purchase |
 | 2026-09-07 | Earnings crush expectations after-hours; capex fears do not materialize | ↑ | Direct confirmation the $44B/quarter capex run-rate is being absorbed without the market's feared pullback |
+| 2026-12-30 (morning) | AWS reported raising Nvidia B200 rental rates 10% | ↑ | Pricing power on GPU capacity supports the growth and capex-absorption legs. One outlet, so drift is unchanged. |
 
 ---
 

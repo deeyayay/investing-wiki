@@ -63,6 +63,7 @@
 - **2026-12-14 (end-of-day)** — **Arista guides 2027 growth of 38%–40%; JPMorgan adds ANET to its Analyst Focus List, PT $270 kept; TD Cowen raises to $225** (TradingView, Seeking Alpha, 12-14).
   **Why it matters:** a number on the scale-out-only 2027 framing from the 12-10 Barclays remarks, and it is strong. Confirms the Ethernet-share leg. Analyst sentiment on top. Drift unchanged.
 - **2026-12-16 (post-open)** — JPMorgan adds Arista to its Analyst Focus List (AD HOC NEWS); Bechtolsheim proposes a 300,000-share sale (kalkine); Ullal Form 4 for 12-10. **Why it matters:** sell-side endorsement of the Ethernet-AI leg against a founder-level insider sale; no reasoning in the headlines.
+- **2026-12-30 (morning)** — **Arista's CloudVision software is reported to have a security vulnerability** (AD HOC NEWS, 12-30; one outlet, no severity). It comes a day after an all-time high of $236.42 (Investing.com, 12-29). **Why it matters:** CloudVision is the management layer behind the software-moat leg, so severity and any exploitation matter. Routine patches are common. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -131,3 +132,4 @@
 - **2026-12-11 (end-of-day)** — 📰 BRIEF | MATERIAL — fastest revenue growth since IPO on AI networking demand; CFO frames a $220B TAM; IBD notes capex-funding fears. **Why it matters:** supports the Ethernet-wins leg, offsetting Barclays' 12-10 scale-up caution. Drift unchanged.
 - **2026-12-14 (end-of-day)** — 📰 BRIEF | MATERIAL — 1 item logged; Drift unchanged
 - **2026-12-16 (post-open)** — 📰 BRIEF | MATERIAL (low) — JPM Focus List add; Bechtolsheim 300k-share sale proposal; Drift unchanged
+- **2026-12-30 (morning)** — 📰 BRIEF | ticker headlines triaged, 1 logged (CloudVision vulnerability); analyst-favorite, chart and valuation pieces skipped; Drift unchanged

@@ -35,7 +35,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | Google Cloud growth | On track | → | Cloud $20B Q1 (+63%); $462B backlog |
-| Proprietary inference stack (TPU) | On track | ↑ | 12-17 — SemiAnalysis: TPU up to 3.24x tokens/$ vs GB300 |
+| Proprietary inference stack (TPU) | On track | ↑ | 12-30 — 2027 TPU output may match Nvidia; Gemini weight theft undisclosed |
 | Regulation stays non-structural | On track | → | Ad-tech remedy without breakup (09-17); €403M EU fine (09-28) |
 
 ---
@@ -68,6 +68,7 @@ _Last scored: — | [[Scoring Rubric]]_
 | 2026-09-17 | Ad-tech antitrust case: ordered to relax rules and appoint a monitor (no breakup) | ↑ Strengthened | A distinct case from the 09-04 Search-monopoly win — the remedy here is rule changes + oversight, not structural divestiture, which is the outcome that would have threatened the ad-revenue engine funding the buildout. Coverage frames it as easing breakup risk. |
 | 2026-09-28 | MediaTek next-gen AI chip report + Piper Sandler TPU-driven PT raise | ↑ Strengthened | New custom-silicon breadth (MediaTek collaboration) plus sell-side confirmation of TPU demand both extend the "deepest proprietary inference stack" leg — headline-level, no spec/deal detail yet. |
 | 2026-09-28 | €403M EU fine | ↓ Weakened (minor) | A fifth distinct regulatory thread (Search monopoly, ad-tech, YouTube FTC, AI-business suit, now this) — individually small relative to Alphabet's scale, but the accumulation is worth a /dig check on whether any single thread is escalating toward the CapEx-funding advertising flywheel. |
+| 2026-12-30 (morning) | Google reported to expect 2027 TPU output matching Nvidia's; silent on stolen weights | → | TPU volume would confirm the inference-stack leg, while undisclosed weight theft would weaken it. The two offset until the 8-K is read. /dig GOOGL --filings-only. |
 
 ---
 

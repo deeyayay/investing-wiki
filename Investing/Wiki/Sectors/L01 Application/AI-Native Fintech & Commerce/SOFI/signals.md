@@ -85,6 +85,7 @@
   **Why it matters:** a Buy with a lower target reads as valuation reset, not a broken thesis. No fundamental news. Drift unchanged.
 - **2026-12-18 (end-of-day)** — **EDX Markets partners with SoFi to list SoFiUSD, support tokenized deposits and deepen crypto-trading liquidity** (PR Newswire, 12-18). Extends the bank-charter-backed stablecoin into an institutional venue.
 - **2026-12-21 (post-open)** — **Truist cuts its SoFi price target to $15** (scanx, 12-20). The stock is at its lowest since April 2025, down 52% from the high (Simply Wall St). **Why it matters:** this extends the rate/credit-concern analyst cluster. No new fact on the bank or Galileo legs.
+- **2026-12-30 (morning)** — **SoFi and Paxos are seeking US stablecoin licences** (grafa.com, 12-30; one outlet). **Why it matters:** a licence would extend SoFiUSD and the payment-rails leg. It is an application, not an approval. Drift unchanged.
 
 ## Social Mentions
 
@@ -154,3 +155,4 @@
 - **2026-12-17 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (Mizuho PT $20, Buy kept); opinion pieces skipped; Drift unchanged
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (EDX SoFiUSD partnership); stale Q2 recap and Mizuho repeat skipped; Drift unchanged
 - **2026-12-21 (post-open)** — 📰 BRIEF | 5 items triaged, 1 logged (Truist PT $15); EDX repeat and price pieces skipped; Drift unchanged
+- **2026-12-30 (morning)** — 📰 BRIEF | ticker headlines triaged, 1 logged (stablecoin licence bid); price, Cramer and comparison pieces skipped; Drift unchanged

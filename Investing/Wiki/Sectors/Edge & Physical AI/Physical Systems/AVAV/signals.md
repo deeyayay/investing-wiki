@@ -54,6 +54,7 @@
   **Why it matters:** protection from imported drones plus a Pentagon buying push both favor a domestic small-UAS incumbent. That backs the core-order-flow leg, but it is policy framing with no award attached. Drift unchanged.
 - **2026-12-21 (end-of-day)** — **Rival Ondas's DZYNE unit wins an Army counter-drone contract worth up to $500M** (24/7 Wall St, 12-21); Oppenheimer calls it a "massive win" (Globe and Mail). AVAV's own **P550 gets Army verification** (Simply Wall St, 12-21). **Why it matters:** the award shows a funded competitor in counter-drone, next to AVAV's laser leg, while P550 supports the core drone pillar. Mixed, so no pillar change.
 - **2026-12-29 (morning)** — **The US loosens export controls on satellite parts and lists loitering munitions** (The Defense Post, 12-29). Separately, **Rothschild initiates coverage of AVAV, KTOS and NOC**, citing changing warfare and rising military spending (Stocktwits, 12-28; rating not in the headline). **Why it matters:** AeroVironment's Switchblade is a loitering munition, so the listing could affect its foreign sales. The headline does not say whether it tightens or eases them. Drift unchanged → /dig AVAV.
+- **2026-12-30 (morning)** — **Axon bets $1.1B on drone maker Skydio** (24/7 Wall St., 12-30; the headline does not say whether it is a stake or a purchase). US defense stocks slipped before the open after Trump called Cuba talks "extremely good" (Investing.com). **Why it matters:** it puts a well-funded parent behind a US small-drone rival, which bears on the core-drone leg. No AVAV contract is named as affected. Drift unchanged.
 
 ## Social Mentions
 _None yet — seeded on onboarding._
@@ -125,3 +126,4 @@ _None yet — seeded on onboarding._
 - **2026-12-17 (end-of-day, run 3)** — 📰 BRIEF | 5 items triaged, 1 logged (drone tariffs + Pentagon task force); AEye, forecast and chart pieces skipped; Drift unchanged
 - **2026-12-21 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (DZYNE $500M rival award; P550 verification); stock-pick pieces skipped; Drift unchanged
 - **2026-12-29 (morning)** — 📰 BRIEF | 5 items + china-tech macro hits triaged, 1 logged (loitering munitions listed under export controls; Rothschild initiation); comparison and stock-pick pieces skipped; Drift unchanged → /dig AVAV
+- **2026-12-30 (morning)** — 📰 BRIEF | ticker and follow-up headlines triaged, 1 logged (Axon–Skydio); Red Cat, Ondas and price-outlook pieces skipped; Drift unchanged → /dig AVAV

@@ -118,6 +118,7 @@
 - **2026-12-25 (end-of-day)** — **Amazon asks a judge to cut the Prime claims from the FTC trial set for March** (Techi, 12-25; one outlet, no exact trial date). **Why it matters:** a ruling would narrow or keep a legal risk on the retail side, outside the AWS/Trainium legs. Drift unchanged.
 - **2026-12-29 (morning)** — **A purported $80B chip-loan deal between Amazon and Nvidia is set to open** (Investing.com, 12-28); a Turkish outlet describes it as an $80B credit line for Amazon (Borsatek, 12-29). **Why it matters:** borrowing at that scale to buy Nvidia chips would raise the funding risk behind AWS growth and sit awkwardly with the Trainium cost-advantage leg. Neither headline gives terms, and no company source appears. Drift unchanged → /dig AMZN.
 - **2026-12-29 (end-of-day)** — **Amazon is reported in talks to buy Decart for $7.5B** (scanx.trade, 12-29; one outlet), and shares rose on it. **Why it matters:** a deal that size would be a large AI purchase, but the headline gives no terms or AWS link. Unconfirmed. Drift unchanged.
+- **2026-12-30 (morning)** — **AWS is reported to be raising Nvidia B200 rental rates by 10%** (TradingView, 12-30; one outlet). Amazon is also reported to have **secured 20 years of nuclear power** (24/7 Wall St.), with 12 reactors planned, and faces an NLRB union case (Simply Wall St). **Why it matters:** raising GPU prices suggests demand still exceeds AWS's capacity, which supports the growth and capex legs, and dearer Nvidia rentals make Trainium look cheaper by comparison. The headline gives no start date or regions. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -206,3 +207,4 @@
 - **2026-12-25 (end-of-day)** — 📰 BRIEF | 5 items triaged, 1 logged (motion to cut Prime claims from the FTC trial); quote pages, stock lists and the Anthropic opinion piece skipped; Drift unchanged
 - **2026-12-29 (morning)** — 📰 BRIEF | 5 items + follow-up headlines triaged, 1 logged (purported $80B chip loan); satellite-launch repeat, routine Form 4 and valuation pieces skipped; Drift unchanged → /dig AMZN
 - **2026-12-29 (end-of-day)** — 📰 BRIEF | ticker headlines triaged, 1 logged (reported Decart talks); AI shopping agents, stock-comparison and valuation pieces skipped; Drift unchanged
+- **2026-12-30 (morning)** — 📰 BRIEF | ticker and follow-up headlines triaged, 1 logged (AWS B200 rates +10%; nuclear supply); Cramer, valuation, satellite and low-price-trial pieces skipped; Drift unchanged
