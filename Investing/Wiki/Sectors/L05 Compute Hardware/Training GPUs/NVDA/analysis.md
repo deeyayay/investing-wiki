@@ -30,7 +30,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
-| AI compute demand | On track | ↓ | 12-30 — Broadcom reported financing Oracle's $15.7B chip deal; distributor cancellations reported |
+| AI compute demand | On track | ↓ | 12-31 — Reported ~$6B for dedicated Samsung substrate lines; export law starts Friday |
 | CUDA software moat | On track | → | No contrary evidence |
 | Leadership continuity | At risk | ↓ | 12-29 — Verge: investigations deepen around Nvidia and Huang |
 | Circular-financing exposure | Behind | ↓ | 12-29 — Burry: Nvidia guarantees reach $118B (short seller; unverified) |
@@ -98,6 +98,7 @@ _Last scored: 2026-05-22 | [[Scoring Rubric]]_
 | 2026-12-29 (morning) | Broadcom CEO: custom chips taking share; BofA target cut 36%; probes deepen | ↓ | Presses the GPU-monopoly leg and the leadership leg at once. The share claim is a rival's and the probe details are unread, so drift stays Drifting → /dig. |
 | 2026-12-29 (end-of-day) | Jefferies: $44B data-center revenue at risk; OpenAI may sell own chip; $118B guarantees | ↓ | Presses the demand and circular-financing pillars two days before the export law starts. No company data, so drift stays Drifting → /dig. |
 | 2026-12-30 (end-of-day) | Broadcom reported to finance Oracle's $15.7B AI chip deal | ↓ | A rival is funding a major AI buyer, which presses the demand pillar, though Nvidia avoids another customer loan. One report, and the chip supplier is not named, so drift stays Drifting → /dig. |
+| 2026-12-31 (morning) | Reported ~$6B investment in Samsung Electro-Mechanics substrate lines | → | Securing dedicated capacity supports the demand leg, while the cash commitment and Friday's export law weigh against it. Amount differs by outlet, so drift stays Drifting → /dig. |
 
 ## Cross-Ticker Signals
 

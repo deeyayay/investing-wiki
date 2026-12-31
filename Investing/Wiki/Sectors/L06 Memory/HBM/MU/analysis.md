@@ -31,7 +31,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | HBM demand and contracted supply | On track | ↑ | $32B commitments; 2027 near sellout (11-23) |
-| Pricing from tight supply | On track | ↓ | 12-29 — TrendForce: price gains slow to 3–8%; CXMT off Pentagon list |
+| Pricing from tight supply | On track | ↓ | 12-31 — December DRAM contract prices reported flat; TrendForce flags January demand |
 | Only US-domiciled HBM supplier | On track | → | SK hynix Indiana plant is a 2030 watch item |
 | Designed into every NVIDIA GPU | On track | ↓ | NVIDIA's alternative HBM technology is an escalated watch item |
 
@@ -103,6 +103,7 @@ _Evaluated: 2026-06-17_
 | 2026-12-28 (end-of-day) | Citi, UBS: NAND weakening, DRAM steady; BofA target $1,100 on HBM | → | The HBM and DRAM legs are backed by three houses, while the NAND-upside leg weakens. SK hynix starting HBM4E is a competitive watch item. Drift unchanged. |
 | 2026-12-29 (morning) | Pentagon delists CXMT; TrendForce warns of 8% NAND price drop | ↓ | A fourth DRAM supplier becomes easier for Western buyers to use, which bears on the pricing leg. TrendForce still sees DRAM prices rising and CXMT trails in HBM, so drift is unchanged. /dig MU. |
 | 2026-12-29 (end-of-day) | TrendForce: memory price gains slow to 3–8%; seventh straight decline | ↓ | Prices are still rising, so the pricing pillar stays On track with a down trend. Sold-out 2027 HBM supports the demand leg. /dig MU. |
+| 2026-12-31 (morning) | December DRAM contract prices reported flat; TrendForce flags January demand risk | ↓ | First sign of the slowdown in actual contract prices rather than forecasts. Flat is not falling and 2027 HBM is still called sold out, so the pillar stays On track with a down trend. /dig MU. |
 
 ## Cross-Ticker Signals
 
