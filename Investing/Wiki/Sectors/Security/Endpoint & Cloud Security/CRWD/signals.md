@@ -102,6 +102,7 @@
 - **2026-12-18 (end-of-day)** — **Wells Fargo names CrowdStrike its top software pick, PT $280** (Yahoo Finance, 12-18); Zscaler +8–9% tracking the pending CrowdStrike takeover after a Wells target hike (TradingView/IBT, 12-18).
 - **2026-12-23 (end-of-day)** — **CrowdStrike files an [8-K with item 5.02](https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/0001104659-26-140602-index.htm)** (SEC EDGAR, 12-23), which covers director or officer changes and pay arrangements. The document is unread and no headline explains it. **Why it matters:** a leadership change while the $43.9B Zscaler deal is pending would matter; a routine pay item would not. Drift unchanged.
 - **2026-12-29 (end-of-day)** — **Security stocks rally after Alphabet discloses the theft of Gemini model code** (CNBC, Benzinga, 12-29) **and Wyoming declares an emergency over cyberattacks** (Seeking Alpha, 12-29). CrowdStrike rose with the group (Invezz, TipRanks). **Why it matters:** the attacks support security demand in general, but no headline names an order or a customer win. Drift unchanged.
+- **2026-12-30 (end-of-day)** — **CrowdStrike is reported to already protect 127 Wyoming agencies** (TradingView, 12-30), after the state declared a cyber emergency. The CEO sold about $61M of stock in December (24/7 Wall St.), including $5.2M reported today (Investing.com, 12-31). The sector rallied again while the S&P 500 fell. **Why it matters:** this is the first named customer tie to the Wyoming attacks, but it is an existing account, not a new order. Drift unchanged.
 
 ## Social Mentions
 *(Populated by /ingest-sentiment from Tweets.md staging)*
@@ -186,3 +187,4 @@
 - **2026-12-18 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (Wells top pick; ZS tracking deal); 425 and AiStrike settlement already logged; Drift unchanged
 - **2026-12-23 (end-of-day)** — 📰 BRIEF | 1 filing + 4 items triaged, 1 logged (8-K 5.02, unread); Zscaler deal repeats and law-firm notices skipped; Drift unchanged → /dig CRWD --filings-only
 - **2026-12-29 (end-of-day)** — 📰 BRIEF | ticker headlines triaged, 1 logged (Gemini breach and Wyoming emergency lift the sector); three routine Form 4s, venue ruling and valuation pieces skipped; Drift unchanged
+- **2026-12-30 (end-of-day)** — 📰 BRIEF | ticker and follow-up headlines triaged, 1 logged (Wyoming agencies; CEO sales); sector-rally, Zscaler and valuation repeats skipped; Drift unchanged
