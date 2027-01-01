@@ -31,7 +31,7 @@ _The thesis as load-bearing claims. Status: On track / Behind / At risk · Trend
 | Pillar | Status | Trend | Last evidence |
 |--------|--------|-------|---------------|
 | Custom AI ASICs for hyperscalers | On track | ↑ | 12-29 — Broadcom CEO: custom chips taking share from GPUs |
-| Interconnect (SerDes/DSP/optics) | On track | ↑ | 12-29 — DSP shortage persists; 800G module spot prices +10% |
+| Interconnect (SerDes/DSP/optics) | On track | ↑ | 01-01 — TrendForce: optical chip waits up to two years |
 | Top-line delivery | Behind | → | FQ3 revenue miss/in-line; strong FQ4 guide (12-01) |
 | Lumentum deal dilution | Behind | ↓ | 12-24 — China review adds to the FTC second request |
 
@@ -88,6 +88,7 @@ _Evaluated: 2026-06-17_
 | 2026-12-23 (morning) | FTC second request confirmed; Lumentum trades 13% below offer; proxy filed | → | Longer review and a wide deal spread raise closing risk, but the custom-ASIC and interconnect legs are untouched. /dig MRVL. |
 | 2026-12-24 (morning) | China review also clouds the Lumentum deal | → | Closing risk now has two regulators behind it. The custom-ASIC and interconnect legs do not depend on the deal. /dig MRVL. |
 | 2026-12-29 (morning) | Broadcom CEO: custom chips gaining on GPUs; DSP shortage lifts module prices | ↑ | Supports the custom-chip and interconnect legs at industry level. No Marvell data, and the reported UALink retreat is unread. Drift unchanged. /dig MRVL. |
+| 2027-01-01 | TrendForce: optical chip buyers wait up to two years | ↑ | Demand for the interconnect leg is well ahead of supply. Shipments, not orders, now cap growth, so share loss is the risk. Drift unchanged. /dig MRVL. |
 
 ## Cross-Ticker Signals
 <!-- Log signals this ticker emits to or receives from other monitored names. -->
